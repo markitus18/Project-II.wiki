@@ -1,5 +1,7 @@
 ## Welcome to the Project-II wiki!
 ***
-[[Code Reference]]
+Link to random page: [[Code Reference]]
 ***
-[[Code]]
+Link to another random page: [[Code]]
+***
+Pylon Rush Entertainment
