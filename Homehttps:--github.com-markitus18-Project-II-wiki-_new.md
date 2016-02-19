@@ -1,4 +1,4 @@
-## Welcome to the Project-II wiki! We are the best group!
+## Welcome to the Project-II wiki!
 ***
 [[Code Reference]]
 ***
