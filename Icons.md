@@ -1,4 +1,3 @@
-# Iconos
 ###  General
 * Cancel current construction/Unit training
 
