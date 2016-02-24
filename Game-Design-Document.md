@@ -8,10 +8,10 @@ Para hacer el juego “asequible”, vamos a escoger una selección de las unida
    
    
 #Races
-## [[Protoss]]   
-## [[Zerg]]
-## Terran - Not planned.   
+### [[Protoss]]   
+### [[Zerg]]
+### Terran - Not planned.   
 
 #Game Modes - Late states of the game.
-## [[Skirmish]]   
-## [[Capture the Flag]]  
+### Skirmish  
+### Capture the Flag  
