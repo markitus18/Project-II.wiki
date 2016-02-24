@@ -10,7 +10,7 @@ Para hacer el juego “asequible”, vamos a escoger una selección de las unida
 #Races
 ### [[Protoss]]   
 ### [[Zerg]]
-### Terran & Miscellanea   
+### [[Terran & Miscellanea]]   
 
 #Game Modes - Late states of the game.    
 ### Skirmish  
