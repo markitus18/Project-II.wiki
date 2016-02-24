@@ -9,6 +9,6 @@
 Terran  
 
 **UI**
-## [[UI]]  
+[[Icons]]  
 
 ## [[Code Reference]]  
