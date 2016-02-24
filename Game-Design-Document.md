@@ -11,4 +11,6 @@ Para hacer el juego “asequible”, vamos a escoger una selección de las unida
 ## [[Protoss]]   
 ## [[Zerg]]   
 
-
+#Game Modes
+## [[Skirmish]]   
+## [[Capture the Flag]]  
