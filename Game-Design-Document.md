@@ -13,6 +13,6 @@ Para hacer el juego “asequible”, vamos a escoger una selección de las unida
 ### Terran - Not planned.   
 
 #Game Modes
- - Late states of the game.
+ - Late states of the game.    
 ### Skirmish  
 ### Capture the Flag  
