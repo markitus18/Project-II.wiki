@@ -1,4 +1,4 @@
-# Zerg
+# ZERG
 
 link to unit stats:     
 http://classic.battle.net/scc/zerg/zstats.shtml
