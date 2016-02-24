@@ -1,3 +1,6 @@
 # Iconos
 ## Generales
-* Salir
+* Cancel current construction/Unit training
+* 
+
+## Protoss
