@@ -9,17 +9,17 @@ http://classic.battle.net/scc/protoss/pstats.shtml
 [[Pylon]] - Complete.  
 [[Asimilator]] - Complete.   
 [[Gateway]] - Not being able to create High Templars (Archion included).   
-[[Photon Cannon]] - sin la habilidad de Detector (no es necesaria).   
-[[Forge]] - con todas sus características.   
-[[Cybernetics Core]] - con todas sus características.   
+[[Photon Cannon]] - Without Detector feature (not necessary).   
+[[Forge]] - Complete.   
+[[Cybernetics Core]] - Complete.  
 
-Creo que es conveniente dejar la Shield Battery al final, solamente si tenemos tiempo.   
+Recommended to leave Shield Battery for the end, and only if we have time enough.   
 
 ### Advanced structures   
-[[Stargate]] - sin poder construir el Árbitro.   
-[[Robotics Facility]] - sin poder construir Observador ni Reaver.   
-[[Fleet Beacon]] - con todas sus características (sensor Apial inútil).   
-[[Citadel of Adun]] - con todas sus características.   
+[[Stargate]] - Not being able to create Arbiter (at the very end only).   
+[[Robotics Facility]] - Not being able to create Reaver (at the end only).  
+[[Fleet Beacon]] - Complete.
+[[Citadel of Adun]] - Complete.   
 
 Templar Archives, Robotics Support Bay and Observatory will remain for the end due to the complexity of the units, Reaver (with bombs) and High Templars (skills).   
 
