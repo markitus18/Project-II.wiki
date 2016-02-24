@@ -1,9 +1,9 @@
 ## [[Game Design Document]]  
-Main Menu  
+**Main Menu  **
 [[Starting Game]]  
 [[Map selection Screen]]  
  
-Races     
+**Races     **
 [[Protoss]]    
 [[Zerg]]  
 Terran  
