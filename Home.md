@@ -1,3 +1,3 @@
-# [[Game Design Document]]
+# [[GDD]]
 
 # [[Code Reference]]
