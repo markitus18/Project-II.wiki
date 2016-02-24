@@ -1,13 +1,13 @@
-## [[Game Design Document]]
-Main Menu
-[[Starting Game]]
-[[Map selection Screen]]
+## [[Game Design Document]]  
+Main Menu  
+[[Starting Game]]  
+[[Map selection Screen]]  
  
-Races   
-[[Protoss]]  
-[[Zerg]]
-Terran
+Races     
+[[Protoss]]    
+[[Zerg]]  
+Terran  
 
-## [[UI]]
+## [[UI]]  
 
-## [[Code Reference]]
+## [[Code Reference]]  
