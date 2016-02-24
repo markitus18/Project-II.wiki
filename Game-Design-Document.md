@@ -9,7 +9,8 @@ Para hacer el juego “asequible”, vamos a escoger una selección de las unida
    
 #Races
 ## [[Protoss]]   
-## [[Zerg]]   
+## [[Zerg]]
+## [[Terran]]   
 
 #Game Modes
 ## [[Skirmish]]   
