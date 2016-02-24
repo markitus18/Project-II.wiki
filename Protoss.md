@@ -6,14 +6,14 @@ http://classic.battle.net/scc/protoss/pstats.shtml
 ### Basic structures
 
 [[Nexus]] - Complete.  
-[[Pilón]] - Complete.  
+[[Pylon]] - Complete.  
 [[Asimilator]] - Complete.   
-[[Portal]] - Not being able to create High Templars (Archion included).   
-[[Cañón de Fotones]] - sin la habilidad de Detector (no es necesaria).   
-[[Fragua]] - con todas sus características.   
-[[Núcleo cibernético]] - con todas sus características.   
+[[Gateway]] - Not being able to create High Templars (Archion included).   
+[[Photon Cannon]] - sin la habilidad de Detector (no es necesaria).   
+[[Forge]] - con todas sus características.   
+[[Cybernetics Core]] - con todas sus características.   
 
-Creo que es conveniente dejar la Batería de Escudo al final, solamente si tenemos tiempo.   
+Creo que es conveniente dejar la Shield Battery al final, solamente si tenemos tiempo.   
 
 ### Estructuras Avanzadas   
 [[Puerto Estelar]] - sin poder construir el Árbitro.   
