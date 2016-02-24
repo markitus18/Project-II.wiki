@@ -1,0 +1,3 @@
+# Iconos
+## Generales
+* Salir
