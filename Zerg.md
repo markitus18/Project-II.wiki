@@ -8,18 +8,18 @@ http://classic.battle.net/scc/zerg/zstats.shtml
 [[Hydralisk Den]] - ??? Script.    
 [[Spawning Pool]] - ??? Script.    
 [[Greater Spire]] - ??? Script.   
-[[Creep Colony]] - con todas sus características (ninguna).   
-[[Sunken Colony]] - con todas sus características.   
-[[Spore Colony]] - con todas sus características.   
+[[Creep Colony]] - Complete.   
+[[Sunken Colony]] - Complete.   
+[[Spore Colony]] - Complete.   
 
-Todos los demás edificios serían puramente decorativos. A excepción del Extractor, que al ser destruido debería dejar al descubierto un géiser de vespeno (por la mitad de capacidad, para simular su uso).   
+All the other buildings will be just decorative. Except the Extractor, that if it's destroyed, it should expose a vespene geyser (at half capacity, to simulate it's use).   
 
-###Unidades Zerg   
-[[Zángano]] - labor básica: recolectar recursos de forma ficticia.   
-[[Superamo]] - labor básica: patrullar entre dos puntos.   
-[[Zergling]] - con todas sus características.   
-[[Hidralisco]] - con todas sus características.   
-[[Mutalisco]] - sin poder transformarse en Guardián.   
-[[Ultralisco]] - con todas sus características.   
+###Zerg units  
+[[Drone]] - core work: collect resources fictitious.   
+[[Overlord]] - core work: patrol between two points.   
+[[Zergling]] - Complete.   
+[[Hydralisk]] - Complete.   
+[[Mutalisk]] - unable to become Guardian.   
+[[Ultralisk]] - Complete.   
 
-Una unidad complicada pero que aumentaría mucho la dificultad del juego (añadiría reto) sería el Corruptor. La habilidad de Hierve Sangre es de lo que no hay.   
+A complicated unit, but which would improve the difficulty of the game (more challenge) would be the Corruptor. Blood Boil ability is something out of this world.   
