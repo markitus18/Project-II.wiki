@@ -1,5 +1,8 @@
 # Zerg
 
+link to unit stats:     
+http://classic.battle.net/scc/zerg/zstats.shtml
+
 ###Estructuras Básicas   
 [[Guarida]] - ??? Script.   
 [[Reserva de Reproducción]] - ??? Script.   
