@@ -3,12 +3,14 @@
 link to unit stats:     
 http://classic.battle.net/scc/zerg/zstats.shtml
 
-###Estructuras Básicas   
-[[Guarida]] - ??? Script.   
-[[Reserva de Reproducción]] - ??? Script.   
-[[Colonia de biomateria]] - con todas sus características (ninguna).   
-[[Colonia hundida]] - con todas sus características.   
-[[Colonia de esporas]] - con todas sus características.   
+###Basic Structures   
+[[Hatchery]] - ??? Script.
+[[Hydralisk Den]] - ??? Script.   
+[[Spawning Pool]] - ??? Script.   
+[[Greater Spire]] - ??? Script.
+[[Creep Colony]] - con todas sus características (ninguna).   
+[[Sunken Colony]] - con todas sus características.   
+[[Spore Colony]] - con todas sus características.   
 
 Todos los demás edificios serían puramente decorativos. A excepción del Extractor, que al ser destruido debería dejar al descubierto un géiser de vespeno (por la mitad de capacidad, para simular su uso).   
 
