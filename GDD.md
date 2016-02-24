@@ -1,0 +1,1 @@
+Index & core of the GDD
