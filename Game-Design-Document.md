@@ -13,5 +13,5 @@ Para hacer el juego “asequible”, vamos a escoger una selección de las unida
 ### [[Terran & Miscellanea]]   
 
 #Game Modes - Late states of the game.    
-### Skirmish  
+### Custom Classic  
 ### Capture the Flag  
