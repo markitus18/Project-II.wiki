@@ -1,4 +1,4 @@
-## [[GDD]]  
+## [[Game Design Document]]  
 [[Protoss]]  
 [[Zerg]]
 
