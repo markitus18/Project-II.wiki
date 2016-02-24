@@ -15,12 +15,12 @@ http://classic.battle.net/scc/protoss/pstats.shtml
 
 Creo que es conveniente dejar la Shield Battery al final, solamente si tenemos tiempo.   
 
-### Estructuras Avanzadas   
-[[Puerto Estelar]] - sin poder construir el Árbitro.   
-[[Instalación Robótica]] - sin poder construir Observador ni Reaver.   
-[[Baliza de Flota]] - con todas sus características (sensor Apial inútil).   
-[[Ciudadela de Adun]] - con todas sus características.   
+### Advanced structures   
+[[Stargate]] - sin poder construir el Árbitro.   
+[[Robotics Facility]] - sin poder construir Observador ni Reaver.   
+[[Fleet Beacon]] - con todas sus características (sensor Apial inútil).   
+[[Citadel of Adun]] - con todas sus características.   
 
-Los Archivos Templarios, Bahía de apoyo robótico y Observatorio se dejarían para el final, por la complejidad de las unidades, Reaver (las bombas) y los Altos templarios (rayos y alucinaciones, esta última habilidad podemos descartarla).   
+Templar Archives, Robotics Support Bay and Observatory will remain for the end due to the complexity of the units, Reaver (with bombs) and High Templars (skills).   
 
-El Tribunal del árbitro se dejaría para la última implementación de todas.   
+Arbiter tribunal should be the last feature for the Protoss faction
