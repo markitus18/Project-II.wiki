@@ -1,6 +1,6 @@
 
 
-Cost: 400  
+Cost: 400 Mineral  
 Hit Points: 750  
 Plasma Shields: 750  
 Armor Type: Heavy  
