@@ -18,7 +18,7 @@ Recommended to leave Shield Battery for the end, and only if we have time enough
 ### Advanced structures   
 [[Stargate]] - Not being able to create Arbiter (at the very end only).   
 [[Robotics Facility]] - Not being able to create Reaver (at the end only).  
-[[Fleet Beacon]] - Complete.
+[[Fleet Beacon]] - Complete.   
 [[Citadel of Adun]] - Complete.   
 
 Templar Archives, Robotics Support Bay and Observatory will remain for the end due to the complexity of the units, Reaver (with bombs) and High Templars (skills).   
