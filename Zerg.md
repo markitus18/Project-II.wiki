@@ -4,10 +4,10 @@ link to unit stats:
 http://classic.battle.net/scc/zerg/zstats.shtml
 
 ###Basic Structures   
-[[Hatchery]] - ??? Script.
-[[Hydralisk Den]] - ??? Script.   
-[[Spawning Pool]] - ??? Script.   
-[[Greater Spire]] - ??? Script.
+[[Hatchery]] - ??? Script.   
+[[Hydralisk Den]] - ??? Script.    
+[[Spawning Pool]] - ??? Script.    
+[[Greater Spire]] - ??? Script.   
 [[Creep Colony]] - con todas sus características (ninguna).   
 [[Sunken Colony]] - con todas sus características.   
 [[Spore Colony]] - con todas sus características.   
