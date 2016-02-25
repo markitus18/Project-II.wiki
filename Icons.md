@@ -1,4 +1,4 @@
-## General  
+# General  
 * Cancel current construction/Unit training  
 ![Cancel](http://i.imgur.com/FIe6KB4.png)  
 * Set Rally Point   
