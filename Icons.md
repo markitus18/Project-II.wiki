@@ -2,8 +2,10 @@
 * Cancel current construction/Unit training  
 ![Cancel](http://i.imgur.com/FIe6KB4.png)  
 * Set Rally Point   
-![Set Rally Point](http://i.imgur.com/VFl1kJO.png)  
-##Units  
+![Set Rally Point](http://i.imgur.com/VFl1kJO.png)   
+
+## Units  
+
 * Move  
 ![Move](http://i.imgur.com/gGU6di8.png)
 * Stop  
