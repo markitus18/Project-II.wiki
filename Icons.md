@@ -5,7 +5,6 @@
 ![Set Rally Point](http://i.imgur.com/VFl1kJO.png)   
 
 ## Units  
-
 * Move  
 ![Move](http://i.imgur.com/gGU6di8.png)
 * Stop  
@@ -18,5 +17,10 @@
 ![Return Cargo](http://i.imgur.com/k3plHDJ.png)  
 
 ### Protoss  
+## Buildings  
+* Nexus  
+![Nexus](http://i.imgur.com/I6zhtNV.png)  
+* Pylons  
+![Pylons](http://i.imgur.com/qKs71WZ.png)  
 
 # Recursos i minimapa
