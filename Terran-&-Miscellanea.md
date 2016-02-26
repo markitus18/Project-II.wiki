@@ -12,6 +12,6 @@ Vespene Gas
 Critters  
   
 ###Capture the Flag Only
-Beacon
-Flag
+Beacon  
+Flag  
  
