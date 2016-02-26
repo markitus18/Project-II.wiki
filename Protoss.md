@@ -7,7 +7,7 @@ http://classic.battle.net/scc/protoss/pstats.shtml
 _**Primary**_  
 [[Nexus]] - Complete.  
 [[Pylon]] - Complete.     
-[[Gateway]] - Not being able to create High Templars (Archion included).   
+[[Gateway]] - Not being able to create High Templars (Archion included, and at the end only).   
 _**Secundary**_  
 [[Asimilator]] - Complete.  
 [[Photon Cannon]] - Without Detector feature (not necessary).   
