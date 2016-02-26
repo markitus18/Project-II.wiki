@@ -43,4 +43,4 @@ _**Secundary**_
 [[Observer]] - (Only if possible) Complete.  
   
 The last unit should be the [[Arbiter]], due to the complexity in relation to the importance of the unit.  
-We may consider to add the [[Corsair]], but only after the Arbiter.
+We may consider to add the [[Corsair]] (BroodWar unit), but only after the Arbiter.
