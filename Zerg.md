@@ -4,7 +4,9 @@ link to unit stats:
 http://classic.battle.net/scc/zerg/zstats.shtml
 
 ###Basic Structures   
+_**Primary**_  
 [[Hatchery]] - ??? Script.   
+_**Secundary**_  
 [[Hydralisk Den]] - ??? Script.    
 [[Spawning Pool]] - ??? Script.    
 [[Greater Spire]] - ??? Script.   
@@ -15,11 +17,13 @@ http://classic.battle.net/scc/zerg/zstats.shtml
 All the other buildings will be just decorative. Except the Extractor, that if it's destroyed, it should expose a vespene geyser (at half capacity, to simulate it's use).   
 
 ###Zerg units  
-[[Drone]] - core work: collect resources fictitious.   
-[[Overlord]] - core work: patrol between two points.   
-[[Zergling]] - Complete.   
+_**Primary**_  
+[[Zergling]] - Complete.  
 [[Hydralisk]] - Complete.   
 [[Mutalisk]] - unable to become Guardian.   
+_**Secundary**_  
+[[Drone]] - core work: collect resources fictitious.   
+[[Overlord]] - core work: patrol between two points.   
 [[Ultralisk]] - Complete.   
 
-A complicated unit, but which would improve the difficulty of the game (more challenge) would be the Corruptor. Blood Boil ability is something out of this world.   
+A complicated unit, but which would improve the difficulty of the game (more challenge) would be the [[Corruptor]]. Blood Boil ability is something out of this world.   
