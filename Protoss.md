@@ -4,11 +4,11 @@ link to unit stats:
 http://classic.battle.net/scc/protoss/pstats.shtml
 
 ### Basic structures
-_Primary_  
+_**Primary**_  
 [[Nexus]] - Complete.  
 [[Pylon]] - Complete.     
 [[Gateway]] - Not being able to create High Templars (Archion included).   
-_Secundary_  
+_**Secundary**_  
 [[Asimilator]] - Complete.
 [[Photon Cannon]] - Without Detector feature (not necessary).   
 [[Forge]] - Complete.   
@@ -17,9 +17,9 @@ _Secundary_
 Recommended to leave Shield Battery for the end, and only if we have time enough.   
 
 ### Advanced structures   
-_Primary_  
+_**Primary**_  
 [[Stargate]] - Not being able to create Arbiter (at the very end only).   
-_Secundary_  
+_**Secundary**_  
 [[Robotics Facility]] - Not being able to create Reaver (at the end only).  
 [[Fleet Beacon]] - Complete.   
 [[Citadel of Adun]] - Complete.   
