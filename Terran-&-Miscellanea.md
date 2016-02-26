@@ -10,6 +10,7 @@ None.
 
 
 # Miscellanea  
+Units and elements that are not related to any faction.
 ###Basic Elements
 _**Primary**_  
 [[Minerals]]  
