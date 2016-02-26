@@ -16,7 +16,7 @@ _**Primary**_
 [[Minerals]]  
 [[Vespene Gas]]  
 _**Secundary**_  
-[[Critters]]  
+[[Critters]] - Complete.  
   
 ###Capture the Flag Only
 _**Primary**_  
