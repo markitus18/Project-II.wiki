@@ -3,7 +3,7 @@
 link to unit stats:     
 http://classic.battle.net/scc/zerg/zstats.shtml
 
-###Basic Structures   
+###Structures   
 _**Primary**_  
 [[Hatchery]] - ??? Script.   
 _**Secundary**_  
