@@ -2,8 +2,12 @@
 
 
 
-###Basic Structures   
-None. We don't plan to make them appear.
+###Structures   
+None.
+
+###Terran Units   
+[[Marine]] - (Only if possible) Complete.  
+
 
 # Miscellanea  
 ###Basic Elements
