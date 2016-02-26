@@ -37,9 +37,9 @@ _**Primary**_
 _**Secundary**_  
 [[Carrier]] - On progress.   
 [[Shuttle]] - Complete.   
-[[High Templar]] - (Only if possible) Without Hallucination skill.  
-[[Archon]] - (Only if possible) Complete.
-[[Reaver]] - (Only if possible) Complete.
-[[Observer]] - (Only if possible) Complete.
-
+[[High Templar]] - (Only if possible) Without Hallucination skill.   
+[[Archon]] - (Only if possible) Complete.  
+[[Reaver]] - (Only if possible) Complete.  
+[[Observer]] - (Only if possible) Complete.  
+  
 The last unit should be the [[Arbiter]], due to the complexity in relation to the importance of the unit.  
