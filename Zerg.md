@@ -5,12 +5,13 @@ http://classic.battle.net/scc/zerg/zstats.shtml
 
 ###Structures   
 _**Primary**_  
-[[Hatchery]] - ??? Script.   
+[[Hatchery]] - Scripted building.  
 _**Secundary**_  
-[[Hydralisk Den]] - ??? Script.    
-[[Spawning Pool]] - ??? Script.    
-[[Greater Spire]] - ??? Script.   
-[[Creep Colony]] - Complete.   
+[[Hydralisk Den]] - Scripted building.  
+[[Spawning Pool]] - Scripted building.    
+[[Greater Spire]] - Scripted building.  
+[[Creep Colony]] - Scripted building.  
+[[Infested Command Center]] - Complete.  
 [[Sunken Colony]] - Complete.   
 [[Spore Colony]] - Complete.   
 
