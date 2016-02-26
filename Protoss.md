@@ -26,4 +26,15 @@ _**Secundary**_
 
 [[Templar Archives]], [[Robotics Support Bay]] and [[Observatory]] will remain for the end due to the complexity of the units, Reaver (with bombs) and High Templars (skills).   
 
-[[Arbiter tribunal]] should be the last feature for the Protoss faction
+[[Arbiter tribunal]] should be the last feature for the Protoss faction.
+
+###Protoss units  
+_**Primary**_  
+[[Drone]] - Complete.
+[[Zealot]] - Complete.  
+[[Dragoon]] - Complete.   
+[[Explorer]] - Complete.   
+_**Secundary**_  
+[[Carrier]] - On progress.   
+[[Overlord]] - core work: patrol between two points.   
+[[Ultralisk]] - Complete.   
