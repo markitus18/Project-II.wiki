@@ -23,8 +23,10 @@ _**Primary**_
 [[Hydralisk]] - Complete.   
 [[Mutalisk]] - unable to become Guardian.   
 _**Secundary**_  
-[[Drone]] - core work: collect resources fictitious.   
-[[Overlord]] - core work: patrol between two points.   
+[[Drone]] - Core work: collect resources fictitious.   
+[[Overlord]] - Core work: patrol between two points.   
 [[Ultralisk]] - Complete.   
+_**Hero**_ 
+[[Torrasque]] - Complete.
 
 A complicated unit, but which would improve the difficulty of the game (more challenge) would be the [[Corruptor]]. Blood Boil ability is something out of this world.   
