@@ -8,13 +8,13 @@ None. We don't plan to make them appear.
 # Miscellanea  
 ###Basic Elements
 _**Primary**_  
-Minerals  
-Vespene Gas  
+[[Minerals]]  
+[[Vespene Gas]]  
 _**Secundary**_  
-Critters  
+[[Critters]]  
   
 ###Capture the Flag Only
 _**Primary**_  
-Beacon  
-Flag  
+[[Beacon]]  
+[[Flag]]  
  
