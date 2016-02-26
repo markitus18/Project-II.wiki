@@ -9,7 +9,7 @@ None.
 [[Marine]] - (Only if possible) Complete.  
 
 
-# MISCELLANEA  
+# Miscellanea  
 ###Basic Elements
 _**Primary**_  
 [[Minerals]]  
