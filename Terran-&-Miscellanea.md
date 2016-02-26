@@ -1,6 +1,6 @@
 # TERRAN
 
-
+Terran may appear on both game modes only as scripted units to make determined actions. We don't plan to make the whole faction.
 
 ###Structures   
 None.
