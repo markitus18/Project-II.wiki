@@ -26,7 +26,7 @@ _**Secundary**_
 [[Drone]] - Core work: collect resources fictitious.   
 [[Overlord]] - Core work: patrol between two points.   
 [[Ultralisk]] - Complete.   
-_**Hero**_ 
+_**Hero**_  
 [[Torrasque]] - Complete.
 
 A complicated unit, but which would improve the difficulty of the game (more challenge) would be the [[Corruptor]]. Blood Boil ability is something out of this world.   
