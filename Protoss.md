@@ -20,7 +20,7 @@ Recommended to leave Shield Battery for the end, and only if we have time enough
 _**Primary**_  
 [[Stargate]] - Not being able to create Arbiter (at the very end only).   
 _**Secundary**_  
-[[Robotics Facility]] - Not being able to create Reaver (at the end only).  
+[[Robotics Facility]] - Not being able to create Reaver or Observer(at the end only).  
 [[Fleet Beacon]] - Complete.   
 [[Citadel of Adun]] - Complete.   
 
@@ -30,11 +30,16 @@ _**Secundary**_
 
 ###Protoss units  
 _**Primary**_  
-[[Drone]] - Complete.
+[[Probe]] - Complete.  
 [[Zealot]] - Complete.  
 [[Dragoon]] - Complete.   
-[[Explorer]] - Complete.   
+[[Scout]] - Complete.   
 _**Secundary**_  
 [[Carrier]] - On progress.   
-[[Overlord]] - core work: patrol between two points.   
-[[Ultralisk]] - Complete.   
+[[Shuttle]] - Complete.   
+[[High Templar]] - (Only if possible) Without Hallucination skill.  
+[[Archon]] - (Only if possible) Complete.
+[[Reaver]] - (Only if possible) Complete.
+[[Observer]] - (Only if possible) Complete.
+
+The last unit should be the [[Arbiter]], due to the complexity in relation to the importance of the unit.  
