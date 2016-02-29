@@ -32,6 +32,6 @@ _**Secundary**_
   
 _**Hero**_  
 * **[[Kerrigan]]** - Scripted Unit **(New Feature!)**.
-* **[[Torrasque]]** - (Only if possible) Complete.  
+* **[[Torrasque]]** - Complete.  
 
 A complicated unit, but which would improve the difficulty of the game (more challenge) would be the **[[Defiler]]**. Its **[[Blood Boil]]** ability is something out of this world.   
