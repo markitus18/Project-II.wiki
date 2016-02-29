@@ -1,7 +1,6 @@
 # ZERG
 
-link to unit stats:     
-http://classic.battle.net/scc/zerg/zstats.shtml
+[Link to Zerg Unit Stats](http://classic.battle.net/scc/zerg/zstats.shtml)  
 
 ###Structures   
 _**Primary**_  
