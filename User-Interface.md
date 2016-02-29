@@ -2,4 +2,4 @@
   
 #Main Menu   
 ### [[Starting Game]]
-### [[Map selection screen]]  
+### [[Map Selection Screen]]  
