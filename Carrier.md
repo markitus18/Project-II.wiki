@@ -17,7 +17,7 @@ Armor: 4** (Armored)
 Range: 8  
 Sight: 11  
   
-Abilities:  
+**Abilities:**  
 * **[[Interceptor]]** - Allows Carrier to build an Interceptor.
 
 **Upgrades:**  
