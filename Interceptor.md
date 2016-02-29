@@ -21,6 +21,5 @@ Sight: 6
 * **[[Air Armor]] (+1 for each level)**  
 * **[[Plasma Shields]] (+1 for each level)**  
   
-Production Hotkey: C  
-**Produced at [[Stargate]]**  
-**Requires [[Fleet Beacon]] to be built.**  
+Production Hotkey: I  
+**Produced at [[Carrier]]**  
