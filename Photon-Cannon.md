@@ -1,8 +1,8 @@
-**Cost**: 150 Mineral  
-**Hit Points**: 100  
-**Plasma Shields**: 100  
-**Armor**: 0 (Heavy)  
-**Tile Size**: 2x2  
+Cost: 150 Mineral  
+Hit Points: 100  
+Plasma Shields: 100  
+Armor: 0 (Heavy)  
+Tile Size: 2x2  
   
 Damage: 20  
 Damage Type: Normal  
