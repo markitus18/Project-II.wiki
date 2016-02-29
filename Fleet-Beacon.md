@@ -10,5 +10,6 @@ The Fleet Beacon provides the Apial Sensor and Gravitic Thruster upgrades for th
 * **[[Apial Sensors]]**  
 * **[[Gravitic Thrusters]]**  
 * **[[Carrier Capacity]]**  
+* **[[Argus Jewel]]**  
   
 **Requires [[Stargate]] to be built.**
