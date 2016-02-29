@@ -36,7 +36,7 @@ _**Primary**_
 * **[[Scout]]** - Complete.   
 
 _**Secundary**_  
-* **[[Carrier]]** - Needs a re-check after the beta.     
+* **[[Carrier]]** - Needs a re-check after the **[[Beta]]**.     
 * **[[Shuttle]]** - Complete.   
 * **[[High Templar]]** - (Only if possible) Without Hallucination skill.   
 * **[[Archon]]** - (Only if possible) Complete.  
