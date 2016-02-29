@@ -9,5 +9,6 @@ The Forge provides the weapons and armor upgrades for all Protoss ground units a
 **Upgrades:**
 * **[[Ground Weapons]]**
 * **[[Ground Armor]]**
-* **[[Plasma Shields]]**
+* **[[Plasma Shields]]**  
+  
 **Requires [[Nexus]] to be built.**
