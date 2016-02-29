@@ -32,4 +32,4 @@ Production Hotkey: C
 **Produced at [[Stargate]]**  
 **Requires [[Fleet Beacon]] to be built.**  
 
-* Deck Capacity refers the maximum number of [[Interceptors]] the Carrier can have.  
+*Deck Capacity refers the maximum number of [[Interceptors]] the Carrier can have.  
