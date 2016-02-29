@@ -11,7 +11,7 @@ Logic Size: Large
 
 **Ground Damage: 8  
 Air Damage: 28  
-Damage Type: [[Explosive]] (Only Air)  
+Damage Type: [[Explosive]] (Air) - Normal (Ground)  
 Armor: 0** (Armored)  
 Range: 4  
 Sight: 8  
