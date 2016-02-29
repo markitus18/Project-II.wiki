@@ -11,5 +11,3 @@ The Nexus serves as the anchor for any Protoss colony. The working class units, 
   
 Produces:
 * Probe
-
-Investigates:
