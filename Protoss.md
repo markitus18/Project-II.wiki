@@ -25,7 +25,7 @@ _**Secundary**_
 
 [[Templar Archives]], [[Robotics Support Bay]] and [[Observatory]] will remain for the end due to the complexity of the units, Reaver (with bombs) and High Templars (skills).   
 
-[[Arbiter tribunal]] should be the last feature for the Protoss faction.
+[[Arbiter tribunal]] should be the last feature for the Protoss faction, and we may revise the abilities of the Arbiter at the very end of the project.
 
 ###Protoss units  
 _**Primary**_  
