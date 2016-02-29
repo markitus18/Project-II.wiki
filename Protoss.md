@@ -17,7 +17,7 @@ _**Secundary**_
 
 ### Advanced structures   
 _**Primary**_  
-* **[[Stargate]]** - Not being able to create Arbiter (at the very end only).   
+* **[[Stargate]]** - Not being able to create **[[Arbiter]]** (at the very end only).   
 
 _**Secundary**_  
 * **[[Robotics Facility]]** - Not being able to create Reaver or Observer(at the end only).  
