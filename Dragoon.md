@@ -17,7 +17,7 @@ Range: 4
 Sight: 8  
   
 **Upgrades:**  
-* **[[Singularity Charge]]**  
+* **[[Leg Enhancements]]**  
 
 **Stats:**  
 * **[[Ground Weapons]] (+2 for each level)**
