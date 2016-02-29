@@ -1,7 +1,7 @@
-Cost: 150 Mineral  
-Hit Points: 100  
-Plasma Shields: 100  
-Armor: 0 (Heavy)  
+Cost: **150 Mineral**  
+Hit Points: **100**  
+Plasma Shields: _**100**_  
+Armor: **0** (Heavy)  
 Tile Size : 2x2  
   
 Damage: 20  
