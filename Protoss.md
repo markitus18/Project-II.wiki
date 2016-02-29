@@ -6,7 +6,7 @@
 _**Primary**_  
 * **[[Nexus]]** - Complete.  
 * **[[Pylon]]** - Complete.     
-* **[[Gateway]]** - Not being able to create High Templars (Archion included, at the end only).   
+* **[[Gateway]]** - Not being able to create **[[High Templars]]** (**[[Archon]]** included, at the end only).   
 
 _**Secundary**_  
 * **[[Asimilator]]** - Complete.  
