@@ -19,6 +19,7 @@ _**Secundary**_
 ### Advanced structures   
 _**Primary**_  
 * **[[Stargate]]** - Not being able to create Arbiter (at the very end only).   
+
 _**Secundary**_  
 * **[[Robotics Facility]]** - Not being able to create Reaver or Observer(at the end only).  
 * **[[Fleet Beacon]]** - Complete, Disruption Web at the very end only.   
@@ -30,10 +31,10 @@ _**Secundary**_
 
 ###Protoss units  
 _**Primary**_  
-[[Probe]] - Complete.  
-[[Zealot]] - Complete.  
-[[Dragoon]] - Complete.   
-[[Scout]] - Complete.   
+* **[[Probe]]** - Complete.  
+* **[[Zealot]]** - Complete.  
+* **[[Dragoon]]** - Complete.   
+* **[[Scout]]** - Complete.   
 
 _**Secundary**_  
 [[Carrier]] - On progress.   
