@@ -6,7 +6,7 @@ Type: **Mechanical**
 Hit Points: 20   
 Plasma Shields: 20      
 Supply: 1  
-Build time: 20sec**    
+Build time: 20s**    
 Logic Size: Small   
 
 **Ground Attack: 5  
@@ -14,6 +14,10 @@ Air Attack: N/A
 Armor: 0** (Light)  
 Range: 1  
 Sight: 8  
+  
+**Stats:**  
+* **[[Ground Armor]] (+1 for each level)**  
+* **[[Plasma Shield]] (+1 for each level)**  
   
 Production Hotkey: E  
 **Produced at [[Nexus]]**
