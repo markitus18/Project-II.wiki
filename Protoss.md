@@ -37,12 +37,12 @@ _**Primary**_
 * **[[Scout]]** - Complete.   
 
 _**Secundary**_  
-[[Carrier]] - On progress.   
-[[Shuttle]] - Complete.   
-[[High Templar]] - (Only if possible) Without Hallucination skill.   
-[[Archon]] - (Only if possible) Complete.  
-[[Reaver]] - (Only if possible) Complete.  
-[[Observer]] - (Only if possible) Complete.  
+* **[[Carrier]]** - On progress.   
+* **[[Shuttle]]** - Complete.   
+* **[[High Templar]]** - (Only if possible) Without Hallucination skill.   
+* **[[Archon]]** - (Only if possible) Complete.  
+* **[[Reaver]]** - (Only if possible) Complete.  
+* **[[Observer]]** - (Only if possible) Complete.  
   
-The last unit should be the [[Arbiter]], due to the complexity in relation to the importance of the unit.  
-We may consider to add the [[Corsair]] (BroodWar unit), but only after the Arbiter.
+The last unit should be the **[[Arbiter]]**, due to the complexity in relation to the importance of the unit.  
+We may consider to add the **[[Corsair]]** (BroodWar unit), but only after the **[[Arbiter]]**.
