@@ -6,7 +6,7 @@ Tile Size: 2x3
   
 The Observatory provides the upgrades for the Observer. It also allows for the production of the Observer at the Robotics Facility.  
   
-Upgrades:  
+**Upgrades:**  
 * **[[Sensor Array]]**  
 * **[[Gravitic Booster]]**  
   
