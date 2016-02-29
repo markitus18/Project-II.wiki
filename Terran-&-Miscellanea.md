@@ -14,7 +14,7 @@ Units and elements that are not related to any faction.
 ###Basic Elements
 _**Primary**_  
 * **[[Minerals]]**  
-* **[[Vespene Gas]]**  
+* **[[Vespene Geyser]]**  
 
 _**Secundary**_  
 * **[[Critters]]** - Complete.  
