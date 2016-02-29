@@ -17,7 +17,7 @@ Sight: 8
   
 **Stats:**  
 * **[[Ground Armor]] (+1 for each level)**  
-* **[[Plasma Shield]] (+1 for each level)**  
+* **[[Plasma Shields]] (+1 for each level)**  
   
 Production Hotkey: E  
 **Produced at [[Nexus]]**
