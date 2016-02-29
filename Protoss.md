@@ -5,16 +5,16 @@ http://classic.battle.net/scc/protoss/pstats.shtml
 
 ### Basic structures
 _**Primary**_  
-* [[Nexus]] - Complete.  
-* [[Pylon]] - Complete.     
-* [[Gateway]] - Not being able to create High Templars (Archion included, at the end only).   
+* **[[Nexus]]** - Complete.  
+* **[[Pylon]]** - Complete.     
+* **[[Gateway]]** - Not being able to create High Templars (Archion included, at the end only).   
 
 _**Secundary**_  
-* [[Asimilator]] - Complete.  
-* [[Photon Cannon]] - Complete.   
-* [[Forge]] - Complete.   
-* [[Cybernetics Core]] - Complete.  
-* [[Shield Battery]] - Least priority.   
+* **[[Asimilator]]** - Complete.  
+* **[[Photon Cannon]]** - Complete.   
+* **[[Forge]]** - Complete.   
+* **[[Cybernetics Core]]** - Complete.  
+* **[[Shield Battery]]** - Least priority.   
 
 ### Advanced structures   
 _**Primary**_  
