@@ -22,7 +22,7 @@ Sight: 8
 **Stats:**  
 * **[[Ground Weapons]] (+2 for each level)**
 * **[[Ground Armor]] (+1 for each level)**  
-* **[[Plasma Shield]] (+1 for each level)**  
+* **[[Plasma Shields]] (+1 for each level)**  
   
 Production Hotkey: D  
 **Produced at [[Gateway]]**  
