@@ -12,9 +12,17 @@ Logic Size: Medium
 **Ground Damage: 20  
 Air Damage: 20  
 Damage Type: [[Explosive]]  
-Armor: 0** (Armored)  
+Armor: 1** (Armored)  
 Range: 4  
 Sight: 8  
+  
+**Upgrades:  
+* [[Singularity Charge]]  
+
+**Stats:  
+* [[Ground Weapons]] (+2 for each level)
+* [[Ground Armor]] (+1 for each level)  
+* [[Plasma Shield]] (+1 for each level)**  
   
 Production Hotkey: D  
 **Produced at [[Gateway]]**  
