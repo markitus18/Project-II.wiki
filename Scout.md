@@ -26,4 +26,4 @@ Sight: 8
 * **[[Plasma Shields]] (+1 for each level)**  
   
 Production Hotkey: S  
-**Produced at [[Gateway]]**  
+**Produced at [[Stargate]]**  
