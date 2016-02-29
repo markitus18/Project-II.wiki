@@ -9,6 +9,10 @@
 [[Zerg]]  
 Terran  
 
+**Game Modes**  
+[[Custom Classic]]  
+[[Capture the Flag]]  
+
 ## [[User Interface]]  
 [[Icons]]  
   
