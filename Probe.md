@@ -15,5 +15,5 @@ Armor: 0** (Light)
 Range: 1  
 Sight: 8  
   
-Production Hotkey: E
+Production Hotkey: E  
 **Produced at [[Nexus]]**
