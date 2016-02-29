@@ -10,7 +10,7 @@ _**Primary**_
 [[Gateway]] - Not being able to create High Templars (Archion included, at the end only).   
 _**Secundary**_  
 [[Asimilator]] - Complete.  
-[[Photon Cannon]] - Without Detector feature (not necessary).   
+[[Photon Cannon]] - Complete.   
 [[Forge]] - Complete.   
 [[Cybernetics Core]] - Complete.  
 
