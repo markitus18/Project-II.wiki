@@ -1,1 +1,1 @@
-[[Protoss]] [[Zerg]]
+[[Protoss]] - [[Zerg]] - [[Terran & Miscellanea]]
