@@ -6,20 +6,20 @@ Terran **may** appear on both game modes only as scripted units to make determin
 None.
 
 ###Terran Units   
-[[Marine]] - (Only if possible) Complete.  
+* **[[Marine]]** - (Only if possible) Complete.  
 
 
 # Miscellanea  
 Units and elements that are not related to any faction.
 ###Basic Elements
 _**Primary**_  
-[[Minerals]]  
-[[Vespene Gas]]  
+* **[[Minerals]]**  
+* **[[Vespene Gas]]**  
 _**Secundary**_  
-[[Critters]] - Complete.  
+* **[[Critters]]** - Complete.  
   
 ###Capture the Flag Only
 _**Primary**_  
-[[Beacon]]  
-[[Flag]]  
+* **[[Beacon]]**  
+* **[[Flag]]**    
  
