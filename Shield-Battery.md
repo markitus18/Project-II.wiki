@@ -1,6 +1,6 @@
 ![](http://classic.battle.net/images/battle/scc/protoss/pix/buildings/battery.gif)
 
-**Cost: 100   
+**Cost: 100 Mineral   
 Hit Points: 200   
 Plasma Shields: 200   
 Energy Points: 200   
