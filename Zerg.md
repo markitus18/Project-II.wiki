@@ -28,6 +28,7 @@ _**Secundary**_
 [[Scourge]] - Complete.  
 [[Infested Marine]] - Complete.  
 _**Hero**_  
-[[Torrasque]] - (Only if possible) Complete.
+[[Torrasque]] - (Only if possible) Complete.  
+[[Kerrigan]] - Scripted Unit.
 
 A complicated unit, but which would improve the difficulty of the game (more challenge) would be the [[Defiler]]. Blood Boil ability is something out of this world.   
