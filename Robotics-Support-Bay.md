@@ -6,7 +6,7 @@ Tile Size: 2x3
   
 The Robotics Support Bay provides upgrades for the Reaver and for the Shuttle. It also allows the Robotics Facility to produce the Reaver.  
   
-Upgrades:  
+**Upgrades:**  
 * **[[Scarab Damage]]**  
 * **[[Reaver Capacity]]**  
 * **[[Gravitic Drive]]**  
