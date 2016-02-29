@@ -23,6 +23,7 @@ Sight: 11
 
 **Upgrades:**  
 * **[[Carrier Capacity]]**   
+* **[[Graviton Catapult]]**  
 
 **Stats:**  
 * **[[Air Armor]] (+1 for each level)**  
