@@ -1,3 +1,5 @@
+![](http://classic.battle.net/images/battle/scc/protoss/pix/buildings/assimilator.gif)
+
 **Cost: 100 Mineral  
 Hit Points: 450  
 Plasma Shields: 450    
