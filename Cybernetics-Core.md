@@ -6,7 +6,7 @@ Tile Size: 2x3
   
 The Cybernetics Core provides upgrades for Air Weapons and Armor and the Singularity Charge Upgrade for increasing the Dragoon attack range. In addition, once the Cybernetics Core is constructed, the Gateway can begin production of Dragoons. The Cybernetics Core is also the key structure needed to proceed into the advanced tech tree of Protoss technology.  
   
-Upgrades:  
+**Upgrades:**  
 * **[[Air Weapons]]**  
 * **[[Air Armor]]**  
 * **[[Singularity Charge]]**  
