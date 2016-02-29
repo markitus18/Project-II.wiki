@@ -8,7 +8,7 @@
 [[Zerg]]  
 Terran  
 
-## [[UI]]  
+## [[User Interface]]  
 [[Icons]]  
 
 ## [[Code Reference]]  
