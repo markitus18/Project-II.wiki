@@ -1,0 +1,12 @@
+Cost: 150 Mineral  
+Hit Points: 500  
+Plasma Shields: 500  
+Armor: 1 (Heavy)  
+Tile Size: 3x3  
+  
+The Gateway is the portal through which the vanguard of the Protoss forces arrive. When resources are in abundance, a greater number of Gateways can be a huge asset to any Protoss colony.  
+  
+Produces:  
+*Zealot
+*Dragoon  
+*High Templar  
