@@ -18,15 +18,15 @@ _**Secundary**_
 
 ### Advanced structures   
 _**Primary**_  
-[[Stargate]] - Not being able to create Arbiter (at the very end only).   
+* **[[Stargate]]** - Not being able to create Arbiter (at the very end only).   
 _**Secundary**_  
-[[Robotics Facility]] - Not being able to create Reaver or Observer(at the end only).  
-[[Fleet Beacon]] - Complete, Disruption Web at the very end only.   
-[[Citadel of Adun]] - Complete.   
+* **[[Robotics Facility]]** - Not being able to create Reaver or Observer(at the end only).  
+* **[[Fleet Beacon]]** - Complete, Disruption Web at the very end only.   
+* **[[Citadel of Adun]]** - Complete.   
 
-[[Templar Archives]], [[Robotics Support Bay]] and [[Observatory]] will remain for the end due to the complexity of the units, Reaver (with bombs) and High Templars (skills).   
+**[[Templar Archives]]**, **[[Robotics Support Bay]]** and **[[Observatory]]** will remain for the end due to the complexity of the units, Reaver (with bombs) and High Templars (skills).   
 
-[[Arbiter tribunal]] should be the last feature for the Protoss faction, and we may revise the abilities of the Arbiter at the very end of the project.
+**[[Arbiter tribunal]]** should be the last feature for the Protoss faction, and we may revise the abilities of the **[[Arbiter]]** at the very end of the project.
 
 ###Protoss units  
 _**Primary**_  
