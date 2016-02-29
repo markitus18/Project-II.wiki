@@ -7,7 +7,6 @@
 **Races**     
 [[Protoss]]    
 [[Zerg]]  
-Terran  
 
 **Game Modes**  
 [[Custom Classic]]  
