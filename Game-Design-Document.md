@@ -5,6 +5,10 @@ Para hacer el juego “asequible”, vamos a escoger una selección de las unida
 ### [[Introduction]]
 ### [[FAQ Center]]  
    
+#Gameplay
+### [[Controls]]  
+### [[Events]]  
+  
 #Races
 ### [[Protoss]]   
 ### [[Zerg]]
