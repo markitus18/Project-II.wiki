@@ -2,7 +2,7 @@
 
 Type: **Air Vessel**  
 
-**See also: Interceptor**  
+**See also: [[Interceptor]]**  
 
 **Cost: 350 Mineral 250 Gas   
 Hit Points: 300   
@@ -13,6 +13,7 @@ Logic Size: Large
   
 **Ground Damage: N/A  
 Air Damage: N/A  
+Capacity: 4  
 Armor: 4** (Armored)  
 Range: 8  
 Sight: 11  
