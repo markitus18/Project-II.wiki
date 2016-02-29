@@ -1,3 +1,5 @@
+![](http://classic.battle.net/images/battle/scc/protoss/pix/buildings/photon.gif)
+
 **Cost: 150 Mineral  
 Hit Points: 100  
 Plasma Shields: 100  
