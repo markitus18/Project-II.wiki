@@ -1,0 +1,27 @@
+![](http://classic.battle.net/images/battle/scc/protoss/pix/units/carrier2.gif)
+
+Type: **Air Vessel**  
+
+**Cost: 350 Mineral 250 Gas   
+Hit Points: 300   
+Plasma Shields: 150      
+Supply: 6  
+Build time: 140s**    
+Logic Size: Large   
+  
+**Ground Damage: N/A  
+Air Damage: N/A  
+Armor: 4** (Armored)  
+Range: 8  
+Sight: 11  
+  
+**Upgrades:**  
+* **[[Carrier Capacity]]**   
+
+**Stats:**  
+* **[[Air Armor]] (+1 for each level)**  
+* **[[Plasma Shields]] (+1 for each level)**  
+  
+Production Hotkey: C  
+**Produced at [[Stargate]]**  
+**Requires [[Fleet Beacon]] to be built.**  
