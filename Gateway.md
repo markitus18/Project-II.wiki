@@ -11,4 +11,4 @@ The Gateway is the portal through which the vanguard of the Protoss forces arriv
 * **[[Dragoon]]**   
 * **[[High Templar]]**  
 
-Requires **[[Nexus]]** to be built.  
+**Requires [[Nexus]]** to be built.  
