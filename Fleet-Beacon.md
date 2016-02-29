@@ -10,6 +10,7 @@ The Fleet Beacon provides the Apial Sensor and Gravitic Thruster upgrades for th
 * **[[Apial Sensors]]**  
 * **[[Gravitic Thrusters]]**  
 * **[[Carrier Capacity]]**  
+* **[[Graviton Catapult]]**  
 * **Disruptor Web**
 * **[[Argus Jewel]]**  
   
