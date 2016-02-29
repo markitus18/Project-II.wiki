@@ -1,6 +1,6 @@
 ![](http://classic.battle.net/images/battle/scc/protoss/pix/units/scout2.gif)
 
-Type: **Starfighter**  
+Type: **Air Vessel**  
 
 **Cost: 275 Mineral 125 Gas   
 Hit Points: 150   
