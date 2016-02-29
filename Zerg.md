@@ -19,17 +19,19 @@ All the other buildings will be just decorative. Except the **[[Extractor]]**, t
 
 ###Zerg units  
 _**Primary**_  
-[[Zergling]] - Complete.  
-[[Hydralisk]] - Complete.   
-[[Mutalisk]] - unable to become Guardian.   
-_**Secundary**_  
-[[Drone]] - Core work: collect resources fictitious.   
-[[Overlord]] - Core work: patrol between two points.   
-[[Ultralisk]] - Complete.   
-[[Scourge]] - Complete.  
-[[Infested Marine]] - Complete.  
-_**Hero**_  
-[[Torrasque]] - (Only if possible) Complete.  
-[[Kerrigan]] - Scripted Unit.
+* **[[Zergling]]** - Complete.  
+* **[[Hydralisk]]** - Complete.   
+* **[[Mutalisk]]** - unable to become Guardian.   
 
-A complicated unit, but which would improve the difficulty of the game (more challenge) would be the [[Defiler]]. Blood Boil ability is something out of this world.   
+_**Secundary**_  
+* **[[Drone]]** - Core work: collect resources fictitious.   
+* **[[Overlord]]** - Core work: patrol between two points.   
+* **[[Ultralisk]]** - Complete.   
+* **[[Scourge]]** - Complete.  
+* **[[Infested Marine]]** - Complete.  
+  
+_**Hero**_  
+* **[[Kerrigan]]** - Scripted Unit.
+* **[[Torrasque]]** - (Only if possible) Complete.  
+
+A complicated unit, but which would improve the difficulty of the game (more challenge) would be the **[[Defiler]]**. **[[Blood Boil]]** ability is something out of this world.   
