@@ -13,7 +13,7 @@ _**Secundary**_
 * **[[Photon Cannon]]** - Complete.   
 * **[[Forge]]** - Complete.   
 * **[[Cybernetics Core]]** - Complete.  
-* **[[Shield Battery]]** - Least priority.   
+* **[[Shield Battery]]** - Complete, least priority.   
 
 ### Advanced structures   
 _**Primary**_  
