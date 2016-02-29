@@ -2,6 +2,8 @@
 
 Type: **Air Vessel**  
 
+**See also: Interceptor**  
+
 **Cost: 350 Mineral 250 Gas   
 Hit Points: 300   
 Plasma Shields: 150      
@@ -15,6 +17,9 @@ Armor: 4** (Armored)
 Range: 8  
 Sight: 11  
   
+Abilities:  
+* **[[Interceptor]]** - Allows Carrier to build an Interceptor.
+
 **Upgrades:**  
 * **[[Carrier Capacity]]**   
 
