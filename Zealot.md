@@ -6,14 +6,23 @@ Type: **Biological**
 Hit Points: 100   
 Plasma Shields: 60      
 Supply: 2  
-Build time: 40sec**    
+Build time: 40s**    
 Logic Size: Small   
 
 **Ground Attack: 16 (8x2)  
 Air Attack: N/A  
+Damage Type: Normal  
 Armor: 1** (Light)  
 Range: 1  
 Sight: 7  
+  
+**Upgrades:**  
+* **[[Leg Enhancements]]**  
+
+**Stats:**  
+* **[[Ground Weapons]] (+2 for each level)**
+* **[[Ground Armor]] (+1 for each level)**  
+* **[[Plasma Shield]] (+1 for each level)**  
   
 Production Hotkey: Z  
 **Produced at [[Gateway]]**
