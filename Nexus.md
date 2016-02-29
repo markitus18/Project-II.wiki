@@ -7,3 +7,6 @@ Armor: 1 (Heavy)
 Tile Size: 3x4   
 
 The Nexus serves as the anchor for any Protoss colony. The working class units, Probes, are produced here and all gathered resources are desposited here.  
+
+Produces:
+* Probe
