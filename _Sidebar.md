@@ -1,7 +1,8 @@
 ## [[Game Design Document]]  
-**Main Menu**  
-[[Starting Game]]  
-[[Map selection Screen]]  
+**Gameplay**  
+[[Core Features]]  
+[[Controls]]  
+[[Events]]  
  
 **Races**     
 [[Protoss]]    
@@ -10,5 +11,8 @@ Terran
 
 ## [[User Interface]]  
 [[Icons]]  
-
+  
+**Main Menu**  
+[[Starting Game]]  
+[[Map Selection Screen]]  
 ## [[Code Reference]]  
