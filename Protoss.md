@@ -1,6 +1,6 @@
 # PROTOSS
  
-[Link to Unit Stats](http://classic.battle.net/scc/protoss/pstats.shtml)  
+[Link to Protoss Unit Stats](http://classic.battle.net/scc/protoss/pstats.shtml)  
 
 ### Basic structures
 _**Primary**_  
