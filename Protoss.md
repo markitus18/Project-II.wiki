@@ -7,12 +7,12 @@ _**Primary**_
 * **[[Nexus]]** - Complete.  
 * **[[Pylon]]** - Complete.     
 * **[[Gateway]]** - Not being able to create **[[High Templars]]** (**[[Archon]]** included, at the end only).   
+* **[[Cybernetics Core]]** - Complete.  
 
 _**Secundary**_  
 * **[[Asimilator]]** - Complete.  
 * **[[Photon Cannon]]** - Complete.   
 * **[[Forge]]** - Complete.   
-* **[[Cybernetics Core]]** - Complete.  
 * **[[Shield Battery]]** - Complete, least priority.   
 
 ### Advanced structures   
