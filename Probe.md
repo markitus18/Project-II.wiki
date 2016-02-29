@@ -11,9 +11,9 @@ Logic Size: Small
 
 **Ground Attack: 5  
 Air Attack: N/A  
-Base Armor: 0 (Light)  
+Armor: 0** (Light)  
 Range: 1  
-Sight: 8**  
+Sight: 8  
   
 Production Hotkey: E
 **Produced at [[Nexus]]**
