@@ -13,7 +13,7 @@ Logic Size: Large
   
 **Ground Damage: N/A  
 Air Damage: N/A  
-Capacity: 4  
+Deck Capacity*: 4  
 Armor: 4** (Armored)  
 Range: 8  
 Sight: 11  
@@ -31,3 +31,5 @@ Sight: 11
 Production Hotkey: C  
 **Produced at [[Stargate]]**  
 **Requires [[Fleet Beacon]] to be built.**  
+
+* Deck Capacity refers the maximum number of [[Interceptors]] the Carrier can have.  
