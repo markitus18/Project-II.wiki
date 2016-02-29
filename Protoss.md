@@ -13,8 +13,7 @@ _**Secundary**_
 [[Photon Cannon]] - Complete.   
 [[Forge]] - Complete.   
 [[Cybernetics Core]] - Complete.  
-
-Recommended to leave Shield Battery for the end, and only if we have time enough.   
+[[Shield Battery]] - Least priority.   
 
 ### Advanced structures   
 _**Primary**_  
