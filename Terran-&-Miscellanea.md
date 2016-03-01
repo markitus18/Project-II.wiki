@@ -13,7 +13,7 @@ None.
 Units and elements that are not related to any faction.
 ###Basic Elements
 _**Primary**_  
-* **[[Minerals]]**  
+* **[[Mineral]]**  
 * **[[Vespene Geyser]]**  
 
 _**Secundary**_  
