@@ -1,5 +1,5 @@
 
-![](http://classic.battle.net/images/battle/scc/protoss/pix/popup/upgrade-airarmor.gif)  
+![](http://classic.battle.net/images/battle/scc/protoss/pix/upgrades/fs3.gif)  
   
 Increases the armor of **[[Protoss]]** air units.  
 
