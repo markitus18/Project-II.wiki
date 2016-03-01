@@ -11,11 +11,19 @@ Logic Size: Large
   
 **Ground Damage: N/A  
 Air Damage: N/A  
-Cargo Capacity: 8  
+Cargo Capacity: 8 slots  
 Armor: 1** (Armored)  
 Sight: 8  
 [[Speed]]: 4.44  
   
+**Units Cargo Mass:**  
+* **[[Probe]]** - 1 slot  
+* **[[Zealot]]** - 2 slots  
+* **[[Dragoon]]** - 4 slots  
+* **[[High Templar]]** - 2 slots  
+* **[[Reaver]]** - 4 slots  
+* **[[Archon]]** - 4 slots  
+
 **Upgrades:**  
 * **[[Gravitic Drive]]**    
 
