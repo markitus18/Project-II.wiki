@@ -1,4 +1,4 @@
-![](http://classic.battle.net/images/battle/scc/protoss/pix/units/scout2.gif)
+![](http://classic.battle.net/images/battle/scc/protoss/pix/units/arbiter2.gif)
 
 Type: **Air Vessel**  
 
