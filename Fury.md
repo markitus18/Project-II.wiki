@@ -1,4 +1,5 @@
-Whenever **[[Infested Kerrigan]]** attacks an structure, her stats increase.
+Whenever **[[Infested Kerrigan]]** attacks an structure, her stats increase.  
+
 Each attack to structures temporarily increases Kerrigan's attack speed by 10% and 25 damage. Can stack up to 3 times, that means 30% increased attack speed and 75 extra damage.  
 
 **Energy Cost: 0**
