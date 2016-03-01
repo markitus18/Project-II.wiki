@@ -14,4 +14,5 @@ Level 2 - Requires [[Fleet Beacon]].**
 Level 3 - Research Time: 220s  
 Level 3 - Requires [[Fleet Beacon]].**  
   
+Investigation Hotkey: E  
 **Can be researched at [[Cybernetics Core]].**  
