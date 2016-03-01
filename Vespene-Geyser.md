@@ -8,4 +8,6 @@ In order to transport and store vespene **[[Gas]]**, it must first be sealed in 
 
 Only one worker unit can be inside the building collecting at any one time, but multiple workers can be queued up to mine from it. Depending on the exact distance from the nearest base, the optimal number of units to be sent to a Geyser is three or four.
 
-Once the fixed amount of gas is expended, the source is said to be depleted, and the workers get a quarter of the normal amount. Generally speaking, the more advanced a unit or structure is, the more vespene gas it requires to produce. Flying units and spellcasters require large amounts of vespene to create.
+Once the fixed amount of gas is expended, the source is said to be depleted, and the workers get a quarter of the normal amount.
+
+Generally speaking, the more advanced a unit or structure is, the more **Vespene [[Gas]]** it requires to produce. Flying units and spellcasters require large amounts of vespene to create.
