@@ -1,6 +1,6 @@
 ![](http://classic.battle.net/images/battle/scc/protoss/pix/buildings/cybercore.gif)
 
-**Cost: 200 Mineral  
+**Cost: 200 [[Mineral]]  
 Hit Points: 500  
 Plasma Shields: 500  
 Armor: 1** (Heavy)  
