@@ -8,7 +8,7 @@ The Robotics Support Bay provides upgrades for the **[[Reaver]]** and for the **
   
 **Upgrades:**  
 * **[[Scarab Damage]]**  
-* **[[Reaver Capacity]]**  
+* **[[Increased Reaver Capacity]]**  
 * **[[Gravitic Drive]]**  
   
 **Requires [[Robotics Facility]] to be built.**  
