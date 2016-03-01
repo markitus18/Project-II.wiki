@@ -10,7 +10,7 @@ _**Primary**_
 * **[[Cybernetics Core]]** - Complete.  
 
 _**Secundary**_  
-* **[[Asimilator]]** - Complete.  
+* **[[Assimilator]]** - Complete.  
 * **[[Photon Cannon]]** - Complete.   
 * **[[Forge]]** - Complete.   
 * **[[Shield Battery]]** - Complete, least priority.   
