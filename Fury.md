@@ -5,5 +5,5 @@ Each attack to structures temporarily increases Kerrigan's attack speed by 10% a
 
 **Kerrigan's [[Cooldown]]: 22**  
 **Kerrigan's max [[Cooldown]] with Fury: 15**  
-**Kerrigan's Damage: 50**
-**Kerrigan's max Damage with Fury: 125**
+**Kerrigan's Damage: 50**  
+**Kerrigan's max Damage with Fury: 125**  
