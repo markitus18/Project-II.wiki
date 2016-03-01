@@ -1,7 +1,7 @@
 
 ![](http://classic.battle.net/images/battle/scc/protoss/pix/upgrades/fs3.gif)  
   
-Increases the armour of shields of all **[[Protoss]] units and structures.
+Increases the armour of shields of all **[[Protoss]]** units and structures.
 
 **Level 1 - Cost: 200 [[Mineral]] 200 [[Gas]]  
 Level 1 - Research Time: 160s**  
