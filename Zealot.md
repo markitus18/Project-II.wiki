@@ -16,7 +16,7 @@ Damage Type: Normal
 Armor: 1** (Light)  
 Range: 1  
 Sight: 7  
-Speed: 4   
+[[Speed]]: 4   
   
 **Upgrades:**  
 * **[[Leg Enhancements]]**  
