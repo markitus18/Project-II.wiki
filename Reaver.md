@@ -27,10 +27,9 @@ Sight: 10
 * **[[Scarab Damage]]**  
 
 **Stats:**  
-* **[[Ground Weapons]] (+2 for each level)**
 * **[[Ground Armor]] (+1 for each level)**  
 * **[[Plasma Shields]] (+1 for each level)**  
   
-Production Hotkey: D  
-**Produced at [[Gateway]]**  
-**Requires [[Cybernetics Core]] to be built.**  
+Production Hotkey: V  
+**Produced at [[Robotics Facility]]**  
+**Requires [[Robotics Support Bay]] to be built.**  
