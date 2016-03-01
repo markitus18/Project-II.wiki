@@ -1,4 +1,4 @@
-**Cost: 150 Mineral  150 Gas  
+**Cost: 150 [[Mineral]]  150 [[Gas]]  
 Hit Points: 600  
 Plasma Shields: 600  
 Armor: 1** (Heavy)  
