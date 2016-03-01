@@ -2,7 +2,7 @@
 
 Type: **Air Vessel**  
 
-**Cost: 275 Mineral 125 Gas   
+**Cost: 275 [[Mineral]] 125 [[Gas]]   
 Hit Points: 150   
 Plasma Shields: 100      
 Supply: 3  
