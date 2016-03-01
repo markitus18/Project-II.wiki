@@ -23,4 +23,4 @@ Sight: 8
 * **[[Plasma Shields]] (+1 for each level)**  
   
 Production Hotkey: N/A  
-**Requires 2 [[High Templar]] to be built.**  
+**Requires 2 [[High Templar]]s to be built.**  
