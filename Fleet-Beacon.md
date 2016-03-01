@@ -4,7 +4,7 @@ Plasma Shields: 500
 Armor: 1** (Heavy)  
 Tile Size: 2x3
   
-The Fleet Beacon provides the Apial Sensor and Gravitic Thruster upgrades for the Scout, Increased Carrier Capacity upgrade for the **[[Carrier]]** and the Argus Jewel Upgrade for the **[[Corsair]]**. The Disruption Web Ability is also developed here for the **[[Corsair]]**. Once the Fleet Beacon is constructed, the Carrier can be produced at the **[[Stargate]]**.  
+The Fleet Beacon provides the Apial Sensor and Gravitic Thruster upgrades for the **[[Scout]]**, Increased Carrier Capacity upgrade for the **[[Carrier]]** and the Argus Jewel Upgrade for the **[[Corsair]]**. The Disruption Web Ability is also developed here for the **[[Corsair]]**. Once the Fleet Beacon is constructed, the Carrier can be produced at the **[[Stargate]]**.  
   
 **Upgrades:**  
 * **[[Apial Sensors]]**  
