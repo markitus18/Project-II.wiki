@@ -1,4 +1,4 @@
-:rewind: 
+[[:rewind:Protoss]] 
 
 **Cost: 150 [[Mineral]]  100 [[Gas]]  
 Hit Points: 450  
