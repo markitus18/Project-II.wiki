@@ -1,6 +1,6 @@
 ![](http://classic.battle.net/images/battle/scc/protoss/pix/buildings/pylon.gif)
 
-**Cost: 100 Mineral   
+**Cost: 100 [[Mineral]]   
 Hit Points: 300   
 Plasma Shields: 300  
 Armor: 1** (Heavy)   
