@@ -2,7 +2,7 @@
 
 Type: **Biological**  
 
-**Hit Points: 400       
+**Hit Points: 400**       
 Logic Size: Medium (Real: Small)   
 
 **Ground Damage: 50  
