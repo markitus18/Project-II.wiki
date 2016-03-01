@@ -19,6 +19,9 @@ Range: 5
 Sight: 9  
 [[Speed]]: 6.67  
   
+**Abilities:**  
+* **Disruptor Web**  
+
 **Upgrades:**  
 * **[[Argus Jewel]]**  
 
