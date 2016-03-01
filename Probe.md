@@ -9,8 +9,10 @@ Supply: 1
 Build time: 20s**    
 Logic Size: Small   
 
-**Ground Attack: 5  
-Air Attack: N/A  
+**Ground Damage: 5  
+Air Damage: N/A  
+Damage Type: Normal
+[[Cooldown]]: 22
 Armor: 0** (Light)  
 Range: 1  
 Sight: 8  
