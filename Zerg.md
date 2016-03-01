@@ -5,6 +5,7 @@
 ###Structures   
 _**Primary**_  
 * **[[Hatchery]]** - Scripted building.  
+* **[[Hive]]** - Scripted building.
 
 _**Secundary**_  
 * **[[Hydralisk Den]]** - Scripted building.  
