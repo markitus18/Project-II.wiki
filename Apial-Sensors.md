@@ -1,7 +1,7 @@
 
 ![](http://classic.battle.net/images/battle/scc/protoss/pix/popup/upgrade-apsensor.gif)  
 
-Increases **[Scout]]** Sight Range by 25%.   
+Increases **[[Scout]]** Sight Range by 25%.   
 
 **Cost: 100 [[Mineral]] 100 [[Gas]]  
 Research Time: 166s**  
