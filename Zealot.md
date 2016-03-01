@@ -12,6 +12,7 @@ Logic Size: Small
 **Ground Attack: 16 (8x2)  
 Air Attack: N/A  
 Damage Type: Normal  
+[[Cooldown]]: 22  
 Armor: 1** (Light)  
 Range: 1  
 Sight: 7  
