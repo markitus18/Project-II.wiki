@@ -16,6 +16,7 @@ Damage Type: [[Explosive]] (Air) - Normal (Ground)
 Armor: 0** (Armored)  
 Range: 4  
 Sight: 8  
+[[Speed]]: 5  
   
 **Upgrades:**  
 * **[[Apial Sensors]]**  
