@@ -1,4 +1,4 @@
-![](http://classic.battle.net/images/battle/scc/terran/pix/Marine1.jpg)
+![](http://vignette4.wikia.nocookie.net/starcraft/images/f/fa/Marine_SC1_Art2.jpg/revision/latest?cb=20100420215814)
 
 Type: **Biological**  
 
