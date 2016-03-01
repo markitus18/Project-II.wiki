@@ -1,6 +1,6 @@
 ![](http://vignette2.wikia.nocookie.net/starcraft/images/9/9c/Vespene_SC1_Game1.jpg/revision/latest?cb=20080626210549)  
  
-**Vespene Geysers** may be found near **[[Mineral]]**.
+**Vespene [[Gas]]** can be harvested from **Vespene Geysers**.
 
 **Tile Size: 2x4**  
 
