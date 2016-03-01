@@ -4,7 +4,7 @@
 
 **Tile Size: 2x4**  
 
-In order to transport and store vespene **[[Gas]]**, it must first be sealed in a container, either a tank, box or sac depending on the race. Each race has a type of structure for performing this conversion: the **Terran** refinery, the **[[Zerg]]** **[[Extractor]]**, and the **[[Protoss]]** **[[Assimilator]]**.
+In order to transport and store vespene **[[Gas]]**, it must first be sealed in a container, either a tank, box or sac depending on the race. Each race has a type of structure for performing this conversion: the **Terran** **Refinery**, the **[[Zerg]]** **[[Extractor]]**, and the **[[Protoss]]** **[[Assimilator]]**.
 
 Only one worker unit can be inside the building collecting at any one time, but multiple workers can be queued up to mine from it. Depending on the exact distance from the nearest base, the optimal number of units to be sent to a Geyser is three or four.
 
