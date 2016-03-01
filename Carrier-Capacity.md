@@ -1,5 +1,5 @@
 
-![](http://classic.battle.net/images/battle/scc/protoss/pix/popup/upgrade-apsensor.gif)  
+![](http://classic.battle.net/images/battle/scc/protoss/pix/popup/upgrade-carriercap.gif)  
 
 Increases the number of **[[Interceptor]]**s **[[Carrier]]** can hold at once. +4 max Interceptors   
 
