@@ -2,7 +2,7 @@
 
 Type: **Biological**  
 
-**Cost: 100 Mineral   
+**Cost: 100 [[Mineral]]   
 Hit Points: 100   
 Plasma Shields: 60      
 Supply: 2  
