@@ -10,4 +10,5 @@ Only one worker unit can be inside the building collecting at any one time, but 
 
 Once the fixed amount of gas is expended, the source is said to be depleted, and the workers get a quarter of the normal amount.
 
-Generally speaking, the more advanced a unit or structure is, the more **Vespene [[Gas]]** it requires to produce. Flying units and spellcasters require large amounts of vespene to create.
+**Normal Ammount: 8  
+Reduced Ammount: 2**  
