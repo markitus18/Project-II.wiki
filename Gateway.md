@@ -1,6 +1,6 @@
 ![](http://classic.battle.net/images/battle/scc/protoss/pix/buildings/gateway.gif)
 
-**Cost: 150 Mineral  
+**Cost: 150 [[Mineral]]  
 Hit Points: 500  
 Plasma Shields: 500  
 Armor: 1** (Heavy)  
