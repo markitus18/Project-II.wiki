@@ -16,7 +16,7 @@ Damage Type: [[Explosive]]
 Armor: 1** (Armored)  
 Range: 4  
 Sight: 8  
-Speed: 5.25  
+[[Speed]]: 5.25  
   
 **Upgrades:**  
 * **[[Singularity Charge]]**  
