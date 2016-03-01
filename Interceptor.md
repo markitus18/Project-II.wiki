@@ -2,7 +2,7 @@ Type: **Robotic Air Vessel**
 
 **See also: [[Carrier]]**  
 
-**Cost: 25 Mineral   
+**Cost: 25 [[Mineral]]   
 Hit Points: 40   
 Plasma Shields: 40      
 Supply: 0  
