@@ -2,7 +2,7 @@
   
 **Minerals** are a form of crystal resource.  
   
-**Tile Size: 2x1**  
+**Tile Size: 1x2**  
 
 Eeach player starts with 50 minerals, which is the cost of a **[[Probe]]**. Usually, the starting stock is spent in training a new worker. Though it is not universal, a typical mineral patch consists of eight mineral deposits with 1500 units of minerals each.
 
