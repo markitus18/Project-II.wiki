@@ -1,10 +1,10 @@
-![](http://vignette4.wikia.nocookie.net/starcraft/images/f/fa/Marine_SC1_Art2.jpg/revision/latest?cb=20100420215814)
+![](https://upload.wikimedia.org/wikipedia/en/c/cc/UED_Marine_(StarCraft).jpg)
 
 Type: **Biological**  
 
 **Cost: 50 [[Mineral]]   
 Hit Points: 40   
-Supply: 1  
+Supply: 1**  
 Logic Size: Small   
 
 **Ground Damage: 6  
