@@ -1,3 +1,5 @@
+![](http://i.imgur.com/OKQPy.png)
+
 **Critters are neutral**, mostly harmless creatures found on various worlds in the StarCraft universe.  
   
 Critters play very little role in the game itself, as they cannot defend themselves and grant no reward for attacking them.  
