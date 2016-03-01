@@ -17,3 +17,5 @@ Range: 1
 **Stats:**  
 * **[[Melee Attacks]] (+1 for each level)**
 * **[[Carapace]] (+2 for each level)**  
+
+**Quote:** "I'll kill you myself."
