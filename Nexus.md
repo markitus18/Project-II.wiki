@@ -1,6 +1,6 @@
 ![](http://classic.battle.net/images/battle/scc/protoss/pix/buildings/nexus.gif)
 
-**Cost: 400 Mineral  
+**Cost: 400 [[Mineral]]  
 Hit Points: 750  
 Plasma Shields: 750  
 Armor: 1** (Heavy)  
