@@ -9,8 +9,7 @@ Supply: 2
 Build time: 40s**    
 Logic Size: Large   
   
-**Ground Damage: N/A  
-Air Damage: N/A  
+**Damage: N/A  
 Cargo Capacity: 8 slots  
 Armor: 1** (Armored)  
 Sight: 8  
