@@ -17,8 +17,8 @@ Range: 1
   
 **Abilities:**  
 * **[[Psionic Storm]]**  
-* **[[Fury]] (Passive)**  
-* **[[Sturdy Carapace]] (Passive)**  
+* **(Passive) [[Fury]]**  
+* **(Passive) [[Sturdy Carapace]]**  
 
 **Stats:**  
 * **[[Melee Attacks]] (+1 for each level)**
