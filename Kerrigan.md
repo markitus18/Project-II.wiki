@@ -1,0 +1,19 @@
+![](http://vignette1.wikia.nocookie.net/starcraft/images/b/b8/Infested_Kerrigan_SC1_wireframe.jpg/revision/latest/scale-to-width-down/225?cb=20110102195914&format=webp)
+
+Type: **Biological**  
+
+**Hit Points: 400       
+Logic Size: Medium (Real: Small)   
+
+**Ground Damage: 50  
+Air Damage: N/A  
+Damage Type: Normal  
+Armor: 8** (Light)  
+Range: 1    
+  
+**Abilities:**  
+* **[[Psionic Storm]]**  
+
+**Stats:**  
+* **[[Melee Attacks]] (+1 for each level)**
+* **[[Carapace]] (+2 for each level)**  
