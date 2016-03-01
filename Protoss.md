@@ -24,7 +24,7 @@ _**Secundary**_
 * **[[Fleet Beacon]]** - Complete, Disruption Web at the very end only.   
 * **[[Citadel of Adun]]** - Complete.   
 
-**[[Templar Archives]]**, **[[Robotics Support Bay]]** and **[[Observatory]]** will remain for the end due to the complexity of the units, Reaver (with bombs) and High Templars (skills).   
+**[[Templar Archives]]**, **[[Robotics Support Bay]]** and **[[Observatory]]** will remain for the end due to the complexity of the units, **[[Reaver]]** (with bombs) and **[[High Templar]]** (skills).   
 
 **[[Arbiter tribunal]]** should be the last feature for the Protoss faction, and we may revise the abilities of the **[[Arbiter]]** at the very end of the project.
 
