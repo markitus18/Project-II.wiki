@@ -4,7 +4,7 @@ Type: **Psionic**
 
 **Hit Points: 10   
 Plasma Shields: 350      
-Supply: 2  
+Supply: 4  
 Build time: 20s**    
 Logic Size: Large   
 
