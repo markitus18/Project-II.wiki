@@ -1,7 +1,7 @@
   
 ![](http://classic.battle.net/images/battle/scc/protoss/pix/popup/upgrade-airweapons.gif)  
   
-Increase the damage of **[[Protoss]]** air units.
+Increase the damage of **[[Protoss]]** air units.  
 
 **Level 1 - Cost: 100 [[Mineral]] 100 [[Gas]]  
 Level 1 - Research Time: 160s**  
