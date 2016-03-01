@@ -1,0 +1,1 @@
+![](http://wiki.teamliquid.net/commons/images/b/ba/Explosive.png)
