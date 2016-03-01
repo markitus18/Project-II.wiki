@@ -24,3 +24,4 @@ Sight: 9
   
 Production Hotkey: O  
 **Produced at [[Robotics Facility]]**  
+**Requires [[Observatory]] to be built.**
