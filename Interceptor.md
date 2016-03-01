@@ -21,5 +21,5 @@ Sight: 6
 * **[[Air Armor]] (+1 for each level)**  
 * **[[Plasma Shields]] (+1 for each level)**  
   
-Production Hotkey: I (i)  
+Production Hotkey: I   
 **Produced at [[Carrier]]**  
