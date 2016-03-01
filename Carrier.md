@@ -4,7 +4,7 @@ Type: **Air Vessel**
 
 **See also: [[Interceptor]]**  
 
-**Cost: 350 Mineral 250 Gas   
+**Cost: 350 [[Mineral]] 250 [[Gas]]   
 Hit Points: 300   
 Plasma Shields: 150      
 Supply: 6  
