@@ -10,8 +10,10 @@ Logic Size: Medium (Real: Small)
 **Ground Damage: 50  
 Air Damage: N/A  
 Damage Type: Normal  
+[[Cooldown]]: 22   
 Armor: 8** (Light)  
 Range: 1    
+[[Speed]]: 4    
   
 **Abilities:**  
 * **[[Psionic Storm]]**  
