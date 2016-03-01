@@ -13,7 +13,7 @@ Logic Size: Large
 **Ground Damage: 10  
 Air Damage: 10  
 Damage Type: [[Explosive]]  
-[[Cooldown]]: 45
+[[Cooldown]]: 45  
 Armor: 1** (Armored)  
 Range: 5  
 Sight: 9  
