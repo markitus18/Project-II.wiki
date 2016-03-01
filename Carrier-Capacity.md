@@ -1,7 +1,7 @@
 
 ![](http://classic.battle.net/images/battle/scc/protoss/pix/popup/upgrade-apsensor.gif)  
 
-Increases the number of **[[Interceptor]]**s **[[Carriers]]** can hold at once. +4 max Interceptors   
+Increases the number of **[[Interceptor]]**s **[[Carrier]]** can hold at once. +4 max Interceptors   
 
 **Cost: 100 [[Mineral]] 100 [[Gas]]  
 Research Time: 100s**  
