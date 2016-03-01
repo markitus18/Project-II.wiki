@@ -22,5 +22,5 @@ Sight: 9
 * **[[Air Armor]] (+1 for each level)**  
 * **[[Plasma Shields]] (+1 for each level)**  
   
-Production Hotkey: S  
+Production Hotkey: O  
 **Produced at [[Robotics Facility]]**  
