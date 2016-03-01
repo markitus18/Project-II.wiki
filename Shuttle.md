@@ -11,11 +11,10 @@ Logic Size: Large
   
 **Ground Damage: N/A  
 Air Damage: N/A  
-Deck Capacity*: 4  
-Armor: 4** (Armored)  
-Range: 8  
-Sight: 11  
-[[Speed]]: 3.33  
+Cargo Capacity: 8  
+Armor: 1** (Armored)  
+Sight: 8  
+[[Speed]]: 4.44  
   
 **Upgrades:**  
 * **[[Gravitic Drive]]**    
@@ -25,5 +24,4 @@ Sight: 11
 * **[[Plasma Shields]] (+1 for each level)**  
   
 Production Hotkey: S  
-**Produced at [[Stargate]]**  
-**Requires [[Fleet Beacon]] to be built.**  
+**Produced at [[Robotics Facility]]**  
