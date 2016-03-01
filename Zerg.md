@@ -4,7 +4,7 @@
 
 ###Structures   
 _**Primary**_  
-* **[[Hatchery]]** - Scripted building.  
+* **[[Lair]]** - Scripted building.  
 * **[[Hive]]** - Scripted building.
 
 _**Secundary**_  
