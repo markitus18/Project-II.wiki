@@ -2,5 +2,5 @@ Each attack temporarily increases Kerrigan's attack speed by 15%. Can stack up t
 
 **Energy Cost: 0**
 
-**Kerrigan's [[Cooldown]] base: 22**  
+**Kerrigan's [[Cooldown]]: 22**  
 **Kerrigan's max [[Cooldown]] with Fury: 6**  
