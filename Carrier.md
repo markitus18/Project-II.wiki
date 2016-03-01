@@ -17,6 +17,7 @@ Deck Capacity*: 4
 Armor: 4** (Armored)  
 Range: 8  
 Sight: 11  
+[[Speed]]: 3.33  
   
 **Abilities:**  
 * **[[Interceptor]]** - Allows Carrier to build an Interceptor.
