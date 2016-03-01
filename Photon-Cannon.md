@@ -7,7 +7,7 @@ Armor: 0** (Heavy)
 Tile Size: 2x2  
   
 **Damage: 20  
-Damage Type: Normal
+Damage Type: Normal  
 [[Cooldown]]: 22**  
 Detection Range: 7    
   
