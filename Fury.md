@@ -1,4 +1,4 @@
-Each attack temporarily increases Kerrigan's attack speed by 15%. Can stack up to 75% increased attack speed.  
+Each attack to buildings temporarily increases Kerrigan's attack speed by 15%. Can stack up to 75% increased attack speed.  
 
 **Energy Cost: 0**
 
