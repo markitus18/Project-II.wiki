@@ -16,6 +16,7 @@ Damage Type: Normal
 Armor: 0** (Light)  
 Range: 1  
 Sight: 8  
+[[Speed]]: 5  
   
 **Stats:**  
 * **[[Ground Armor]] (+1 for each level)**  
