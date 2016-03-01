@@ -2,7 +2,7 @@
 
 Type: **Mechanical**  
 
-**Cost: 50 Mineral   
+**Cost: 50 [[Mineral]]   
 Hit Points: 20   
 Plasma Shields: 20      
 Supply: 1  
