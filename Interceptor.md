@@ -16,6 +16,7 @@ Damage Type: Normal
 Armor: 4** (Armored)  
 Range: 4  
 Sight: 6  
+[[Speed]]: 13.33
 
 **Stats:**  
 * **[[Air Weapons]] (+1 for each level)**  
