@@ -1,6 +1,6 @@
 ![](http://vignette1.wikia.nocookie.net/starcraft/images/b/b8/Infested_Kerrigan_SC1_wireframe.jpg/revision/latest/scale-to-width-down/225?cb=20110102195914&format=webp)
 
-_Infested Kerrigan may spawn when the three Hives of the top-right base are destroyed. When she spawns, the camera should focus her. The player will listen the quote: "I'll kill you myself."_
+_Infested Kerrigan may spawn when the three [[Hive]]s of the top-right base are destroyed. When she spawns, the camera should focus her. The player will listen the quote: "I'll kill you myself."_
 
 Type: **Biological**  
 
