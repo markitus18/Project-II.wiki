@@ -1,6 +1,6 @@
 ![](http://classic.battle.net/images/battle/scc/protoss/pix/buildings/forge.gif)
 
-**Cost: 150 Mineral  
+**Cost: 150 [[Mineral]]  
 Hit Points: 550  
 Plasma Shields: 550  
 Armor: 1** (Heavy)  
