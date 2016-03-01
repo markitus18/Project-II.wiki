@@ -24,6 +24,6 @@
 ![Pylons](http://i.imgur.com/qKs71WZ.png)  
 
 # Recursos i minimapa
-Tenir en compte:
-El Hover sobre recursos es de color groc
+Tenir en compte:  
+* El Hover sobre recursos es de color groc  
 ![](http://playwares.com/files/attach/images/25506992/560/910/038/4952b3a7373811d883089095576c3ae6.JPG)
