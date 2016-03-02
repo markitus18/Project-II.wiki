@@ -17,6 +17,7 @@ Range: 1
   
 **Abilities:**  
 * **[[Psionic Storm]]**  
+* **[[Explosion Antimateria]]**  
 * **(Passive) [[Fury]]**  
 * **(Passive) [[Sturdy Carapace]]**  
 
