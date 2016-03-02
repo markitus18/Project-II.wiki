@@ -4,7 +4,7 @@ Mega-Boss turns totally invisible (Detector ability can't detect it) for 2 secon
 
 After 10 seconds, the fake Mega-Boss **will explode**, applying **[[Blood Boil]]** to any unit in the area. The other Mega-Boss will continue its path.    
 
-**Cast: Every X time.  
+**Cast: At 39%, 10%.  
 Area: 1/3 Area of a Nuke**  
 
 This will grant him some survavility and piss-off the player.  
