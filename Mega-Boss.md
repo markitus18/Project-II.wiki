@@ -20,6 +20,7 @@ Range: 1
 * **[[Antimatter Explosion]]**  
 * **[[Dispersion Implosion]]**  
 * **[[Shockwave]]**  
+* **[[Not Even Close]]**  
 * **(Passive) [[Fury]]**  
 * **(Passive) [[Sturdy Carapace]]**  
 
