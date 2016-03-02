@@ -6,4 +6,4 @@ When Mega-Boss starts casting Antimatter Explosion, he **remains static and invu
 Damage: Infinite**  
 Area: Similar to Nuke  
 
-This may counter slow-ass **[[Reavers]]**.  
+This may counter slow-ass **[[Reaver]]**.  
