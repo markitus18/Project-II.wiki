@@ -1,4 +1,4 @@
-![](http://vignette2.wikia.nocookie.net/starcraft/images/e/e3/HybridDestroyer_SC2_Rend1.jpg/revision/latest?cb=20100817005104)
+![](http://vignette1.wikia.nocookie.net/starcraft/images/e/e1/Diablo_SC2_Decal1.JPEG/revision/20110326202540)
 
 _Mega Boss may spawn when the three [[Hive]]s of the top-right base are destroyed. When she spawns, the camera should focus him. The player will listen a quote with her portrait"_
 
