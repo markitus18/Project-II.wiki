@@ -13,7 +13,7 @@ Logic Size: Small
 Air Damage: 6  
 Damage Type: Normal  
 [[Cooldown]]: 1  
-Armor: 4** (Armored)  
+Armor: 0** (Light)  
 Range: 4  
 Sight: 6  
 [[Speed]]: 13.33
