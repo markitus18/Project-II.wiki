@@ -20,7 +20,7 @@ Range: 2
 * **[[Dispersion Implosion]]**  
 * **[[Not Even Close]]** (on revision)  
 * **(Passive) [[Inorganic Regeneration]]**   
-* **(Passive) [[Fury]]**  
+* **(Passive) [[Structure Consumption]]**  
 * **(Passive) [[Sturdy Carapace]]**  
 
 **Stats:**  
