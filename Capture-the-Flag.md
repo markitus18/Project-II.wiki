@@ -1,0 +1,1 @@
+We are also planning to make a Capture the Flag mode, in which each faction must steal the **[[Flag]]** of the enemy and bring it to the ally **[[Beacon]]** in order to achieve victory.  
