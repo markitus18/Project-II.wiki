@@ -16,7 +16,7 @@ Range: 1
 [[Speed]]: 4    
   
 **Abilities:**  
-* **[[Psionic Storm]] x2**  
+* **[[Light Psionic Storm]] x2**  
 * **[[Antimatter Explosion]]**  
 * **[[Dispersion Implosion]]**  
 * **[[Shockwave]]**  
