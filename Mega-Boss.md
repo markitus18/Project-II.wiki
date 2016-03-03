@@ -1,10 +1,10 @@
-![](http://vignette1.wikia.nocookie.net/starcraft/images/b/b8/Infested_Kerrigan_SC1_wireframe.jpg/revision/latest/scale-to-width-down/225?cb=20110102195914&format=webp)
+![](http://vignette2.wikia.nocookie.net/starcraft/images/e/e3/HybridDestroyer_SC2_Rend1.jpg/revision/latest?cb=20100817005104)
 
 _Mega Boss may spawn when the three [[Hive]]s of the top-right base are destroyed. When she spawns, the camera should focus him. The player will listen a quote with her portrait"_
 
 Type: **???**  
 
-**Hit Points: 400
+**Hit Points: 400  
 Plasma Shields: 2000**       
 Logic Size: Large   
 
