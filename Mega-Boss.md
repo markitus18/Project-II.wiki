@@ -18,8 +18,9 @@ Range: 2
 * **[[Light Psionic Storm]] x2**  
 * **[[Antimatter Explosion]]**  
 * **[[Dispersion Implosion]]**  
-* **[[Shockwave]]**  
-* **[[Not Even Close]]**  
+* **[[Shockwave]]** (on revision)  
+* **[[Not Even Close]]** (on revision)  
+* **[[Inorganic Regeneration]]**   
 * **(Passive) [[Fury]]**  
 * **(Passive) [[Sturdy Carapace]]**  
 
