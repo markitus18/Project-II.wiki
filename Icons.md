@@ -1,10 +1,5 @@
-# General  
-* Cancel current construction/Unit training  
-![Cancel](http://i.imgur.com/FIe6KB4.png)  
-* Set Rally Point   
-![Set Rally Point](http://i.imgur.com/VFl1kJO.png)   
-
-## Units  
+# General 
+### General Commands
 * Move  
 ![Move](http://i.imgur.com/gGU6di8.png)
 * Stop  
@@ -14,7 +9,11 @@
 * Gather  
 ![Gather](http://i.imgur.com/LDQyMPe.png)
 * Return Cargo  
-![Return Cargo](http://i.imgur.com/k3plHDJ.png)  
+![Return Cargo](http://i.imgur.com/k3plHDJ.png)   
+* Cancel current construction/Unit training  
+![Cancel](http://i.imgur.com/FIe6KB4.png)  
+* Set Rally Point   
+![Set Rally Point](http://i.imgur.com/VFl1kJO.png)   
 
 ## Protoss   
 ### Basic Buildings  
@@ -36,8 +35,45 @@
 ![Citadel of Andun](http://i.imgur.com/wxT0CGz.png)  
 * [[Templar Archives]]  
 ![Templar Archives](http://i.imgur.com/J2IaqG1.png)  
+* [[Robotics Facility]]  
+![Robotics Facility](http://i.imgur.com/lcOH4Cu.png)  
+* [[Fleet Beacon]]  
+* [[Arbiter tribunal]]  
+![Arbiter tribunal](http://i.imgur.com/4u1gjj7.png)  
+* [[Shield Battery]]  
+![Shield Battery](http://i.imgur.com/J3SAb2x.png)  
+
+### Units  
+* [[Probe]]  
+![Probe](http://i.imgur.com/weJ5cZQ.png)  
+* [[Zealot]]  
+![Zealot](http://i.imgur.com/jM5ijF9.png) 
+* [[Dragoon]]  
+![Dragoon](http://i.imgur.com/C7HxU6x.png)  
+* [[Scout]]  
+![Scout](http://i.imgur.com/NuEATpY.png)  
+* [[High Templar]]  
+![High Templar](http://i.imgur.com/rh7rI6a.png)  
+* [[Archon]]  
+![Archon](http://i.imgur.com/YoTkGXg.png)  
+* [[Carrier]]  
+![Carrier](http://i.imgur.com/ThdQLXq.png)  
+* [[Shuttle]]  
+![Shuttle](http://i.imgur.com/ML7i8m6.png)  
+* [[Observer]]  
+![Observer](http://i.imgur.com/RrQ5SBY.png)  
+* [[Reaver]]  
+![Reaver](http://i.imgur.com/SdiYdIV.png)  
+
+### Commands  
+[[Build Basic Building]]  
+![Build Basic Building](http://i.imgur.com/YONu16n.png)  
+[[Build Advanced Building]]  
+![Build Advanced Building](http://i.imgur.com/OM6R8Dq.png)  
 
 ### Upgrades  
+* [[Plasma Shields]]  
+![Plasma Shields](http://classic.battle.net/images/battle/scc/protoss/pix/upgrades/fs3.gif)  
 * [[Melee Weapons]]  
 ![Melee Weapon](http://i.imgur.com/LXleFPS.jpg)  
 
