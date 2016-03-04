@@ -16,7 +16,6 @@ Range: 2
   
 **Abilities:**  
 * **[[Light Psionic Storm]] x2**  
-* **[[Not Even Close]]** (on revision)  
 * **(Passive) [[Inorganic Regeneration]]** <= MERGE => **[[Antimatter Explosion]]**   
 * **(Passive) [[Structure Consumption]]**  
 * **(Passive) [[Sturdy Carapace]]**  
