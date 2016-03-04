@@ -32,7 +32,4 @@ _**Secundary**_
 * **[[Scourge]]** - Complete.  
   
 _**Hero**_  
-* **[[Mega-Boss]]** - Scripted Unit **(New Feature!)**.
-* **[[Torrasque]]** - Complete.  
-
-A complicated unit, but which would improve the difficulty of the game (more challenge) would be the **[[Defiler]]**. Its **[[Blood Boil]]** ability is something out of this world.   
+* **[[Mega-Boss]]** - Scripted Unit **(New Feature!)**
