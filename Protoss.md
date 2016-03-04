@@ -9,7 +9,7 @@ _**Primary**_
 * **[[Gateway]]** - Not being able to create **[[High Templar]]**s (**[[Archon]]** included, at the end only).   
 * **[[Cybernetics Core]]** - Complete.  
 
-_**Secundary**_  
+_**Secondary**_  
 * **[[Assimilator]]** - Complete.  
 * **[[Photon Cannon]]** - Complete.   
 * **[[Forge]]** - Complete.   
