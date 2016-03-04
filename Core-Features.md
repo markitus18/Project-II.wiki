@@ -11,4 +11,5 @@ StarCraft is a real-time strategy game.
 
 **You may:**  
 * **Receive help from other protoss forces**  
-* **Sacrifice forces in order to keep [[Zerg]] away**
+* **Sacrifice forces in order to keep [[Zerg]] away**   
+* **See the end of Protoss race in that planet**
