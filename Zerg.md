@@ -5,18 +5,18 @@
 ###Structures   
 _**Primary**_  
 * **[[Lair]]** - Scripted building.  
-* **[[Hive]]** - Scripted building.
-
-_**Secundary**_  
-* **[[Hydralisk Den]]** - Scripted building.  
-* **[[Spawning Pool]]** - Scripted building.    
-* **[[Greater Spire]]** - Scripted building.  
-* **[[Creep Colony]]** - Scripted building.  
-* **[[Infested Command Center]]** - Complete.  
+* **[[Hive]]** - Scripted building.  
 * **[[Sunken Colony]]** - Complete.   
 * **[[Spore Colony]]** - Complete.   
+* **[[Hydralisk Den]]** - Scripted building.  
+* **[[Spawning Pool]]** - Scripted building.    
+* **[[Spire]]** - Scripted building.  
+* **[[Infested Command Center]]** - Complete.  
+* **[[Ultralisk Cavern]]** - Scripted building.  
 
-All the other buildings will be just decorative. Except the **[[Extractor]]**, that if it's destroyed, it should expose a **[[Vespene Geyser]]** (at half capacity, to simulate it's use).   
+_**Secundary**_  
+* **[[Creep Colony]]** - Scripted building.  
+* **[[Extractor]]** - Complete.  
 
 ###Zerg units  
 _**Primary**_  
