@@ -1,10 +1,13 @@
-###[[Overall Description]] 
+## General
 
-#Main Menu   
-### [[Starting Game]]
-### [[Map Selection Screen]]  
-[[Menu Cursor]]  
-#In Game UI
-### [[Icons]]
-[[Minimap]]  
-[[In Game Cursor]]
+* **[[Overall Description]]**
+* **[[Cursor]]**
+
+## Main Menu   
+* **[[Starting Game]]**  
+* **[[Map Selection Screen]]**  
+
+## In Game UI
+* **[[Icons]]**
+* **[[Minimap]]** 
+* **[[In Game Cursor]]**
