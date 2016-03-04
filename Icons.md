@@ -16,12 +16,30 @@
 * Return Cargo  
 ![Return Cargo](http://i.imgur.com/k3plHDJ.png)  
 
-### Protoss  
-## Buildings  
+## Protoss   
+### Basic Buildings  
 * Nexus  
 ![Nexus](http://i.imgur.com/I6zhtNV.png)  
 * Pylons  
-![Pylons](http://i.imgur.com/qKs71WZ.png)  
+![Pylons](http://i.imgur.com/qKs71WZ.png) 
+* Forge  
+![Forge](http://i.imgur.com/H8N7aEb.jpg)  
+* Assimilator  
+![Assimilator](http://i.imgur.com/iJRrafe.jpg)  
+* Cybernetics Core  
+![Cybernetics Core](http://i.imgur.com/h6U7EHI.png)  
+* Photon Cannon  
+![Photon Cannon](http://i.imgur.com/PYiqHIK.png)  
+
+### Advanced Buildings  
+* Citadel of Anduin  
+![Citadel of Anduin](http://i.imgur.com/wxT0CGz.png)  
+* Templar Archives  
+![Templar Archives](http://i.imgur.com/J2IaqG1.png)  
+
+### Upgrades  
+* Melee Weapons  
+![Melee Weapon](http://i.imgur.com/LXleFPS.jpg)  
 
 # Recursos i minimapa
 Tenir en compte:  
