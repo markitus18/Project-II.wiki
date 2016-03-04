@@ -19,7 +19,7 @@ Range: 2
 * **[[Antimatter Explosion]]**  
 * **[[Dispersion Implosion]]**  
 * **[[Not Even Close]]** (on revision)  
-* **(Passive) [[Inorganic Regeneration]]**   
+* **(Passive) [[Inorganic Regeneration]]**   <== Interesting shit  
 * **(Passive) [[Structure Consumption]]**  
 * **(Passive) [[Sturdy Carapace]]**  
 
