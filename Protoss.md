@@ -35,7 +35,7 @@ _**Primary**_
 * **[[Dragoon]]** - Complete.   
 * **[[Scout]]** - Complete.   
 
-_**Secundary**_  
+_**Secondary**_  
 * **[[Carrier]]** - Needs a re-check after the **[[Beta Version]]**.     
 * **[[Shuttle]]** - Complete.   
 * **[[High Templar]]** - (Only if possible) Without Hallucination skill.   
