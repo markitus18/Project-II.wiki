@@ -10,7 +10,7 @@ Logic Size: Large
 
 **Damage N/A  
 [[Cooldown]]: 44   
-Armor: 8** (Armored)  
+Armor: 0** (Highly Armored)  
 Range: 2    
 [[Speed]]: 2-3    
   
