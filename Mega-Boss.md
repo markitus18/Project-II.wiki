@@ -2,7 +2,7 @@
 
 _Mega Boss may spawn in the middle of the three [[Hive]]s on the top-right base when they are destroyed. When it spawns, the camera should focus him. The player will listen a quote with its portrait"_
 
-Type: **???**  
+Type: **Biological**  
 
 **Hit Points: 400  
 Plasma Shields: 2000**       
