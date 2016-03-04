@@ -6,6 +6,6 @@ After that, it'll remain stunned (static) for 15-20 seconds or until 25% percent
 
 **Mutation - Static time: 15-20s  
 Mutation - Shield Restoration: 2000     
-Explosion - Load time: 6s
+Explosion - Load time: 6s  
 Explosion - Damage: 250hp/s(0-30%), 100hp/s(31-60%), 30hp/s(61-100%)  
 Explosion - Area: Similar to Nuke**  
