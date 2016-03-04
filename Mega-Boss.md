@@ -25,5 +25,5 @@ Range: 2
 
 **Stats:**  
 * **Attack**
-* **Shield Armor**
+* **Shield Armor** (equals 0)  
 * **Armor (+2 for each level)**  
