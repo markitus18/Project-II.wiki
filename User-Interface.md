@@ -10,4 +10,3 @@
 ## In Game UI
 * **[[Icons]]**
 * **[[Minimap]]** 
-* **[[In Game Cursor]]**
