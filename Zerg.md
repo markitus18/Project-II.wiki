@@ -23,13 +23,13 @@ _**Primary**_
 * **[[Zergling]]** - Complete.  
 * **[[Hydralisk]]** - Complete.   
 * **[[Mutalisk]]** - unable to become Guardian.   
+* **[[Ultralisk]]** - Complete.   
+* **[[Infested Marine]]** - Complete.  
 
 _**Secundary**_  
 * **[[Drone]]** - Core work: collect resources fictitious.   
 * **[[Overlord]]** - Core work: patrol between two points.   
-* **[[Ultralisk]]** - Complete.   
 * **[[Scourge]]** - Complete.  
-* **[[Infested Marine]]** - Complete.  
   
 _**Hero**_  
 * **[[Mega-Boss]]** - Scripted Unit **(New Feature!)**.
