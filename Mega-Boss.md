@@ -8,7 +8,7 @@ Type: **???**
 Plasma Shields: 2000**       
 Logic Size: Large   
 
-**Damage 50  
+**Damage: 50  
 [[Cooldown]]: 22   
 Armor: 0** (Highly Armored)  
 Range: 2    
