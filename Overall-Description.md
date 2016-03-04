@@ -1,1 +1,1 @@
-In this part of the wiki we'll describe the User Interface of the 
+This is the part of the wiki where the User Interface that we'll use on the game and its will be explained with clear references and classified into various sections.
