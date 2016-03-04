@@ -1,0 +1,1 @@
+In this part of the wiki we'll describe the User Interface of the 
