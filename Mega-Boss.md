@@ -8,14 +8,14 @@ Type: **???**
 Plasma Shields: 2000**       
 Logic Size: Large   
 
-**Damage N/A  
-[[Cooldown]]: 44   
+**Damage 50  
+[[Cooldown]]: 22   
 Armor: 0** (Highly Armored)  
 Range: 2    
 [[Speed]]: 2-3    
   
 **Abilities:**  
-* **[[Light Psionic Storm]] x2**  
+* **[[Acid]]**  
 * **(Passive) [[Explosive Mutation]]**     
 * **(Passive) [[Structure Consumption]]**  
 * **(Passive) [[Sturdy Carapace]]**  
