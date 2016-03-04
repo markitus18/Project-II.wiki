@@ -6,7 +6,5 @@
 [[Menu Cursor]]  
 #In Game UI
 ### [[Icons]]
-[[Minimap]]
+[[Minimap]]  
 [[In Game Cursor]]
-[[]]
-[[]]
