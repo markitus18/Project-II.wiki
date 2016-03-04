@@ -37,7 +37,7 @@
 ![Templar Archives](http://i.imgur.com/J2IaqG1.png)  
 * [[Robotics Facility]]  
 ![Robotics Facility](http://i.imgur.com/lcOH4Cu.png)  
-* [[Fleet Beacon]]  
+* [[Fleet Beacon]]  Honestly I don't think it exists in SC1, not sure tho
 * [[Arbiter tribunal]]  
 ![Arbiter tribunal](http://i.imgur.com/4u1gjj7.png)  
 * [[Shield Battery]]  
@@ -72,6 +72,8 @@
 ![Build Advanced Building](http://i.imgur.com/OM6R8Dq.png)  
 
 ### Upgrades  
+* [[Ground Armor]]  
+![Ground Armor](http://i.imgur.com/XCtAw8a.png)  
 * [[Plasma Shields]]  
 ![Plasma Shields](http://classic.battle.net/images/battle/scc/protoss/pix/upgrades/fs3.gif)  
 * [[Melee Weapons]]  
