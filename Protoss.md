@@ -19,7 +19,7 @@ _**Secundary**_
 _**Primary**_  
 * **[[Stargate]]** - Not being able to create **[[Arbiter]]** (at the very end only).   
 
-_**Secundary**_  
+_**Secondary**_  
 * **[[Robotics Facility]]** - Not being able to create Reaver or Observer(at the end only).  
 * **[[Fleet Beacon]]** - Complete, Disruption Web at the very end only.   
 * **[[Citadel of Adun]]** - Complete.   
