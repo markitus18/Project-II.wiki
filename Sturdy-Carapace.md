@@ -1,6 +1,4 @@
-Whenever **[[Mega-Boss]]** receives damage, her carapace will absorb damage.  
+Whenever **[[Infested Kerrigan]]** receives damage, her carapace will absorb a huge percentage of the damage.  
 
-
-
-**Mega-Boss Armor: 0**  
-**Mega-Boss Damage Reduction: 90%**  
+**Kerrigan's Armor: 0**  
+**Kerrigan's Damage Reduction: 90%**  
