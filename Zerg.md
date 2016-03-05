@@ -32,4 +32,4 @@ _**Secundary**_
 * **[[Scourge]]** - Complete.  
   
 _**Hero**_  
-* **[[Mega-Boss]]** - Scripted Unit **(New Feature!)**
+* **[[Infested Kerrigan]]** - Scripted Unit **(New Feature!)**  
