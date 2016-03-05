@@ -6,4 +6,4 @@ Our stabilization will have different parts depending on which moment of the dev
   -  Each testing will have at least 30 minutes of duration.
 
 
-![](https://www.facebook.com/photo.php?fbid=1046185758758346&set=a.170333246343606.33816.100001007963484&type=3&theater)
+![](https://scontent-mad1-1.xx.fbcdn.net/hphotos-xfp1/v/t1.0-9/12072539_979025352141054_976137443546988091_n.jpg?oh=4750793487d49cf09d3e9dabe9b6c9d6&oe=574AE492)
