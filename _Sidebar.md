@@ -12,7 +12,7 @@
 [[Custom Classic]]  
 [[Capture the Flag]]  
 
-## [[User Interface]]  
+## [[UI Document]]  
 **In game UI**  
 [[Icons]]  
 [[Minimap]]  
