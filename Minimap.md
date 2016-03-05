@@ -1,13 +1,16 @@
 ##Features   
 * On the section the camera is displaying will appear on the minimap as a white rectangle.  
+
 * The minimap is syncronized with [[Fog of War]].  
+
 * The minimap renders a small representation of the observable world, that can be disabled by pressing the TAB key.
-    - The map representation is static. If possible it will be generated automaticly depending on each map topography.
-      if that was not possible, we'd create a pregenerated minimap for each level.
+
 * The minimap displays reprentations of all entities from all the different factions and map resources as well. 
   (see Colors)  
+
 * The player can move the camera using the minimap by:
     - Placing the mouse where you want to move the camera, inside the minimap and Left-click.  
+
     - The camera will "teleport" to the corresponding position in the world  
       (Preferably the center of the camera will be at the clicked position).  
   
@@ -26,3 +29,6 @@
   
 ### **Reference**  
 ![Minimap Reference](http://i.imgur.com/lq2e1vu.png)  
+
+### Developer notes
+* If we are good on time we'll try to create an algorith that generates the minimap topography texture individually, if that was not possible we would manually create a texture for each map.
