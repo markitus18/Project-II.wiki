@@ -14,7 +14,7 @@
 
 ## [[User Interface]]  
 [[Icons]]  
-[[Minimap]
+[[Minimap]]  
 **Main Menu**  
 [[Starting Game]]  
 [[Map Selection Screen]]  
