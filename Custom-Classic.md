@@ -1,1 +1,1 @@
-The main mode we are designing is the **Custom Classic**. This mode is basically is a combination of campaign and a classic game.  
+The main mode we are designing is the **Custom Classic**. This mode is a combination of the structure of a campaign match and the gameplay of a classic game.  
