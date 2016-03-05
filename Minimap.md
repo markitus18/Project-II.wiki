@@ -1,6 +1,6 @@
- ##Features  
+##Features   
 * On the section the camera is displaying will appear on the minimap as a white rectangle.  
-* The minimap is syncronized with [[Fog of War]]  
+* The minimap is syncronized with [[Fog of War]].  
 * The minimap renders a small representation of the observable world, that can be disabled by pressing the TAB key.
     - The map representation is static. If possible it will be generated automaticly depending on each map topography.
       if that was not possible, we'd create a pregenerated minimap for each level.
@@ -8,8 +8,8 @@
   (see Colors)  
 * The player can move the camera using the minimap by:
     - Placing the mouse where you want to move the camera, inside the minimap and Left-click.  
-    - The camera will "teleport" to the corresponding position in the world.  
-      (Preferably the center of the camera will be at the clicked position)  
+    - The camera will "teleport" to the corresponding position in the world  
+      (Preferably the center of the camera will be at the clicked position).  
   
   Also the player can move the camera by mantaining the right mouse button clicked and moving the mouse, this should       
   create a non smooth camera movement because the camera will teleport tile by tile.
