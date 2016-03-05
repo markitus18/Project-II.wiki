@@ -5,7 +5,7 @@ _Infested Kerrigan may spawn in the middle of the three [[Hive]]s on the top-rig
 Type: **Biological**  
 
 **Hit Points: 400  
-Plasma Shields: 2000**       
+Organic Shield: 2000**       
 Logic Size: Large   
 
 **Damage: 50  
@@ -23,4 +23,4 @@ Range: 2
 **Stats:**  
 * **Melee Attacks**
 * **Carapace** (equals 0)  
-* **Shield Carapace** (equals 0)   
+* **Organic Shield** (equals 0)   
