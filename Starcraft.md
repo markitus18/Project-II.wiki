@@ -1,4 +1,4 @@
-
+Here goes the welcome text
 
 
 # [[General analysis of Starcraft]]
