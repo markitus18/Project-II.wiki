@@ -1,4 +1,5 @@
-# [[Welcome]]
+
+
 
 # [[General analysis of Starcraft]]
 
