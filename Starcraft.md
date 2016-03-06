@@ -16,6 +16,3 @@ Here goes the welcome text
 # [[QA Plan]]
 
 # [[Production Plan]]
-
-# [[Tech Document]]
-
