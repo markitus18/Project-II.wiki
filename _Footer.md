@@ -1,5 +1,5 @@
 **GDD** - Features: [[Introduction]] - [[FAQ Center]]  
-**GDD** - Gameplay: [[Core Features]] - [[Controls]] - [[Events]]  
+**GDD** - Gameplay: [[Core Features]] - [[Controls]]  
 **GDD** - Races: [[Protoss]] - [[Zerg]] - [[Terran & Miscellanea]]  
 **GDD** - Game Modes: [[Custom Classic]] - [[Capture the Flag]]  
 **UI** - Features: [[Icons]]  
