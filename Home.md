@@ -1,18 +1,33 @@
-Here goes the welcome text
+###PYLON RUSH'S OBJECTIVE
+![](https://upload.wikimedia.org/wikipedia/commons/0/0a/StarCraft_Logo.png)
+
+[Pylon Rush](https://www.facebook.com/pylonrush) is a university videogame company that is planning to make a tribute of the mythic [StarCraft Original](https://en.wikipedia.org/wiki/StarCraft) by Blizzard.
+
+We plan to make a very **consistent**, fidel game to the original.  
 
 
-# [[General analysis of Starcraft]]
 
-# [[Game Design Document]]
+###MAIN FEATURES  
+We plan to enhance our tribute with those features:  
+  
+* **User-Friendly [[User Interface]]**  
+* **New Mechanics**  
+* **New Game Modes**  
 
-# [[UI Document]]
 
-# [[Audio Bible]]
+#Documents:
+## [[General analysis of Starcraft]]
 
-# [[Art Bible]]
+## [[Game Design Document]]
 
-# [[Tech Document]]
+## [[UI Document]]
 
-# [[QA Plan]]
+## [[Audio Bible]]
 
-# [[Production Plan]]
+## [[Art Bible]]
+
+## [[Tech Document]]
+
+## [[QA Plan]]
+
+## [[Production Plan]]
