@@ -8,6 +8,6 @@ This is the part of the wiki where the User Interface that we'll use on the game
 * **[[Map Selection Screen]]**  
 
 ## In Game UI
-* **[[General]]** (this will include the resources and the HUD texture)
+* **[[Main HUD]]** (this will include the resources and the HUD texture)
 * **[[Icons]]**
 * **[[Minimap]]** 
