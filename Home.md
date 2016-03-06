@@ -15,19 +15,20 @@ We plan to enhance our tribute with those features:
 * **New Game Modes**  
 
 
-#Documents:
-## [[General analysis of Starcraft]]
 
-## [[Game Design Document]]
+#Project documents:
+* ## [[General analysis of Starcraft]]
 
-## [[UI Document]]
+* ## [[Game Design Document]]
 
-## [[Audio Bible]]
+* ## [[UI Document]]
 
-## [[Art Bible]]
+* ## [[Audio Bible]]
 
-## [[Tech Document]]
+* ## [[Art Bible]]
 
-## [[QA Plan]]
+* ## [[Tech Document]]
 
-## [[Production Plan]]
+* ## [[QA Plan]]
+
+* ## [[Production Plan]]
