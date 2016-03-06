@@ -16,8 +16,8 @@ Range: 2
   
 **Abilities:**  
 * **[[Acid]]**  
-* **(Passive) [[Explosive Mutation]]**     
-* **(Passive) [[Structure Consumption]]**  
+* **[[Explosive Mutation]]**     
+* **[[Structure Consumption]]**  
 * **(Passive) [[Sturdy Carapace]]**  
 
 **Stats:**  
