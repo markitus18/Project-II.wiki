@@ -10,7 +10,6 @@ Para hacer el juego “asequible”, vamos a escoger una selección de las unida
 #Gameplay  
 ### [[Core Features]]  
 ### [[Controls]]  
-### [[Events]]  
   
 #Races
 ### [[Protoss]]   
