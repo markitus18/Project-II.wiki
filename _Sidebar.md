@@ -17,8 +17,9 @@
 
 ## [[UI Document]]  
 **In game UI**  
-[[Main HUD]]
+[[Main HUD]]  
 [[Cursor]]  
+
 **Main Menu**  
 [[Starting Game]]  
 [[Map Selection Screen]]  
