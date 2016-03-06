@@ -9,8 +9,8 @@ The central Panel in the general texture has multiple states and functionalities
 ## Production Queue  
 Whenever the player decides to research, create or build something there's a differnt production queue. Depending on the kind of element that's being produced, there will an specific kind of queue.
 
-### 5 Slot
-The 5 Slot queue is used when producing units. After the unit in the first slot is finished, the one in the second will move to the first slot and begin it's construction process.
+### 5 Slots
+The 5 Slots queue is used when producing units. After the unit in the first slot is finished, the one in the second will move to the first slot and begin it's construction process.
 **Elements**
 * 5 slots, one for each unit
 * 1 progress bar that indicates the how advanced the generation of a unit is.  
