@@ -17,11 +17,10 @@
 
 ## [[UI Document]]  
 **In game UI**  
-*[[Main Hud]]  
+* [[Main HUD]]  
     * [[Central Panel]]   
     * [[Grid3x3]]   
-        * [[Icons]]   
-* [[Minimap]]
+    * [[Minimap]]
 **Main Menu**  
 [[Starting Game]]  
 [[Map Selection Screen]]  
