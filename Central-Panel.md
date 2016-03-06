@@ -1,11 +1,8 @@
 - Production Queue  
     - Reference needed!
-- Entity informer 
-      - Entity Stats + Wireframe
-      - Entity improvements
 
 The central Panel in the general texture has multiple states and functionalities which will be described here.
-
+### **Rerefence needed!**
 ## Production Queue  
 Whenever the player decides to research, create or build something there's a differnt production queue. Depending on the kind of element that's being produced, there will an specific kind of queue.
 
@@ -31,3 +28,19 @@ This kind of queue creates one element at a time.
 **Reference:**  
 ![Single Queue](http://i.imgur.com/WWa3bzi.png)  
 **Used by:** Probes when summoning a building, Buildings that research upgrades, Archons(if they are created using two high templars)
+
+- Entity informer 
+      - Entity Stats + Wireframe
+      - Entity improvements
+
+## Entity informer
+Whenever the player clicks on an entity (unit or building), no matter if enemy or allied, the central panel will set to Entity informer mode, showing some information about the selected entity.
+**Information shown**
+* Health Points.  
+* Shield levels (if it has them).  
+* Energy levels (if it has them).  
+* Amount of kills (only in units).
+* Entity wireframe.
+* **TODO!! How is this thing called?** Entity ________ and it's levels.   
+**Reference:**  
+![Entity informer](http://i.imgur.com/Y6Niknb.png)
