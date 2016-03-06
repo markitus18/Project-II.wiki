@@ -36,6 +36,7 @@ This kind of queue creates one element at a time.
 ## Entity informer
 Whenever the player clicks on an entity (unit or building), no matter if enemy or allied, the central panel will set to Entity informer mode, showing some information about the selected entity.
 **Information shown**
+* Entity name
 * Health Points.  
 * Shield levels (if it has them).  
 * Energy levels (if it has them).  
