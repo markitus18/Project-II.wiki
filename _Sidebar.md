@@ -2,7 +2,6 @@
 **Gameplay**  
 [[Core Features]]  
 [[Controls]]  
-[[Events]]  
  
 **Races**     
 [[Protoss]]    
