@@ -1,12 +1,8 @@
-* [[Central Panel]]   
-* [[Grid3x3]]   
-* [[Minimap]] 
+The Main Head up display
 
-* General texture and it's funcitonalities
-* [[Main HUD]]
-    - [[Minimap]]
-    - [[3x3 Grid]]  
-    - [[Central Panel]]  
+- [[Minimap]]
+- [[3x3 Grid]]  
+- [[Central Panel]]   
 //--------- Building plans
           - Production Queue 
           - Entity informer 
