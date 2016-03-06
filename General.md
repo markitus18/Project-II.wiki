@@ -1,4 +1,5 @@
 * General texture and it's funcitonalities
+* [[Main HUD]]
     - [[Minimap]]
     - [[3x3 Grid]]  
     - [[Central Panel]]
