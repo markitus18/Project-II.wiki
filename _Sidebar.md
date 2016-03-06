@@ -16,6 +16,7 @@
 [[Capture the Flag]]  
 
 ## [[UI Document]]  
+[[General]]  
 **In game UI**  
 [[Main HUD]]  
 [[Cursor]]  
