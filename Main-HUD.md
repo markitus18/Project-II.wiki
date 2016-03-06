@@ -4,6 +4,7 @@ The Main Head Up Display (MHUD, for short) constists on a texture that's at the 
 - [[3x3 Grid]]  
 - [[Portrait Display & Menu]]
 - [[Central Panel]]   
+- [[In Game Menu]]  
 
 **Reference:**  
 ![MHUD Reference](http://i.imgur.com/P2WKvfx.png)  
