@@ -1,3 +1,5 @@
+##[[Home]]
+
 ## [[Game Design Document]]  
 **Gameplay**  
 [[Core Features]]  
