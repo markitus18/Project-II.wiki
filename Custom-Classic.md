@@ -10,6 +10,10 @@ The main mode we are designing is the **Custom Classic**. Briefly, his mode is a
 
 In this mode, you'll control the last remaining Protoss forces at ???? planet. You must protect the Ecstasy Cell from the Zerg infestation that is gaining control over the planet.    
 
+###MAP  
+
+The action will take place in the jungle.  
+
 
 
 **Being as Protoss:**  
