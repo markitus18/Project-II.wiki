@@ -23,9 +23,9 @@ We plan to enhance our tribute with those features:
 
 * ## [[UI Document]]
 
-* ## [[Audio Bible]]
-
 * ## [[Art Bible]]
+
+* ## [[Audio Bible]]
 
 * ## [[Tech Document]]
 
