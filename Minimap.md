@@ -1,4 +1,5 @@
 * El botó que hi ha sobre el minimapa  
+
 ##Features   
 * On the section the camera is displaying will appear on the minimap as a white rectangle.  
 
