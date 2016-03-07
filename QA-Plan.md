@@ -15,12 +15,14 @@ Our stabilization will have different parts depending on which moment of the dev
 
   -  Each testing will have at least 30 minutes of duration.
 
-##Repro Case Distribution:
-  -A little description.
-  -Class
-  -Type
-  -Frequency
-  -Steps to produce
-  -Results
-  -Additional info
+This will be our QA Workflow during the Alpha and Beta:
 ![](https://scontent-mad1-1.xx.fbcdn.net/hphotos-xlt1/v/t1.0-9/12805990_1046195652090690_3779971185957332626_n.jpg?oh=1487a8313de6a380b89c417fb9e17040&oe=576004CE)
+
+##Repro Case Distribution:
+  -  A little description
+  -  Class
+  -  Type
+  -  Frequency
+  -  Steps to produce
+  -  Results
+  -  Additional info
