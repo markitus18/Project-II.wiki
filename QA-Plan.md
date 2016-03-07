@@ -20,8 +20,9 @@ This will be our QA Workflow during the Alpha and Beta:
 
 ##Repro Case Distribution:
   -  A little description
-  -  Class
-  -  Type
+  -  Class: "Critical", "Major" or "Minor".
+  -  Type: Crash/Hang, Gameplay, Functionality, Game Controls, Collision, A.I., Camera, Graphics, Text
+     Sound Effects, Music, Dialogue, Network, Frame Rate, Consumer Ratings and Peripherals.
   -  Frequency
   -  Steps to produce
   -  Results
