@@ -7,7 +7,7 @@ At this moment, Capture the Flag is on standby. First, we're going to create and
 The objective of each faction is to capture the enemy flag and bring it (using a **[[Probe]]**) to its beacon. The first who achieves this will win the game.  
 
 ###MAP  
-All the action will take place in a volcanic planet, more concretely in a magma valley.
+All the action will take place in a volcanic planet, more concretely in a magma valley, in a 64x64 dimension map.
 
 On one side, we have the player controlling the **[[Protoss]]**, with a **[[Nexus]]**, two **[[Pylon]]**s, 4 **[[Photon Cannon]]**s and a **[[Forge]]**. Including the 4 **[[Probe]]**s and, obviously, a **[[Flag]]** wih a **[[Beacon]]**.  
 
