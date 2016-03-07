@@ -4,7 +4,6 @@ Link to extra grafphics source: [http://www.spriters-resource.com/pc_computer/st
 
 Para hacer el juego “asequible”, vamos a escoger una selección de las unidades más importantes de cada raza para luego implementarlas.
 
-### [[Introduction]]
 ### [[FAQ Center]]  
    
 #Gameplay  
