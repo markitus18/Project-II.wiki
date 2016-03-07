@@ -12,7 +12,7 @@ In this mode, you'll control the last remaining Protoss forces at ???? planet. Y
 
 ###MAP  
 
-The action will take place in the jungle.  
+The action will take place in the jungle, in a 96x96 dimension map.  
 
 
 
