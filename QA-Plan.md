@@ -24,7 +24,7 @@ This will be our QA Workflow during the Alpha:
   -  Additional info
 
 ###Repro Case Example:
-  [Structure] Pylon costs incorrect amount of Mineral
+  [Structure] Pylon costs incorrect amount of **[[Mineral]]**
 
   Class: Major
   Type: Gameplay
