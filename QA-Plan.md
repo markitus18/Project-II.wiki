@@ -24,19 +24,19 @@ This will be our QA Workflow during the Alpha:
   -  Additional info
 
 ###Repro Case Example:
-  [Structure] Pylon costs incorrect amount of **[[Mineral]]**
+[Structure] Pylon costs incorrect amount of **[[Mineral]]**
 
-  Class: Major   
-  Type: Gameplay   
-  Frequency: 100%   
+Class: Major   
+Type: Gameplay   
+Frequency: 100%   
 
-  STEPS TO REPRODUCE:   
-  1. In a game using the Protoss.   
-  2. User builds a **[[Pylon]]**.   
-  3. Observes the amount of Mineral wasted.   
+STEPS TO REPRODUCE:   
+1. In a game using the Protoss.   
+2. User builds a **[[Pylon]]**.   
+3. Observes the amount of Mineral wasted.   
 
-  RESULTS:   
-  The Pylon wastes 50 Mineral when it says it wastes 100 Mineral.   
+RESULTS:   
+The Pylon wastes 50 Mineral when it says it wastes 100 Mineral.   
 
-  ADDITIONAL INFO:   
-  This issue does not occur in Capture the Flag mode.   
+ADDITIONAL INFO:   
+This issue does not occur in Capture the Flag mode.   
