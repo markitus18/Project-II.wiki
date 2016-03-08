@@ -1,13 +1,13 @@
 Our stabilization will have different parts depending on which moment of the development we are:
 
-  -  Pre-production: 
+  -  Production: 
      When someone finds a bug, it will be send to the issues part of github with a Repro Case. 
-     It will be fixed when someone has the tiem to fix it.
+     It will be fixed when someone has the time to fix it.
 
   -  Alpha:
-     After all the testings we do, we will report the bugs with the Repro Case to the QA Lead (in our case Asier) 
+     After all the testings we do, we will report the bugs with a Repro Case to the QA Lead (in our case Asier) 
      and then he will send the bug with the repro case to someone that will fix the bug.
-     We will do at least 2 internal testings and 1 external, if we find out that it isn´t enough we will do more.
+     We will do at least 2 internal testings and 1 external, if we find out that it isn´t enough, we will do more.
 
   -  Beta:
      At this point, we will have the same procedural as in the Alpha case, but we won't stop doing testing until 
