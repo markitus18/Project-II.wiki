@@ -24,4 +24,19 @@ This will be our QA Workflow during the Alpha:
   -  Additional info
 
 ###Repro Case Example:
+  [CARD] Fireball deals incorrect damage
 
+  Class: Major
+  Type: Gameplay
+  Frequency: 100%
+
+  STEPS TO REPRODUCE:
+  1. In a match with the Mage deck with the Fireball card
+  2. User plays the Fireball card
+  3. Observes the amount of damage dealt.
+
+  RESULTS:
+  Fireball card deals 2 damage when it says it deals 6 damage.
+
+  ADDITIONAL INFO:
+  This issue does not occur in Practice mode
