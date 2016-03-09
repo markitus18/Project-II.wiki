@@ -1,5 +1,5 @@
-## [Muestras](https://github.com/markitus18/Project-II/wiki/Muestras)
-## [Vivos o apagados](https://github.com/markitus18/Project-II/wiki/Vivos-o-apagados)
-## [Tonos](https://github.com/markitus18/Project-II/wiki/Tonos)
-## [Saturación](https://github.com/markitus18/Project-II/wiki/Saturación)
-## [Escenarios con diferentes paletas de colores](https://github.com/markitus18/Project-II/wiki/Escenarios-con-diferentes-paletas-de-colores)
+## Muestras
+## Vivos o apagados
+## Tonos
+## Saturación
+## Escenarios con diferentes paletas de colores
