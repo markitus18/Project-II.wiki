@@ -27,7 +27,7 @@ Un zangano se convierte en el edificio, es decir, se empieza a construir el edif
 ![](http://i.imgur.com/1ZkKT.gif)
 
 
-## [Valor de los recursos](https://github.com/markitus18/Project-II/wiki/Valor-de-los-recursos)
+## Valor de los recursos
 
 ### Minerales
 Al ser el material inicial necesitado, el arte del mineral destaca mucho sobre todo el escenario ya que es un material imprescindible.
