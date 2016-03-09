@@ -11,7 +11,7 @@ La escala de los personajes es correcta en los humanoides, los demás tipos no s
 ### Protoss
 ### Zerg
 
-## [Métodos de construcción](https://github.com/markitus18/Project-II/wiki/Métodos-de-construcción)
+## Métodos de construcción
 ### Protoss
 Un constructor se acerca y pone a construir el edificio (aura azul circular), tarda unos pocos segundos y luego puede seguir haciendo otros trabajos mientras se construye solo.
 
