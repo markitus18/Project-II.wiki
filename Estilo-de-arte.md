@@ -41,10 +41,12 @@ Es el material secundario, siempre está cerca de la base no destaca mucho en el
 
 
 ## Clima
+
+
+## Periodos de tiempo
 No hay cambios de dia-noche y verano-invierno, siempre es el mismo mapa, es decir si elijes jungla siempre será jungla, no se oscurecerá ni lloverá, hay mapas donde se reproducen condiciones climáticas completas, pero no cambia nada en el tema gameplay, solo la apariencia.
 
 ![](http://www.entropyzero.org/screens/basic_buildup.jpg)
 ![](https://eter22.files.wordpress.com/2007/12/starcraft.jpg)
 
-## [Periodos de tiempo](https://github.com/markitus18/Project-II/wiki/Periodos-de-tiempo)
-## [Que hay en el entorno](https://github.com/markitus18/Project-II/wiki/Que-hay-en-el-entorno)
+## Que hay en el entorno
