@@ -9,11 +9,11 @@ Animaciones sencillas y claras, sin mucha floritura, eficientes y bien trabajada
 ![](http://www.mobygames.com/images/shots/l/463989-starcraft-macintosh-screenshot-select-race-to-play-game-zerg.png)
  
 ### HUD
-*Protoss
+* Protoss
 
 ![](http://i1-news.softpedia-static.com/images/news2/Starcraft-Broodwar-Patch-1-16-1-Available-for-Mac-Free-Download-2.jpg)
 
-*Zerg
+* Zerg
 
 ![](http://www.gamershell.com/static/screenshots/0/2882/46142_full.jpg)
 
