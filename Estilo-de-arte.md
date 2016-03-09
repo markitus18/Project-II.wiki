@@ -1,9 +1,9 @@
-## [Escala del entorno]
-## [Proporciones arquitectónicas]
-## [Proporciones de los personajes]
-## [Tecnología]
-## [Métodos de construcción]
-## [Valor de los recursos]
-## [Clima]
-## [Periodos de tiempo]
-## [Que hay en el entorno]
+## [Escala del entorno](https://github.com/markitus18/Project-II/wiki/Escala-del-entorno)
+## [Proporciones arquitectónicas](https://github.com/markitus18/Project-II/wiki/Proporciones-arquitectónicas)
+## [Proporciones de los personajes](https://github.com/markitus18/Project-II/wiki/Proporciones-de-los-personajes)
+## [Tecnología](https://github.com/markitus18/Project-II/wiki/Tecnología)
+## [Métodos de construcción](https://github.com/markitus18/Project-II/wiki/Métodos-de-construcción)
+## [Valor de los recursos](https://github.com/markitus18/Project-II/wiki/Valor-de-los-recursos)
+## [Clima](https://github.com/markitus18/Project-II/wiki/Clima)
+## [Periodos de tiempo](https://github.com/markitus18/Project-II/wiki/Periodos-de-tiempo)
+## [Que hay en el entorno](https://github.com/markitus18/Project-II/wiki/Que-hay-en-el-entorno)
