@@ -1,5 +1,5 @@
-## [Cámara fx]
-## [Narrativa y secuencias de la historia]
-## [Múltiples formatos de salida]
-## [Campo de visión]
-## [Gameplay y posición del personaje]
+## [Cámara fx](https://github.com/markitus18/Project-II/wiki/Cámara-fx)
+## [Narrativa y secuencias de la historia](https://github.com/markitus18/Project-II/wiki/Narrativa-y-secuencias-de-la-historia)
+## [Múltiples formatos de salida](https://github.com/markitus18/Project-II/wiki/Múltiples-formatos-de-salida)
+## [Campo de visión](https://github.com/markitus18/Project-II/wiki/Campo-de-visión)
+## [Gameplay y posición del personaje](https://github.com/markitus18/Project-II/wiki/Gameplay-y-posición-del-personaje)
