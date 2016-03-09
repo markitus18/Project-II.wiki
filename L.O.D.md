@@ -2,19 +2,19 @@
 ### Narrativa
 En la narrativa, las imágenes parecen de una película, no tienen nada que ver con la calidad del Gameplay o la UI.
 
-http://www.mobygames.com/game/windows/starcraft/screenshots/gameShotId,13685/
+![](http://www.mobygames.com/game/windows/starcraft/screenshots/gameShotId,13685/)
  
 ### Gameplay
 El diseño en el gameplay tiene 2 tipos de L.O.D:
 * En el campo de batalla el nivel de detalle esta trabajado, pero se da más importancia a la claridad del entorno, reconocimiento de tropas, vida, posición, enemigos y los edificios, que en sí al integrar con la paleta de colores todo el entorno con una misma luz.
 * En la zona de controles, el detalle para que parezca 3D está muy bien logrado, además de una claredad de los botones usables y no usables, con un mini-mapa muy claro para la poca resolución del juego y la pantallita simulando los controladores del el edificio o la unidad que tienes seleccionada con un .gif de una cámara como en retrato de esta.
  
-http://www.mobygames.com/images/shots/l/1686-starcraft-windows-screenshot-ingame-shot-note-the-scenery.gif
+![](http://www.mobygames.com/images/shots/l/1686-starcraft-windows-screenshot-ingame-shot-note-the-scenery.gif)
  
 ### UI
 Una UI simple y bien trabajada, con un fondo del estilo de la narrativa, pero con un diseño de UI claro y limpio visualmente.
 
-http://www.mobygames.com/images/shots/l/1680-starcraft-windows-screenshot-identification.gif
+![](http://www.mobygames.com/images/shots/l/1680-starcraft-windows-screenshot-identification.gif)
 
 ## Detalles arquitectónicos
 ## Detalles del Personaje
