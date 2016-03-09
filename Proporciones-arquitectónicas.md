@@ -1,0 +1,1 @@
+Las proporciones arquitectónicas son las normales, no están desproporcionadas.
