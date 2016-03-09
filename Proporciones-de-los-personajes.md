@@ -1,1 +1,0 @@
-La escala de los personajes es correcta en los humanoides, los demás tipos no se sabe ya que son creados, es decir no reales.
