@@ -1,0 +1,5 @@
+## [Exportaciones](https://github.com/markitus18/Project-II/wiki/Exportaciones)
+## [Herramientas que se utilizaran](https://github.com/markitus18/Project-II/wiki/Herramientas-que-se-utilizaran)
+## [Tipos de nomenclatura](https://github.com/markitus18/Project-II/wiki/Tipos-de-nomenclatura)
+## [Limitaciones](https://github.com/markitus18/Project-II/wiki/Limitaciones)
+## [Recursos y estructuración](https://github.com/markitus18/Project-II/wiki/Recursos-y-estructuración)
