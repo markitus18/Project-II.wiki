@@ -1,8 +1,8 @@
-# Estilo de arte
-# Arte de los personajes
-# L.O.D (Level of Detail)
-# Cámara
-# Paleta de Colores
-# Ambiente
-# UI
-# Directrices técnicas
+# [Estilo de arte](https://github.com/markitus18/Project-II/wiki/Estilo-de-arte)
+# [Arte de los personajes](https://github.com/markitus18/Project-II/wiki/Arte-de-los-personajes)
+# [L.O.D (Level of Detail)](https://github.com/markitus18/Project-II/wiki/L.O.D)
+# [Cámara](https://github.com/markitus18/Project-II/wiki/Cámara)
+# [Paleta de colores](https://github.com/markitus18/Project-II/wiki/Paleta-de-colores)
+# [Ambiente](https://github.com/markitus18/Project-II/wiki/Ambiente)
+# [UI](https://github.com/markitus18/Project-II/wiki/UI)
+# [Directrices técnicas](https://github.com/markitus18/Project-II/wiki/Directrices-técnicas)
