@@ -30,13 +30,13 @@ Class: Major
 Type: Gameplay   
 Frequency: 100%   
 
-STEPS TO REPRODUCE:   
+**STEPS TO REPRODUCE:**   
 1. In a game using the Protoss.   
 2. User builds a **[[Pylon]]**.   
 3. Observes the amount of Mineral wasted.   
 
-RESULTS:   
+**RESULTS:**   
 The Pylon wastes 50 Mineral when it says it wastes 100 Mineral.   
 
-ADDITIONAL INFO:   
+**ADDITIONAL INFO:**   
 This issue does not occur in Capture the Flag mode.   
