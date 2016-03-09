@@ -50,3 +50,6 @@ No hay cambios de dia-noche y verano-invierno, siempre es el mismo mapa, es deci
 ![](https://eter22.files.wordpress.com/2007/12/starcraft.jpg)
 
 ## Que hay en el entorno
+En el entorno del videojuego hay diferentes objetos característicos de cada escenario que favorecen  la ambientación del campo.
+
+![](http://www.mobygames.com/images/shots/l/1685-starcraft-windows-screenshot-ingame-shot-level-1.gif)
