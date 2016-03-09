@@ -7,6 +7,13 @@ Son una raza ancestral tecnológicamente avanzada que se caracteriza por sus gra
 
 ![](https://upload.wikimedia.org/wikipedia/en/8/8f/Zealot_%28StarCraft%29.png)
 
+Utilizan colores futuristas.
+
+![](http://i.imgur.com/mFKQhSK.png)
+![](http://i.imgur.com/RtctBSV.png)
+![](http://i.imgur.com/521a0dL.png)
+![](http://i.imgur.com/qvA5XUp.png)
+
 ### Zerg
 Parasitos mutados de manera genética caracterizados pos la “pureza de esencia”.
 
