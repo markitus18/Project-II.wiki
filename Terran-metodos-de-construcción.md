@@ -1,0 +1,1 @@
+Un constructor se acerca y se pone a construir el edificio, una vez acabado el edificio, el constructor puede seguir haciendo otros trabajos.
