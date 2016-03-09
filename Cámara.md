@@ -1,0 +1,5 @@
+## [Cámara fx]
+## [Narrativa y secuencias de la historia]
+## [Múltiples formatos de salida]
+## [Campo de visión]
+## [Gameplay y posición del personaje]
