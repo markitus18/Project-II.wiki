@@ -1,4 +1,6 @@
-## [Escala del entorno](https://github.com/markitus18/Project-II/wiki/Escala-del-entorno)
+## Escala del entorno
+La escala del entorno de Starcraft no se corresponde con la real, ya que los edificios están reducidos para una correcta visión harmónica del conjunto. El tamaño entre topas y edificios es demasiado diferente ya que un edificio te ocuparía casi toda la pantalla y una tropa serían unos pocos pixels, así que por eso los edificios han sido reducidos considerablemente.
+
 ## [Proporciones arquitectónicas](https://github.com/markitus18/Project-II/wiki/Proporciones-arquitectónicas)
 ## [Proporciones de los personajes](https://github.com/markitus18/Project-II/wiki/Proporciones-de-los-personajes)
 ## [Tecnología](https://github.com/markitus18/Project-II/wiki/Tecnología)
