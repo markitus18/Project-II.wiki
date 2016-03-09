@@ -1,0 +1,1 @@
+No hay cambios de dia-noche y verani-invierno, siempre es el mismo mapa, es decir si elijes jungla siempre será jungla, no se oscurecerá ni lloverá, hay mapas donde se reproducen condiciones climáticas completas, pero no cambia nada en el tema gameplay, solo la apariencia.
