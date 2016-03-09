@@ -1,5 +1,7 @@
-## [Cámara fx](https://github.com/markitus18/Project-II/wiki/Cámara-fx)
-## [Narrativa y secuencias de la historia](https://github.com/markitus18/Project-II/wiki/Narrativa-y-secuencias-de-la-historia)
-## [Múltiples formatos de salida](https://github.com/markitus18/Project-II/wiki/Múltiples-formatos-de-salida)
-## [Campo de visión](https://github.com/markitus18/Project-II/wiki/Campo-de-visión)
-## [Gameplay y posición del personaje](https://github.com/markitus18/Project-II/wiki/Gameplay-y-posición-del-personaje)
+## Cámara fx
+## Narrativa y secuencias de la historia
+En la narrativa y secuencias de la historia la cámara va por libre, es decir como en una película, no tiene nada que ver con la cámara del juego.
+
+## Múltiples formatos de salida
+## Campo de visión
+## Gameplay y posición del personaje
