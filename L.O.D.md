@@ -25,4 +25,4 @@ Las tropas están detalladas, pero sin sobrecargarlas ya que se vería una manch
 ## Que tiene detalles y que no
 Todo en Starcraft tiene detalles, lo único que se decanta por la claridad más que por los detalles visuales son los botones de la zona de controles InGame, el mini-mapa y los elementos de la UI.
 
-![](http://www.mobygames.com/images/shots/l/26026-starcraft-windows-screenshot-when-mission-requires-even-flying.gif)
+![## Imagen de referencia de detalles](http://www.mobygames.com/images/shots/l/26026-starcraft-windows-screenshot-when-mission-requires-even-flying.gif)
