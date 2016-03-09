@@ -1,5 +1,5 @@
 # [Estilo de arte](https://github.com/markitus18/Project-II/wiki/Estilo-de-arte)
-# [Arte de los personajes](https://github.com/markitus18/Project-II/wiki/Arte-de-los-personajes)
+# [Arte de las facciones](https://github.com/markitus18/Project-II/wiki/Arte-de-las-facciones)
 # [L.O.D (Level of Detail)](https://github.com/markitus18/Project-II/wiki/L.O.D)
 # [Cámara](https://github.com/markitus18/Project-II/wiki/Cámara)
 # [Paleta de colores](https://github.com/markitus18/Project-II/wiki/Paleta-de-colores)
