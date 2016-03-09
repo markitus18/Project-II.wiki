@@ -39,10 +39,6 @@ Es el material secundario, siempre está cerca de la base no destaca mucho en el
 
 ![](http://vignette2.wikia.nocookie.net/starcraft/images/9/9c/Vespene_SC1_Game1.jpg/revision/latest?cb=20080626210549)
 
-
-## Clima
-
-
 ## Periodos de tiempo
 No hay cambios de dia-noche y verano-invierno, siempre es el mismo mapa, es decir si elijes jungla siempre será jungla, no se oscurecerá ni lloverá, hay mapas donde se reproducen condiciones climáticas completas, pero no cambia nada en el tema gameplay, solo la apariencia.
 
