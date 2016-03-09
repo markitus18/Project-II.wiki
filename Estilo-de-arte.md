@@ -7,7 +7,10 @@ Las proporciones arquitectónicas son las normales ya que son creadas para el ju
 ## Proporciones de los personajes
 La escala de los personajes es correcta en los humanoides, los demás tipos no se sabe ya que son creados, es decir no reales.
 
-## [Tecnología](https://github.com/markitus18/Project-II/wiki/Tecnología)
+## Tecnología
+### Protoss
+### Zerg
+
 ## [Métodos de construcción](https://github.com/markitus18/Project-II/wiki/Métodos-de-construcción)
 ## [Valor de los recursos](https://github.com/markitus18/Project-II/wiki/Valor-de-los-recursos)
 ## [Clima](https://github.com/markitus18/Project-II/wiki/Clima)
