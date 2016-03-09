@@ -1,1 +1,1 @@
-Las proporciones arquitectónicas son las normales, no están desproporcionadas.
+Las proporciones arquitectónicas son las normales ya que son creadas para el juego, no tienen ninguna base real.
