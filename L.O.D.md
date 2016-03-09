@@ -2,7 +2,7 @@
 ### Narrativa
 En la narrativa, las imágenes parecen de una película, no tienen nada que ver con la calidad del Gameplay o la UI.
 
-![](http://www.mobygames.com/game/windows/starcraft/screenshots/gameShotId,13685/)
+![](http://www.mobygames.com/images/shots/l/13685-starcraft-windows-screenshot-animated-intro-continued.jpg)
  
 ### Gameplay
 El diseño en el gameplay tiene 2 tipos de L.O.D:
