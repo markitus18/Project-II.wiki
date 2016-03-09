@@ -10,3 +10,6 @@ Abientación bien lograda con la combinación de diferentes elementos en el camp
 
 ## Condiciones climáticas
 Las condiciones climáticas pueden cambiar el aspecto del escenario, pero este siempre sera el mismo durante toda la partida, además no afecta al gameplay.
+
+![](http://www.entropyzero.org/screens/basic_buildup.jpg)
+![](https://eter22.files.wordpress.com/2007/12/starcraft.jpg)
