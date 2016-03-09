@@ -40,6 +40,11 @@ Es el material secundario, siempre está cerca de la base no destaca mucho en el
 ![](http://vignette2.wikia.nocookie.net/starcraft/images/9/9c/Vespene_SC1_Game1.jpg/revision/latest?cb=20080626210549)
 
 
-## [Clima](https://github.com/markitus18/Project-II/wiki/Clima)
+## Clima
+No hay cambios de dia-noche y verano-invierno, siempre es el mismo mapa, es decir si elijes jungla siempre será jungla, no se oscurecerá ni lloverá, hay mapas donde se reproducen condiciones climáticas completas, pero no cambia nada en el tema gameplay, solo la apariencia.
+
+![](http://www.entropyzero.org/screens/basic_buildup.jpg)
+![](https://eter22.files.wordpress.com/2007/12/starcraft.jpg)
+
 ## [Periodos de tiempo](https://github.com/markitus18/Project-II/wiki/Periodos-de-tiempo)
 ## [Que hay en el entorno](https://github.com/markitus18/Project-II/wiki/Que-hay-en-el-entorno)
