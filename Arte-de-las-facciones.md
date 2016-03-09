@@ -19,5 +19,9 @@ Parasitos mutados de manera genética caracterizados pos la “pureza de esencia
 
 ![](https://upload.wikimedia.org/wikipedia/en/b/be/Hydralisk_%28StarCraft%29.png)
 
+Utilizan colores biológicos.
 
-## [Paleta de colores](https://github.com/markitus18/Project-II/wiki/Paleta-de-colores-facciones)
+![](http://i.imgur.com/5Amj8y7.png)
+![](http://i.imgur.com/p19AxDJ.png)
+![](http://i.imgur.com/idD4r1k.png)
+![](http://i.imgur.com/cFkHIT8.png)
