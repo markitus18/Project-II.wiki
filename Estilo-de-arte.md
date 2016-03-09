@@ -1,15 +1,19 @@
 ## Escala del entorno
 La escala del entorno de Starcraft no se corresponde con la real, ya que los edificios están reducidos para una correcta visión harmónica del conjunto. El tamaño entre topas y edificios es demasiado diferente ya que un edificio te ocuparía casi toda la pantalla y una tropa serían unos pocos pixels, así que por eso los edificios han sido reducidos considerablemente.
 
+
 ## Proporciones arquitectónicas
 Las proporciones arquitectónicas son las normales ya que son creadas para el juego, no tienen ninguna base real.
+
 
 ## Proporciones de los personajes
 La escala de los personajes es correcta en los humanoides, los demás tipos no se sabe ya que son creados, es decir no reales.
 
+
 ## Tecnología
 ### Protoss
 ### Zerg
+
 
 ## Métodos de construcción
 ### Protoss
@@ -22,6 +26,7 @@ Un zangano se convierte en el edificio, es decir, se empieza a construir el edif
 
 ![](http://i.imgur.com/1ZkKT.gif)
 
+
 ## [Valor de los recursos](https://github.com/markitus18/Project-II/wiki/Valor-de-los-recursos)
 
 ### Minerales
@@ -30,6 +35,10 @@ Al ser el material inicial necesitado, el arte del mineral destaca mucho sobre t
 ![](http://vignette4.wikia.nocookie.net/starcraft/images/2/2b/Minerals_SC1_Game1.jpg/revision/latest?cb=20080623182906)
 
 ### Gas Vespeno
+Es el material secundario, siempre está cerca de la base no destaca mucho en el escenario, pero está un poco animado para ver que se puede interactuar con él.
+
+![](http://vignette2.wikia.nocookie.net/starcraft/images/9/9c/Vespene_SC1_Game1.jpg/revision/latest?cb=20080626210549)
+
 
 ## [Clima](https://github.com/markitus18/Project-II/wiki/Clima)
 ## [Periodos de tiempo](https://github.com/markitus18/Project-II/wiki/Periodos-de-tiempo)
