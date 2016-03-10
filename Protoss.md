@@ -15,6 +15,9 @@ _**Secondary**_
 * **[[Forge]]** - Complete.   
 * **[[Shield Battery]]** - Complete, least priority.   
 
+_**Special**_  
+* **[[Ecstasy Cell]]**- Complete.  
+
 ### Advanced structures   
 _**Primary**_  
 * **[[Stargate]]** - Not being able to create **[[Arbiter]]** (at the very end only).   
