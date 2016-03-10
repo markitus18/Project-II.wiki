@@ -1,6 +1,6 @@
 The Main Head Up Display (MHUD, for short) constists on a texture that's at the bottom of the screen. This MHUD is divided in several parts, each one with a different functionality.  
 **Divisions**
-- [[Minimap]]
+- [[Minimap]]  
 - [[Orders Panel]]  
 - [[Portrait Display & Menu]]
 - [[Central Panel]]   
