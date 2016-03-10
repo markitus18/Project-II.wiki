@@ -2,7 +2,7 @@
 Hit Points: 600  
 Plasma Shields: 600  
 Armor: 1** (Heavy)  
-Tile Size: 3x3
+Tile Size: 3x4
   
 The Protoss Aerial Fleet uses the Stargate as their means of warp transport. 
   
