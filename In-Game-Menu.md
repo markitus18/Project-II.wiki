@@ -1,0 +1,1 @@
+When during the game, the player can access the In Game Menu to perform several actions that can be seen in the reference.
