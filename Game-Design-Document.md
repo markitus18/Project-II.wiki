@@ -16,5 +16,5 @@ Para hacer el juego “asequible”, vamos a escoger una selección de las unida
 ### [[Terran & Miscellanea]]   
 
 #Game Modes   
-### [[Custom Classic]]  
+### [[Last Cataclysm]]  
 ### [[Capture the Flag]]  
