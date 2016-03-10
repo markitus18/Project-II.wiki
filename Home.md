@@ -10,7 +10,7 @@ We plan to make a **consistent**, accurate game like the original.
 ###MAIN FEATURES  
 We plan to enhance our tribute with those features:  
   
-* **User-Friendly [[User Interface]]**  
+* **User-Friendly User Interface**  
 * **New Mechanics**  
 * **New Game Modes**  
 
