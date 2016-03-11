@@ -1,7 +1,6 @@
 ###[[Code Style]]  
 
 Macros
-***
 
 Use ALL_CAPS separated by an underscore.
 	 #define IN_RANGE
