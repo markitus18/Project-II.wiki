@@ -1,4 +1,4 @@
-# Macros
+1. Macros
 
 Use ALL_CAPS separated by an underscore.
 	 `#define IN_RANGE`
@@ -16,8 +16,8 @@ asdfasf
 		`x = M;			\`
 		`}`
 
-Enumerations
-Enumerations names will be snake_case with uppercase in initials. It’s name will define what the components are.
+2. Enumerations
+Enumerations names will be snake_case with uppercase in initials. It’s name will define what one component is.
 enum Unit_Type
 
 Enumerations components will be defined as well as macros.
@@ -28,7 +28,7 @@ Enumerations components will be defined as well as macros.
 `RESOLVED`
 `}`
 
-File Names
+3. File Names
 File will be introduced by an uppercase letter acording to the file type, follow by an underscore and the file name.
 Files that dont have one of the file types won’t be introduced by the uppercase letter.
 M_Input.cpp
@@ -41,13 +41,13 @@ UI
 
 
 
-Variable Names
+4. Variable Names
 camelCase will be used for variable names, trying to define the variable purpose as clear as posible
 In case a variable has a sub-type, the variable name will be followed by an undrescore and the sub-type name
 `position_x`
 `hpBar_mid`
 
-Functions
+5. Functions
 	Function names will be in PascalCase
 `		void ManageInput()`
 
