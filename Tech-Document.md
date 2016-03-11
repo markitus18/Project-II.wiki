@@ -72,7 +72,7 @@ pasChanged = false;
 “Else” and “else if” come at the next line after the “if” closing braces, aligned with “if” position.
 
 
-# Target Hardware:
+# Target Hardware
  PC
 
 
