@@ -1,5 +1,5 @@
 # Tropas
-Todos los sonidos utilizados para las tropas son genuinos de Starcreaft.
+Todos los sonidos utilizados para las tropas son genuinos de Starcraft.
 
 # Ambiente
 Para el ambiente usaremos las canciones remasterizadas de Starcraft de la raza Protoss contendias en la carpeta:
