@@ -11,7 +11,6 @@ The Zerg Lair is the 2nd major step in the evolution of the **[[Zerg]]** breeds.
 * **[[Zergling]]**  
 * **[[Hydralisk]]**  
 * **[[Mutalisk]]**  
-* **[[Ultralisk]]**  
 * **[[Infested Marine]]**  
 * **[[Drone]]**  
 * **[[Overlord]]**  
