@@ -1,4 +1,4 @@
-**Zerling Base** is one of the 4 optional bases that may appear on a **[[Last Cataclysm]]** Mode.  
+**Zergling Base** is one of the 4 optional bases that may appear on a **[[Last Cataclysm]]** Mode.  
 
 **Composition:**  
 * **1x[[Lair]]**  
