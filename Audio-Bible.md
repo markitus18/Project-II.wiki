@@ -12,6 +12,6 @@ Para el menu usaremos la cancion remasterizada de Starcraft contenída en la car
 ...sounds/sounds/menu
 
 #kerrigan
-Para el boss kerrigan usaremos los sonidos de Starcraft contenidos en la carpeta:
+Para el boss Kerrigan usaremos los sonidos de Starcraft contenidos en la carpeta:
 
 .../sounds/zerg/kerrigan
