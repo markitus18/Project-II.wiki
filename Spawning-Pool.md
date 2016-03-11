@@ -2,6 +2,6 @@
 
 **Hit Points: 750   
 Armor: 1** (Heavy)  
-Tile Size: 2x2  
+Tile Size: 2x3  
   
 The Spawning Pool gives Larvae the ability to morph into **[[Zerglings]]**.  
