@@ -77,13 +77,13 @@ void SetPosition( _position )
 {
 if (_position != position)
 {
-position = _position;
-posChanged = true;
-	}
-	else
-	{
-pasChanged = false;
-	}
+    position = _position;
+    posChanged = true;
+}
+else
+{
+    pasChanged = false;
+}
 }
 ```
 “Else” and “else if” come at the next line after the “if” closing braces, aligned with “if” position.
