@@ -4,7 +4,7 @@ Type: **Biological**
 
 **Hit Points: 35     
 Supply: 0.5  
-Build time: 40s**    
+Build time: 28s**    
 Logic Size: Small   
 
 **Ground Attack: 5  
