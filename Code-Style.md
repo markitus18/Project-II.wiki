@@ -1,4 +1,4 @@
-Macros
+######Macros
 
  Use ALL_CAPS separated by an underscore.  
 ```c++
@@ -21,7 +21,7 @@ If macro needs more than one line, it will be defined by backslashes aligned at 
 		 }
 ```
 
-Enumerations  
+######Enumerations  
 Enumerations names will be snake_case with uppercase in initials. It’s name will define what one component is.
 ```c++
 enum Unit_Type
@@ -37,7 +37,7 @@ RESOLVED
 }
 ```
 
-File Names  
+######File Names  
 File will be introduced by an uppercase letter acording to the file type, follow by an underscore and the file name.
 Files that dont have one of the file types won’t be introduced by the uppercase letter.
 ```c++
@@ -52,7 +52,7 @@ UI
 
 
 
-Variable Names  
+######Variable Names  
 camelCase will be used for variable names, trying to define the variable purpose as clear as posible
 In case a variable has a sub-type, the variable name will be followed by an undrescore and the sub-type name
 ```c++
@@ -60,7 +60,7 @@ position_x
 hpBar_mid
 ```
 
-Functions  
+######Functions  
 Function names will be in PascalCase
 ```c++
 void ManageInput()
