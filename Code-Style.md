@@ -22,7 +22,7 @@ If macro needs more than one line, it will be defined by backslashes aligned at 
 ```
    
 #####Enumerations  
-  Enumerations names will be snake_case with uppercase in initials. It’s name will define what one component is.
+Enumerations names will be snake_case with uppercase in initials. It’s name will define what one component is.
 ```c++
 enum Unit_Type
 ```
