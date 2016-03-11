@@ -22,8 +22,5 @@ Las Edificios están detallados, pero sin sobrecargarlos ya que se vería una ma
 ## Detalles del Personaje
 Las tropas están detalladas, pero sin sobrecargarlas ya que se vería una mancha en medio de la pantalla debido a la resolución con la que se trabaja, están detalladas para identificar qué tipo de tropa es y diferenciarlas de las demás de otros tipos.
 
-## Que tiene detalles y que no
-Todo en Starcraft tiene detalles, lo único que se decanta por la claridad más que por los detalles visuales son los botones de la zona de controles InGame, el mini-mapa y los elementos de la UI.
-
 ## Imagen de referencia de detalles
 ![](http://www.mobygames.com/images/shots/l/26026-starcraft-windows-screenshot-when-mission-requires-even-flying.gif)
