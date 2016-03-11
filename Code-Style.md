@@ -14,7 +14,8 @@ If macro needs more than one line, it will be defined by backslashes aligned at 
 		 x = m;			\
 	 if (x > M)			\ 
 		 x = M;			\
-		 }```
+		 }
+```
 
 Enumerations
 Enumerations names will be snake_case with uppercase in initials. It’s name will define what one component is.
