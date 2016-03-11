@@ -16,6 +16,7 @@ _**Primary**_
 
 _**Secundary**_  
 * **[[Creep Colony]]** - Scripted building.  
+* **[[Evolution Chamber]]** - Scripted building.  
 * **[[Extractor]]** - Complete.  
 
 ###Zerg units  
