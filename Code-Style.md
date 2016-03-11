@@ -1,7 +1,9 @@
 Macros
 
  Use ALL_CAPS separated by an underscore.  
-	 `#define IN_RANGE`
+```c++
+#define IN_RANGE
+```
 
 If macro’s replacement is not literal, it will be enclosed in parentheses.  
 ```c++
