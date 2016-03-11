@@ -24,3 +24,5 @@ Range: 2
 * **Melee Attacks**
 * **Carapace** (equals 0)  
 * **Organic Shield** (equals 0)   
+
+Note: She may have the double Model Size from the original one.  
