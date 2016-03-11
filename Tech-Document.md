@@ -2,7 +2,7 @@
 
 Macros
 Use ALL_CAPS separated by an underscore.
-	 `#define IN_RANGE`
+	 #define IN_RANGE
 
 If macro’s replacement is not literal, it will be enclosed in parentheses.
 	`#define RADTODEG( a ) (a * 180 / 3.1416 )`
