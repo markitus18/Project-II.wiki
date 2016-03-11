@@ -23,7 +23,11 @@ _**Variable location:**_
 
 ###MAP  
 
-The action will take place in the jungle, in a 96x96 dimension map.  
+The action will take place in the jungle, in a 96x96 dimension map.   
+
+We plan to add the following features as optional:   
+* **Leaves waving** caused by wind effect, it will be a very tiny animation.   
+* **Magma floor** caused by a volcanic eruption. The ground may have magma spots.  
 
 
 
