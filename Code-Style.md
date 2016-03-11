@@ -12,7 +12,7 @@ If macro’s replacement is not literal, it will be enclosed in parentheses.
 
 If macro needs more than one line, it will be defined by backslashes aligned at the end of the line.
 ```c++
-#define CAP(x, m, M) \  
+#define CAP(x, m, M)  \  
 {			            \  
     if (x < m)			\      
         x = m;			\
