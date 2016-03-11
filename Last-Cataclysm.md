@@ -12,10 +12,10 @@ In this mode, you'll control the last remaining **[[Protoss]]** forces at an the
 
 ###ENEMIES  
 In this game mode, the enemies will be the **[[Zerg]]** faction, that will be organized in 4 bases each game. That may be:  
-_**Always on the top-right of the map:**  
+_**Always on the top-right of the map:**_  
 * **[[Principal Zerg Base]]**  
 
-_**Variable location:**  
+_**Variable location:**_  
 * **[[Zergling Base]]**  
 * **[[Hydralisk Base]]**  
 * **[[Mutalisk Base]]**  
@@ -24,6 +24,8 @@ _**Variable location:**
 ###MAP  
 
 The action will take place in the jungle, in a 96x96 dimension map.  
+
+
 
 
 
