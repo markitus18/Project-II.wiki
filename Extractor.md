@@ -4,4 +4,4 @@
 Armor: 1** (Heavy)  
 Tile Size: 2x4  
   
-The Extractor is the structure the **[[Zerg]]** use to convert raw **[[Vespene Gas]]** into a form that is more beneficial for their organic systems.  
+The Extractor is the structure the **[[Zerg]]** use to convert raw **Vespene [[Gas]]** into a form that is more beneficial for their organic systems.  
