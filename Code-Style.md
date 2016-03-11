@@ -75,15 +75,15 @@ Open braces come at the next line of the function declaration. Close braces come
 ```c++
 void SetPosition( _position )
 {
-if (_position != position)
-{
-    position = _position;
-    posChanged = true;
-}
-else
-{
-    pasChanged = false;
-}
+    if (_position != position)
+    {
+        position = _position;
+        posChanged = true;
+    }
+    else
+    {
+        pasChanged = false;
+    }
 }
 ```
 “Else” and “else if” come at the next line after the “if” closing braces, aligned with “if” position.
