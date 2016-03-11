@@ -3,8 +3,7 @@
 Type: **Biological**  
 
 **Hit Points: 35     
-Supply: 0.5  
-Build time: 28s**    
+Supply: 0.5     
 Logic Size: Small   
 
 **Ground Attack: 5  
@@ -23,6 +22,11 @@ Sight: 5
 * **[[Melee Attacks]] (+1 for each level)**  
 * **[[Carapace]] (+1 for each level)**  
   
-**Scripts:**  
+**Starting units: 10 on [[Zerling Base]].  
+[[Sleeping time]]: 5 minutes.**  
+
+**Spawn rate:**  
+* **Easy: 1 every 50 seconds.**  
+* **Hard: 1 every 35 seconds.**  
 
 **Produced at [[Lair]]**  
