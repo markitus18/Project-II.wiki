@@ -7,9 +7,9 @@ If macro’s replacement is not literal, it will be enclosed in parentheses.
 ```#define RADTODEG( a ) (a * 180 / 3.1416 )```
 
 If macro needs more than one line, it will be defined by backslashes aligned at the end of the line.
-```#define CAP(x, m, M)			\
-		 {			\
-	 if (x < m)			\    
+```#define CAP(x, m, M)			\  
+		 {			\  
+	 if (x < m)			\      
 		 x = m;			\
 	 if (x > M)			\ 
 		 x = M;			\
