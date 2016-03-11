@@ -23,4 +23,6 @@ Sight: 5
 * **[[Melee Attacks]] (+1 for each level)**  
 * **[[Carapace]] (+1 for each level)**  
   
+**Scripts:**  
+
 **Produced at [[Lair]]**  
