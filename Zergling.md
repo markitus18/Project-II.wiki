@@ -3,7 +3,7 @@
 Type: **Biological**  
 
 **Hit Points: 35     
-Supply: 0.5     
+Supply: 0.5**     
 Logic Size: Small   
 
 **Ground Attack: 5  
