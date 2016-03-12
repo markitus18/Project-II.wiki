@@ -21,7 +21,7 @@ Enumerations
 Enumerations names will be snake_case with uppercase in initials. It’s name will define what the components are.
 enum Unit_Type
 
-Enumerations components will be defined as well as macros.
+Enumerations components will be defined as well as macros.     
 `enum Collision_State`
 `{`
 `NONE,`
