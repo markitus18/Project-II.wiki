@@ -16,9 +16,10 @@
 [[Capture the Flag]]  
 
 ## [[UI Document]]  
-[[General]]  
 **In game UI**  
-[[Main HUD]]  
+[[Main HUD]]
+[[In Game Menu]]  
+[[Resources Display]]   
 [[Cursor]]  
 
 **Main Menu**  
@@ -30,6 +31,8 @@
 ## [[Audio Bible]]
 
 ## [[Tech Document]]
+[[Code Style]]   
+[Project UML](https://creately.com/diagram/ilhu7thf2)   
 
 ## [[QA Plan]]
 
