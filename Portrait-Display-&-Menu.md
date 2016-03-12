@@ -1,0 +1,1 @@
+This part of the MHUD contains a Button to the [[In Game Menu]] and a portait of the unit we are currently using.
