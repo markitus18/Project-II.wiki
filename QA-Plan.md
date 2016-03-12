@@ -1,14 +1,14 @@
 Our stabilization will have different parts depending on which moment of the development we are:
 
   -  Production: 
-     When someone finds a bug, it will be send to the issues part of github with a Repro Case. 
+     When someone finds a bug, it will be send to the issues section of github formatted like a Repro Case. 
 
   -  Alpha:
-     After all the testings we do, we will report the bugs with a Repro Case to the QA Lead (in our case Asier) 
-     and then he will send the bug with the repro case to someone that will fix the bug.
-     We will do at least 2 internal testings and 1 external, if we find out that it isn´t enough, we will do more.
+     During all the testings, we will report the bugs with a Repro Case to the QA Lead.   
+     He'll organise and distribute the bugs to whom may be able to fix it.
+     We will do at least 8 internal testings and 3 external.
 
-  -  Each testing will have at least 30 minutes of duration.
+  -  Each testing will have at least 45 minutes of duration.
 
 This will be our QA Workflow during the Alpha:
 ![](https://scontent-mad1-1.xx.fbcdn.net/hphotos-xfl1/t31.0-8/10661662_1047777865265802_150545991452919978_o.jpg)
@@ -18,7 +18,7 @@ This will be our QA Workflow during the Alpha:
   -  Class: **[[Critical]]**, **[[Major]]** or **[[Minor]]**.
   -  Type: Crash/Hang, Gameplay, Functionality, Game Controls, Collision, A.I., Camera, Graphics, Text
      Sound Effects, Music, Dialogue, Network, Frame Rate, Consumer Ratings and Peripherals.
-  -  Frequency
+  -  Frequency (In percentage)
   -  Steps to produce
   -  Results
   -  Additional info
