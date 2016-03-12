@@ -77,6 +77,9 @@ All Unit producing Buildings contain the command Set Rally Point and Cancel curr
     - U. Stasis Field
     - U. Recall
     - U. Khaydarin Core  
+
 **Other**
 * [[Photon Cannon]]
 * [[Shield Battery]]
+* Constructing a Building
+    - Cancel current construction/Unit training  
