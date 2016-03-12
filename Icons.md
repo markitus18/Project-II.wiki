@@ -66,9 +66,9 @@
 ![Reaver](http://i.imgur.com/SdiYdIV.png)  
 
 ### Commands  
-[[Build Basic Building]]  
+* [[Build Basic Building]]  
 ![Build Basic Building](http://i.imgur.com/YONu16n.png)  
-[[Build Advanced Building]]  
+* [[Build Advanced Building]]  
 ![Build Advanced Building](http://i.imgur.com/OM6R8Dq.png)  
 
 ### Upgrades  
