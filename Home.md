@@ -15,6 +15,16 @@ We plan to enhance our tribute with those features:
 * **New Game Modes**  
 
 
+## The Pylon Rush team:   
+José María Contreras: [github.com/Jconrega](https://github.com/Jconrega)    
+Marc Garrigó: [github.com/markitus18](https://github.com/markitus18)   
+David Hernàndez: [github.com/Vulpem](https://github.com/Vulpem)   
+Asier Iglesias: [github.com/asierigle](https://github.com/asierigle)    
+Miquel Moya: [github.com/MoyaSly](https://github.com/MoyaSly)   
+Samuel Navarro: [github.com/GottaCodeHarder](https://github.com/GottaCodeHarder)   
+David Roig: [github.com/DRed96](https://github.com/DRed96)   
+
+
 
 #Project documents:
 * ## [[General analysis of Starcraft]]
