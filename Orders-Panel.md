@@ -36,9 +36,10 @@ All Units include the Basic Unit OP3 or some variation of it.
 * [[Arbitrer]]
    - + Recall
    - + Stasis Field
-* [[Zealot]], [[Dragoon]], [[Archon]], [[Scout]]
-**Unit Producing Buildings**
-All Unit producing Buildings contain the command Set Rally Point and Cancel current construction/Unit training
+* [[Zealot]], [[Dragoon]], [[Archon]], [[Scout]]  
+
+**Buildings**   
+All Unit producing Buildings contain the command Set Rally Point and Cancel current construction/Unit training  
 **Unit Producing Buildings**
 * [[Gateway]]  
 * [[Stargate]]
