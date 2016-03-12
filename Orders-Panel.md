@@ -48,14 +48,35 @@ All Unit producing Buildings contain the command Set Rally Point and Cancel curr
 
 **Upgrade Research Buildings**
 * [[Observatory]]
+    - U. Sensor Array
+    - U. Gravitic Booster
 * [[Forge]]
+    - [U. Ground Weapons](https://github.com/markitus18/Project-II/wiki/Ground-Weapons)
+    - [U. Ground Armor](https://github.com/markitus18/Project-II/wiki/Ground-Armor) 
+    - [U. Plasma Shields](https://github.com/markitus18/Project-II/wiki/Plasma-Shields) 
 * [[Cybernetics Core]]  
+    - U. Air Armor
+    - U. Air Weapons
+    - U. Singularity Charge
 * [[Fleet Beacon]]
+    - U. Carrier Capacity
+    - U. Apial Sensors
+    - U. Gravitic Thrusters
+    - U. Disruption Web
+    - U. Argus Jewel
 * [[Citadel of Adun]]
+    - U. Leg Enhancements  
 * [[Templar Archives]]
+    - U. Psionic Storm
+    - U. Khaydarin Amulet
 * [[Robotics Support Bay]]
+    - U. Scarab Damage
+    - U. Increased Reaver Capacity
+    - U. Gravitic Drive
 * [[Arbiter tribunal]]  
-
+    - U. Stasis Field
+    - U. Recall
+    - U. Khaydarin Core
 **Other**
 * [[Photon Cannon]]
 * [[Shield Battery]]
