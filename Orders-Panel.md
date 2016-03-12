@@ -44,7 +44,8 @@ All Unit producing Buildings contain the command Set Rally Point and Cancel curr
 * [[Gateway]]  
 * [[Stargate]]
 * [[Robotics Facility]]
-* [[Assimilator]]
+* [[Assimilator]]  
+
 **Upgrade Research Buildings**
 * [[Observatory]]
 * [[Forge]]
@@ -53,7 +54,8 @@ All Unit producing Buildings contain the command Set Rally Point and Cancel curr
 * [[Citadel of Adun]]
 * [[Templar Archives]]
 * [[Robotics Support Bay]]
-* [[Arbiter tribunal]]
+* [[Arbiter tribunal]]  
+
 **Other**
 * [[Photon Cannon]]
 * [[Shield Battery]]
