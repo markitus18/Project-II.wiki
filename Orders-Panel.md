@@ -51,16 +51,11 @@ All Unit producing Buildings contain the command Set Rally Point and Cancel curr
     - [[Scout]]  
     - [[Carrier]]  
     - [[Arbitrer]]  
-    - [[Corsair]]  
+    - [[Corsair]]   
 * [[Robotics Facility]]
     - [[Shuttle]]  
     - [[Reaver]]  
     - [[Observer]]  
-
-
-
-* [[Assimilator]]  
-
 **Upgrade Research Buildings**
 * [[Observatory]]
     - U. Sensor Array
@@ -95,6 +90,10 @@ All Unit producing Buildings contain the command Set Rally Point and Cancel curr
 
 **Other**
 * [[Photon Cannon]]
+    * None
 * [[Shield Battery]]
+    * Recharge Shields
+* [[Assimilator]]  
+    * None
 * Constructing a Building
-    - Cancel current construction/Unit training  
+    * Cancel current construction/Unit training  
