@@ -2,4 +2,6 @@
 - Pre declared Grids. Or do we declare them each time?
 - List of used grids.
 
-The Orders Panel is the principal way that the player can interact with the player.
+The Orders Panel is the principal way that the player can interact with the game's entities. It is formed of a texture and 9 buttons. When you place the mouse over a button a small label of text will appear, telling you the name of the order you want to perform and how many resources it consumes, if it does. Each entity has one predefined Order Panel.
+
+* Each order panel is conformed by a maximum of 9 [[Icons]].
