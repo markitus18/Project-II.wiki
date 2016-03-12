@@ -76,7 +76,7 @@ All Unit producing Buildings contain the command Set Rally Point and Cancel curr
 * [[Arbiter tribunal]]  
     - U. Stasis Field
     - U. Recall
-    - U. Khaydarin Core
+    - U. Khaydarin Core  
 **Other**
 * [[Photon Cannon]]
 * [[Shield Battery]]
