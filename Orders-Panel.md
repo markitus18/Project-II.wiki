@@ -38,4 +38,13 @@ All Units include the Basic Unit OP3 or some variation of it.
    - + Stasis Field
 * [[Zealot]], [[Dragoon]], [[Archon]], [[Scout]]
 **Unit Producing Buildings**
-All Unit producing Buildings contain the command Set Rally Point
+All Unit producing Buildings contain the command Set Rally Point and Cancel current construction/Unit training
+* [[Gateway]]  
+* [[Cybernetics Core]]  
+* [[Stargate]]
+* [[Assimilator]]
+* [[Photon Cannon]]
+* [[Forge]]
+* [[Shield Battery]]
+* [[]]
+* [[]]
