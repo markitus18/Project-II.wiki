@@ -1,14 +1,14 @@
-### Links
-##[[Code Style]]  
-##[Project UML](https://creately.com/diagram/ilhu7thf2)
+## Links
+###[[Code Style]]  
+###[Project UML](https://creately.com/diagram/ilhu7thf2)
    
 
 
-# Target Hardware     
+## Target Hardware     
  PC
 
 
-# Performance Budgets     
+## Performance Budgets     
 
 Dr.Memory     
 
@@ -21,7 +21,7 @@ Used to analize function timing.
 
 
 
-# Branching policy     
+## Branching policy     
 
 Branching won’t be allowed during production and alpha phases. However, during QA phase each group of testers will be allowed to use a branch if necessary.     
 
