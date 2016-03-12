@@ -44,8 +44,21 @@ All Unit producing Buildings contain the command Set Rally Point and Cancel curr
 
 **Unit Producing Buildings**
 * [[Gateway]]  
+    - [[Zealot]]  
+    - [[Dragoon]]  
+    - [[High Templar]]  
 * [[Stargate]]
+    - [[Scout]]  
+    - [[Carrier]]  
+    - [[Arbitrer]]  
+    - [[Corsair]]  
 * [[Robotics Facility]]
+    - [[Shuttle]]  
+    - [[Reaver]]  
+    - [[Observer]]  
+
+
+
 * [[Assimilator]]  
 
 **Upgrade Research Buildings**
