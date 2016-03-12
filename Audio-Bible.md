@@ -1,17 +1,17 @@
-# Tropas
-Todos los sonidos utilizados para las tropas son genuinos de Starcraft.
+# Troops
+All the sounds used for the troops have been taken from the original Starcraft. 
 
-# Ambiente
-Para el ambiente usaremos las canciones remasterizadas de Starcraft de la raza Protoss contenídas en la carpeta:
+# Atmosphere
+In order to create a perfect atmosphere, we will use some remastered songs of Starcrafts race Protoss, which you can find at the folder:
 
 .../sounds/sounds/ambient
 
-# Menú
-Para el menu usaremos la cancion remasterizada de Starcraft contenída en la carpeta:
+# Menu
+For the menu, we will use the remastered song of Starcraft contained on the folder:
 
 ...sounds/sounds/menu
 
-#kerrigan
-Para el boss Kerrigan usaremos los sonidos de Starcraft contenidos en la carpeta:
+# Kerrigan
+For our epic boss Kerrigan, we will have some sounds of Starcraft, which you can find at the folder: 
 
 .../sounds/zerg/kerrigan
