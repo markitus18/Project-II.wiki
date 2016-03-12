@@ -1,0 +1,1 @@
+The starcraft Cursor changes it's image depending on the situation. Here's a list of situations and events.
