@@ -1,4 +1,4 @@
-**[[Home]]**
+**[[Home]]**    
 **[GDD](https://github.com/markitus18/Project-II/wiki/Game-Design-Document)**
 * Features: [[FAQ Center]]  
 * Gameplay: [[Core Features]] - [[Controls]]  
