@@ -7,10 +7,3 @@ The Main Head Up Display (MHUD, for short) constists on a texture that's at the 
 
 **Reference:**  
 ![MHUD Reference](http://i.imgur.com/P2WKvfx.png)  
-
-//--------- Building plans
-          - Production Queue 
-          - Entity informer 
-               - Entity Stats + Wireframe
-               - Entity improvements
-    - Portrait & menu thingy    
