@@ -48,5 +48,3 @@ We plan to enhance our tribute with those features:
 * ## [[QA Plan]]
 
 * ## [[Production Plan]]
-
-![Kerrigan Banner](http://cdn4.teehunter.com/wp-content/uploads/2014/09/kerrigan-banner.jpg)
