@@ -2,6 +2,8 @@
 
 **See also: [[Reaver]]**  
 
+**Scarabs** will chase their target on the ground, self-destructing harmlessly after five seconds if it cannot make contact. Scarabs cannot ascend or descend from cliffs, but may use ramps. Scarabs may not be intercepted.  
+
 **Cost: 15 [[Mineral]]   
 Build time: 7s**    
 Logic Size: Small   
