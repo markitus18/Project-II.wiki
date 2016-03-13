@@ -1,9 +1,9 @@
 ### Protoss
-Son una raza ancestral tecnológicamente avanzada que se caracteriza por sus grandes poderes psíquicos caracterizados por representar la “pureza de forma”.
+They are a technologically advanced ancient race that is characterized by its great psychic powers characterized as representing the "purity of form".
 
 ![](https://upload.wikimedia.org/wikipedia/en/8/8f/Zealot_%28StarCraft%29.png)
 
-Utilizan colores futuristas.
+They use futuristic colours.
 
 ![](http://i.imgur.com/mFKQhSK.png)
 ![](http://i.imgur.com/RtctBSV.png)
@@ -11,11 +11,11 @@ Utilizan colores futuristas.
 ![](http://i.imgur.com/qvA5XUp.png)
 
 ### Zerg
-Parasitos mutados de manera genética caracterizados por representar la “pureza de esencia”.
+Parasites mutated genetically characterized for representing the "purity of essence".
 
 ![](https://upload.wikimedia.org/wikipedia/en/b/be/Hydralisk_%28StarCraft%29.png)
 
-Utilizan colores biológicos.
+They use biological colours.
 
 ![](http://i.imgur.com/5Amj8y7.png)
 ![](http://i.imgur.com/p19AxDJ.png)
