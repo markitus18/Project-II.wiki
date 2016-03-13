@@ -56,7 +56,11 @@ We plan to add the following aesthetics features as optional:
 * **Leaves waving** caused by wind effect, it will be a very tiny animation.   
 * **Magma floor** caused by a volcanic eruption. The ground may have magma spots.  
 
+###FINAL BOSS  
 
+**[[Infested Kerrigan]]** may appear when the player destroys all 3 [[Hive]]s of the [[Main Zerg Base]], and will go directly to the [[Stasis Cell]] to destroy it.  
+
+When she spawns, the dynamics of the game will change. The player will have to stop her, in a competition of the all or the nothing. Once the player kills her before she can totally destroy the Stasis Cell, the player will **achieve Victory**.  
 
 ###PLAYER EXPERIENCE  
 We want to create a memorable experience on the player, so he may want to replay it as much times as possible.  
