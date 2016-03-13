@@ -3,7 +3,7 @@
 \- Features: [[FAQ Center]]    
 \- Gameplay: [[Core Features]] - [[Controls]]    
 \- Races: [[Protoss]] - [[Zerg]] - [[Terran & Miscellanea]]    
-\- Game Modes: [[Custom Classic]] - [[Capture the Flag]]   
+\- Game Modes: [[Last Cataclysm]] - [[Capture the Flag]]   
 **[UI](https://github.com/markitus18/Project-II/wiki/UI-Document)**   
 \- Menu: [[Starting Game]] - [[Map Selection Screen]]   
 \- In-Game: [[Main HUD]] - [[In Game Menu]] - [[Resources Display]] - [[Cursor]] - [[Icons]]        
