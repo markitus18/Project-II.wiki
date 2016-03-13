@@ -24,6 +24,6 @@ Sight: 7
   
 **Starting units:**  
 * **5 on every Variable Bases.**  
-* **None on [[Main Zerg Base]]**  
+* **None on [[Main Zerg Base]].**  
 
 **Spawn rate: N/A**  
