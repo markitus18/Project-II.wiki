@@ -11,7 +11,7 @@
 **Behaviour:**
 * **Offensive.**
 * Keeping always 10 **[[Zergling]]**s to defend.
-* Send them to attack in groups of 4 / 6 / 8 / 10
+* Sending them to attack in groups of 4 / 6 / 8 / 10.
 
 **Provides:**  
 * **Ground Control.**  
