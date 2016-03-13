@@ -1,4 +1,6 @@
 ## General Calendar of Work   
+
+[Link to the calendar of work](https://docs.google.com/spreadsheets/d/1EMMYNjVkxQGbIaZwE76_aWayQRb9FQvoLVRAauVMXZA/edit?usp=sharing)
 April 15th: Prototype   
 May 16th: Alpha   
 May 31st to June 8th:Beta   
