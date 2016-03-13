@@ -9,6 +9,7 @@ In other words, we want to take the **essence of StarCraft with the epicness of 
 * **Final Boss**  
 * **Defend Objetive**  
 * **Superior Enemy Early-Game**  
+* **Strategic Gameplay**  
 
 ###DESCRIPTION    
 
