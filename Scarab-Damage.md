@@ -9,4 +9,4 @@ Research Time: 166s**
 Scarab's Increased Damage: 125**  
 
 Investigation Hotkey: S  
-**Can be researched at [[Templar Archives]].**  
+**Can be researched at [[Robotics Supply Bay]].**  
