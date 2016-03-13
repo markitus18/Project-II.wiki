@@ -41,6 +41,7 @@ Branching won’t be allowed during production and alpha phases. However, during
 * Basic module player
 * Units: movement finished, death
 * Buildings: creation and removal
+* Buildings: instant unit creation
 
 ######Release 0.3 ( 03 - 03 )
 
@@ -56,4 +57,6 @@ Branching won’t be allowed during production and alpha phases. However, during
 
 * UI: display selected unit stats
 * UI: display selected units icon, and selection functionallity from UI
+* Basic IA: IOne type of base and unit spawning
+
 
