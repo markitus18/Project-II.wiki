@@ -1,15 +1,17 @@
-The starcraft Cursor changes it's texture depending on the situation. Here's a list of the diferent cursor states depending on the events.
+The starcraft Cursor changes it's texture depending on the situation. For example, If the cursor is on a entity its image and animation will change.
+Here's a list of the diferent cursor states depending on the events.
 
 ### Cursor States  
-* Idle  
-![](http://i.imgur.com/Z8I8a9w.png)
+* Idle (Animated)  
+![Idle ](http://i.imgur.com/Z8I8a9w.png)
 * Multiple Selection  
-![](http://i.imgur.com/tQiDoQi.png)
-* Hover Over Entity    
+![Multiple ](http://i.imgur.com/tQiDoQi.png)
+* Hover Over Entity (Animated)     
     * If Allied: Green  
-![](http://i.imgur.com/ClkhK6r.png)
-    * If Enemy: Red  
+![Allied](http://i.imgur.com/ClkhK6r.png)
+    * If Enemy: Red   
+![Enemy](http://i.imgur.com/UzAzZqD.png)  
     * If Resources: Yellow  
-![](http://i.imgur.com/OVjaMtn.png)  
+![Resources](http://i.imgur.com/OVjaMtn.png)  
 * Selecting a position on the map/world.    
-![](http://i.imgur.com/K2E4u7M.png)  
+![Map Position](http://i.imgur.com/K2E4u7M.png)  
