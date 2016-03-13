@@ -1,4 +1,4 @@
-![](http://classic.battle.net/images/battle/scc/zerg/pix/units/u-Zergling.gif)
+![](http://classic.battle.net/images/battle/scc/zerg/pix/units/u-Mutalisk.gif)
 
 Type: **Biological**  
 
