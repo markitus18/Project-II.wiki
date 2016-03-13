@@ -79,6 +79,7 @@
 * [[Melee Weapons]]  
 ![Melee Weapon](http://i.imgur.com/LXleFPS.jpg)  
 
+##**TODO: Tech Icons**  
 # Recursos i minimapa
 Tenir en compte:  
 * El Hover sobre recursos es de color groc  
