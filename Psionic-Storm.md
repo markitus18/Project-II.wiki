@@ -4,7 +4,7 @@ The **[[High Templar]]** can create a storm of raw psychic energy. Inflicts **11
 
 It does not prevent units from moving into or out of the affected area. Only one storm may affect an area at a time; overlapping storms does not increase damage output.  
 
-**Cost: 200 **[[Mineral]]** 200 **[[Gas]]**  
+**Cost: 200 [[Mineral]] 200 [[Gas]]  
 Research Time: 120s**  
 
 **Energy Cost: 75  
