@@ -38,11 +38,20 @@ Branching won’t be allowed during production and alpha phases. However, during
 
 ######Release 0.2 ( 27 - 03 )
 
+* Basic module player
+* Units: movement finished, death
+* Buildings: creation and removal
+
 ######Release 0.3 ( 03 - 03 )
+
+* Player resources display
+* Basic out-of-game menu structure
 
 ######Release 0.4 ( 10 - 03 )
 
+* 
 #####Release 0.5 ( 17 - 04 )
 
+* UI: display selected unit stats
+* UI: display selected units icon, and selection functionallity from UI
 
-### Changelist    
