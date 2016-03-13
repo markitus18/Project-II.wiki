@@ -2,7 +2,7 @@
 
 ## [[Game Design Document]]  
 **Gameplay**  
-[[Core Features]]  
+[[Game Explanation]]  
 [[Controls]]  
  
 **Races**     
