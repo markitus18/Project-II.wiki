@@ -2,7 +2,7 @@ The main mode we are developing is the **Last Cataclysm**. Briefly, his mode is 
 
 In other words, we want to take the **essence of StarCraft with the epicness of the final boss of World of WarCraft**.  
 
-![](http://pylonrushentertainment.tumblr.com/image/140994580722)
+![](https://36.media.tumblr.com/4ce379ba2f4d007ceb45eced4d1d8db9/tumblr_o4012z4WJ11vonij4o1_540.png)
 
 ###Main Features  
 
