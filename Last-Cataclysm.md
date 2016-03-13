@@ -1,4 +1,8 @@
-The main mode we are developing is the **Last Cataclysm**. Briefly, his mode is a combination of the structure of a campaign match and the gameplay of a classic game.  
+The main mode we are developing is the **Last Cataclysm**. Briefly, his mode is a combination of the structure of a campaign match and the gameplay of a classic game, with the extra feature of fighting a final boss.  
+
+In other words, we want to take the **essence of StarCraft with the epicness of the final boss of World of WarCraft**.  
+
+![](http://pylonrushentertainment.tumblr.com/image/140994580722)
 
 ###Main Features  
 
