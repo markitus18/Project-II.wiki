@@ -1,10 +1,3 @@
-- Production Queue  
-    - Reference needed!
-
-- Entity informer 
-      - Entity Stats + Wireframe
-      - Entity improvements   
-
 The central Panel is a rectangle in that's center of the general texture. It has multiple states and functionalities that will be described here.
 If there's nothing selected the central panel will be in neutral state.  
 **Reference:**   
