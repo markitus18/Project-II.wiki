@@ -7,7 +7,7 @@ Para hacer el juego “asequible”, vamos a escoger una selección de las unida
 ### [[FAQ Center]]  
    
 #Gameplay  
-### [[Core Features]]  
+### [[Game Explanation]]  
 ### [[Controls]]  
   
 #Races
