@@ -9,5 +9,3 @@ The Hive is the key that unlocks the final stages of **[[Zerg]]** evolution. It 
   
 **Produces:**
 * **[[Ultralisk]]**  
-
-**Requires [[Lair]] to be built.**  
