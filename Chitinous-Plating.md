@@ -1,4 +1,4 @@
-![](http://vignette2.wikia.nocookie.net/starcraft/images/d/dd/Carapace_SC1_Upgrd1.png/revision/latest/scale-to-width-down/30?cb=20080710210224)  
+![](http://classic.battle.net/images/battle/scc/zerg/pix/upgrades/cplating.gif)  
 
 Increase the armor of **[[Ultralisk]]**s by 2.  
 
