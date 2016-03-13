@@ -1,9 +1,11 @@
 **Plague Terran Base** is one of the 4 optional bases that may appear on a **[[Last Cataclysm]]** Mode for the **[[Zerg]]** faction.  
 
-## Image goes here
+![](https://36.media.tumblr.com/b1e5f79fbd20eba4458301212b030ab4/tumblr_o402blAM8m1vonij4o1_540.png)
 
 **Composition:**   
-* **3x[[Infested Command Center]]**  
+* **1x[[Lair]]**  
+* **2x[[Infested Command Center]]**  
+* **1x[[Evolution Chamber]]**  
 * **>1x[[Creep Colony]]**  
 * **>3x[[Sunken Colony]]**  
 * **>3x[[Spore Colony]]**  
