@@ -78,8 +78,44 @@
 ![Plasma Shields](http://classic.battle.net/images/battle/scc/protoss/pix/upgrades/fs3.gif)  
 * [[Melee Weapons]]  
 ![Melee Weapon](http://i.imgur.com/LXleFPS.jpg)  
-
-##**TODO: Tech Icons**  
+* Sensor Array  
+![Sensor Array](http://wiki.teamliquid.net/commons/images/2/22/Sensor_Array.gif)
+* Gravitic Booster  
+![Gravitic Booster](http://wiki.teamliquid.net/commons/images/e/ef/Gravitic_Booster.gif)  
+* Carrier Capacity   
+![](http://wiki.teamliquid.net/commons/images/4/4d/CarrierCapacityIcon.PNG)  
+* Apial Sensors   
+![](http://wiki.teamliquid.net/commons/images/0/0f/ApialSensorsIcon.png)  
+* Gravitic Thrusters  
+![Gravitic Thrusters](http://wiki.teamliquid.net/commons/images/0/0b/GraviticThrustersIcon.png)  
+* Disruption Web  
+![Disruption Web](http://wiki.teamliquid.net/commons/images/4/44/DisruptionWebIcon.png)  
+* Argus Jewel  
+![Argus Jewel](http://wiki.teamliquid.net/commons/images/3/34/ArgusJewelIcon.png)  
+* Psionic Storm  
+![Psionic Storm](http://wiki.teamliquid.net/commons/images/6/68/Psistormicon.gif)  
+* Khaydarin Amulet 
+![Khaydarin Amulet](http://wiki.teamliquid.net/commons/images/1/13/Khaydarin_Amulet.gif)  
+* Scarab Damage  
+![Scarab Damage](http://wiki.teamliquid.net/commons/images/8/8c/UpgradeScarabDamage.gif)  
+* Increased Reaver Capacity  
+![Increased Reaver Capacity](http://wiki.teamliquid.net/commons/images/f/f1/UpgradeReaverCapacity.gif)  
+* Gravitic Drive   
+![Gravitic Drive](http://wiki.teamliquid.net/commons/images/0/05/Upgrade-gravdrive.gif)  
+* Air Armor  
+![Air Armor](http://wiki.teamliquid.net/commons/images/6/64/Upgrade-airarmor.gif)  
+* Air Weapons  
+![](http://wiki.teamliquid.net/commons/images/9/98/Upgrade-airweapons.gif)  
+* Singularity Charge
+![](http://wiki.teamliquid.net/commons/images/6/69/SingularityChargeIcon.PNG)  
+* Leg Enhancements  
+![](http://wiki.teamliquid.net/commons/images/f/f8/LegEnhancementIcon.PNG)  
+* Stasis Field  
+![](http://wiki.teamliquid.net/commons/images/9/90/Stasisicon.gif)  
+* Recall  
+![](http://wiki.teamliquid.net/commons/images/3/38/Recallicon.gif)  
+* Khaydarin Core  
+![](http://wiki.teamliquid.net/commons/images/1/1d/Khaydarincore.gif)  
 # Recursos i minimapa
 Tenir en compte:  
 * El Hover sobre recursos es de color groc  
