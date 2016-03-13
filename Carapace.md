@@ -2,6 +2,6 @@
 
 Increase the armor of Zerg ground units.  
 
-**Level 1 - Research: When the player acquires Level 2 [[Ground Weapons]]**  
+**Level 1 - Research: When the player acquires Level 2 [[Ground Armor]]**  
 
-**Level 2 - Research: When the player acquires Level 3 [[Ground Weapons]]**  
+**Level 2 - Research: When the player acquires Level 3 [[Ground Armor]]**  
