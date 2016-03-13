@@ -3,3 +3,5 @@
 Many **[[Zerg]]** ground units may burrow, rendering themselves invisible but incapable of moving or attacking.  
 
 **[[Zergling]]**s, **[[Hydralisk]]**s or **[[Drone]]**s are examples of units being able to burrow.  
+
+**Investigated by Default.**
