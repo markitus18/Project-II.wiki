@@ -1,4 +1,4 @@
-**Zergling Base** is one of the 4 optional bases that may appear on a **[[Last Cataclysm]]** Mode.  
+**Zergling Base** is one of the 4 optional bases that may appear on a **[[Last Cataclysm]]** Mode for the **[[Zerg]]** faction.  
 
 ![](http://40.media.tumblr.com/c1c3c49423e77591bc83d221e1f9a1af/tumblr_o3zht5kCa81vonij4o1_1280.png)
 
