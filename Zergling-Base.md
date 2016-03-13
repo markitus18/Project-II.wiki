@@ -6,7 +6,7 @@
 * **1x[[Evolution Chamber]]**  
 * **>2x[[Creep Colony]]**  
 * **>3x[[Sunken Colony]]**  
-* **>3x[[Spore Colony]]**  
+* **>4x[[Spore Colony]]**  
 
 **Behaviour:**
 * **Offensive.**
