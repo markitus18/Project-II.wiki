@@ -49,7 +49,7 @@ Branching won’t be allowed during production and alpha phases. However, during
 
 ######Release 0.4 ( 10 - 03 )
 
-* 
+
 #####Release 0.5 ( 17 - 04 )
 
 * UI: display selected unit stats
