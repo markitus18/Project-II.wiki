@@ -1,6 +1,6 @@
 # PROTOSS
  
-[Link to Protoss Unit Stats](http://classic.battle.net/scc/protoss/pstats.shtml)  
+We plan to make Protoss the only playable faction by the player. It's going to be as complete as possible and we pretend to add some new features to increase its versatility on every stage of the game.  
 
 ### Basic structures
 _**Primary**_  
