@@ -49,6 +49,8 @@ Branching won’t be allowed during production and alpha phases. However, during
 
 ######Release 0.4 ( 10 - 03 )
 
+* Units: interaction between units (attack)
+* Units: builders gathering
 
 #####Release 0.5 ( 17 - 04 )
 
