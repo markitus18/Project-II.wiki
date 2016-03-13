@@ -1,3 +1,5 @@
+![](http://classic.battle.net/images/battle/scc/protoss/pix/buildings/stargate.gif)
+
 **Cost: 150 [[Mineral]]  150 [[Gas]]  
 Hit Points: 600  
 Plasma Shields: 600  
