@@ -1,5 +1,5 @@
 # **[[Art Style]]**
-# [Arte de las facciones](https://github.com/markitus18/Project-II/wiki/Arte-de-las-facciones)
+# **[[Art of the factions]]**
 # [Quality of detail](https://github.com/markitus18/Project-II/wiki/Quality-of-detail)
 # [Cámara](https://github.com/markitus18/Project-II/wiki/Cámara)
 # [Paleta de colores](https://github.com/markitus18/Project-II/wiki/Paleta-de-colores)
