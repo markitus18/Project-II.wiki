@@ -8,7 +8,7 @@ Logic Size: Medium
 
 **Ground Attack: 10  
 Air Attack: 10  
-Damage Type: **[[Explosive]]**  
+Damage Type: [[Explosive]]**  
 [[Cooldown]]: 15  
 Armor: 0** (Light)  
 Range: 4 (5 with Upgrade) 
