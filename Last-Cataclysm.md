@@ -12,6 +12,7 @@ In this mode, you'll control the last remaining **[[Protoss]]** forces at an the
 
 ###ENEMIES  
 In this game mode, the enemies will be the **[[Zerg]]** faction, that will be organized in 4 bases each game. That may be:  
+
 _**Always on the top-right of the map:**_  
 * **[[Main Zerg Base]]**  
 
