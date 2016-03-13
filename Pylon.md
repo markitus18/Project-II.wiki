@@ -9,6 +9,6 @@ Size: 2x2
 **Build time: 30s**  
 **[[Psi]]: +8**  
 
-The Pylons serve as the power conduit through which all other Protoss structures are supported. The only structure not dependant on the Pylon power supply is the Nexus. If a pylon is destroyed, all structures within its range of influence will become unpowered and unable to function (unless it resides within the range of a secondary pylon).  
+The Pylons serve as the power conduit through which all other **[[Protoss]]** structures are supported. The only structure not dependant on the Pylon power supply is the Nexus. If a pylon is destroyed, all structures within its range of influence will become unpowered and unable to function (unless it resides within the range of a secondary pylon).  
   
 **Requires [[Nexus]] to be built.**
