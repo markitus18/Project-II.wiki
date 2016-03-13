@@ -32,9 +32,9 @@ Logic tile implementation
 Orders Panel
 Entity Manager system: resources, buildings and units
 
-######Release 0.2 ( 20 - 03 )
+######Release 0.2 ( 27 - 03 )
 
-######Release 0.3 ( 27 - 03 )
+######Release 0.3 ( 03 - 03 )
 
 ######Release 0.4 ( 10 - 03 )
 
