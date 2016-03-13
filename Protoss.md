@@ -16,7 +16,7 @@ _**Secondary**_
 * **[[Shield Battery]]** - Complete, least priority.   
 
 _**Special**_  
-* **[[Stasis Cell]]**- Complete.  
+* **[[Stasis Cell]]** - Complete.  
 
 ### Advanced structures   
 _**Primary**_  
