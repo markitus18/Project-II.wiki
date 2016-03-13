@@ -3,6 +3,8 @@
 
 The Launch Speed of the first 4 **[[Interceptor]]**s is now increased.
 
+It's a new feature planned to make the **[[Protoss]]** air strategy more effective.  
+
 **Cost: 150 [[Mineral]] 150 [[Gas]]  
 Research Time: 80s**  
 
