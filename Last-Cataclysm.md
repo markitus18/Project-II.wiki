@@ -32,7 +32,20 @@ The player will have to destroy those bases in order to expand himself or to ope
 
 The action will take place in the jungle, in a 96x96 dimension map.   
 
+As shown in the image below, there are 3 possible enemy spawn points (marked in Blue, Purple and Green). Those are the Variable Spawn Bases. The Red spot indicates the starting position of the Player.    
+
 ![](https://36.media.tumblr.com/50e46a0571e2be78538bbd4e33378c29/tumblr_o3znuheESd1vonij4o1_540.png)
+
+The map offers different strategies in order to reach the [[Main Zerg Base]], which may be going straight through the centre by air or from both sides.  
+
+Despite it isn't shown in the schemes, the Blue Base has rich ammounts of [[Mineral]]s and [[Gas]], while the Green one has few or none Mineral. A player who wants to make huge armies may be interested on destroying fast the Blue Base in order to extract the Minerals fast.  
+
+At the other hand, we have the Green Base, that doesn't produce any economic interest, but it does military strategically speaking. That's because it's in the route of [[Infested Kerrigan]] for attacking the [[Stasis Cell]]. So, in order to avoid problems, the player, once known the route, may probably try to destroy it as well.
+
+![](https://40.media.tumblr.com/165759c88ea31a3c689cd7ab43fc308a/tumblr_o3zzwmDLmI1vonij4o1_540.png)    
+
+_Preliminar Design of the Map, there's marked the possible enemy attack routes as well as the starting points._
+![](https://36.media.tumblr.com/16387a7d807d3154cfac1b236cd5a7dc/tumblr_o3zzmjmVmP1vonij4o1_540.jpg)
 
 We plan to add the following features as optional:   
 * **Leaves waving** caused by wind effect, it will be a very tiny animation.   
