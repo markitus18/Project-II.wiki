@@ -1,5 +1,5 @@
 ## Fx camera
-The fx camera is used in all the cimnematics and the presentation of an epic enemy.
+The fx camera is used in all the cinematics and the presentation of an epic enemy.
 ![](http://www.mobygames.com/images/shots/l/765293-starcraft-windows-screenshot-sarge-i-think-we-hit-a-zerg.gif)
 
 ## Narrative and story sequences
