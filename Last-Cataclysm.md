@@ -53,14 +53,24 @@ We plan to add the following features as optional:
 
 
 
+###PLAYER EXPERIENCE  
+We want to create a memorable experience on the player, so he may want to replay it as much times as possible.  
+
+This is starting setup for the player:  
+
+![](https://40.media.tumblr.com/e641d2c5b99ce19f5afe2f91a211d9dc/tumblr_o400bs28PW1vonij4o1_540.png)  
+
+As appreciated in the picture, the start remains pretty similar with any normal match, but the difference of an aditional [[Pylon]] to "pay" the [[Psi]] costs of the [[Dragoon]] and [[Zealot]]s. And, of course, the Stasis Cell.    
+
+At the very begining of the mode, the player will be almost abused by the zerg rushes, so he will be in constant pressure.  
 
 
-**Being as Protoss:**  
+**Being as Protoss, the player may feel:**  
 * **Savior of the race**  
 * **Isolated - last force**  
 * **Desperate Situation**  
 
-**You're not:**  
+**He is not:**  
 * **Early game**  
 
 **You may:**  
