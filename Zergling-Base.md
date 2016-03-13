@@ -8,6 +8,7 @@
 * **>3x[[Sunken Colony]]**  
 * **>4x[[Spore Colony]]**  
 
+![](http://40.media.tumblr.com/c1c3c49423e77591bc83d221e1f9a1af/tumblr_o3zht5kCa81vonij4o1_1280.png)
 **Behaviour:**
 * **Offensive.**
 * Keeping always 10 **[[Zergling]]**s to defend.
@@ -17,5 +18,3 @@
 * **Ground Control.**  
 * **Early harrass.**  
 * **Constant Attacks.**  
-
-![](http://40.media.tumblr.com/c1c3c49423e77591bc83d221e1f9a1af/tumblr_o3zht5kCa81vonij4o1_1280.png)
