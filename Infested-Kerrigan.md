@@ -21,8 +21,8 @@ Range: 2
 * **(Passive) [[Sturdy Carapace]]**  
 
 **Stats:**  
-* **Melee Attacks**
-* **Carapace** (equals 0)  
+* **[[Melee Attacks]]** (+0 for each level)  
+* **[[Carapace]]** (+0 for each level)  
 * **Organic Shield** (equals 0)   
 
 Note: She may have the double Model Size from the original one.  
