@@ -25,6 +25,6 @@ We'll implement the game options if we have time, if we do not there will be no 
     * The mission objective will not be this one  
 ![](http://i.imgur.com/fVLKxyl.png)   
 *  **End Mission**   
-    * After an "Are you sure?" Message the application game will close 
+    * At the beggining there will be only the Exit Program Button. After an "Are you sure?" Message, the game will close 
 ![](http://i.imgur.com/yHEmZ11.png)   
 *  **Return to Game (Esc)**    
