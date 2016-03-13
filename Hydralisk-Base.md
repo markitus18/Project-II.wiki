@@ -13,9 +13,20 @@
 **Behaviour:**
 * **Defensive.**
 * Keeping always 4 **[[Hydralisk]]**s to defend.
-* Sending them where the player’s attacking.
+* Whenever a Zerg unit or building is destroyed, the [[Hydralisk]]s will head to that position.
+* Once reached, if there are no enemies nearby, they will return to their base.
 
 **Provides:**  
-* **Higher Durability.**  
-* **Longer games.**  
-* **Air-Ground coverage.**  
+* Higher Durability.  
+* Longer games.  
+* Air-Ground coverage.  
+
+Starting units: 3 on [[Hydralisk Base]].  
+[[Sleeping time]]: 10 minutes.  
+
+**Spawn rate:**  
+* Easy: 1 every 120 seconds.  
+* Normal: 1 every 100 seconds.
+* Hard: 1 every 75 seconds.  
+
+**Produced at [[Lair]]**  
