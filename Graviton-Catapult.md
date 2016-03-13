@@ -7,7 +7,7 @@ The Launch Speed of the first 4 **[[Interceptor]]**s is now increased.
 Research Time: 80s**  
 
 **Interceptors' Launch Cooldown: 0.250s  
-Interceptors' Increased Launch Cooldown: 0.125**  
+Interceptors' Increased Launch Cooldown: 0.125s**  
 
 Investigation Hotkey: X  
 **Can be researched at [[Fleet Beacon]].**  
