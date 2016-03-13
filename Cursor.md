@@ -17,6 +17,6 @@ Here's a list of the diferent cursor states depending on the events.
 ![Map Position](http://i.imgur.com/K2E4u7M.png)  
 
 ### Selecting Units
-When an allied unit is selected, a circle will appear below its, depending on the size of the unit.  
+When an allied unit is selected a circle will appear below it, depending on the size of the unit. Also a bar indicating it's life (Green), Shields (Blue) and Energy (Purple) will appear below the unit.  
 ![](http://i.imgur.com/U5OTffZ.png)    
  ![](http://i.imgur.com/GkWcux9.png)
