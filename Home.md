@@ -34,8 +34,6 @@ We plan to enhance our tribute with those features:
 
 
 #Project documents:
-* ## [[General analysis of Starcraft]]
-
 * ## [[Game Design Document]]
 
 * ## [[UI Document]]
