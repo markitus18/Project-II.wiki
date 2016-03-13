@@ -12,6 +12,7 @@ Logic Size: Small
 **Damage: N/A  
 Armor: 0** (Light)  
 Sight: 9  
+Detection Range: 9  
 [[Speed]]: 3.33  
   
 **Upgrades:**  
