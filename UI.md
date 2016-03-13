@@ -1,7 +1,9 @@
-## Animaciones.
-Animaciones sencillas y claras, sin mucha floritura, eficientes y bien trabajadas para una correcta interpretación.
-## Menu, Items i HUD.
-### Pantalla de carga
+## Animations
+Simple and clear animations without much frills , efficient and well worked for a correct interpretation .
+
+## Menu, Items and HUD.
+
+### Charge screen
 ![](http://www.mobygames.com/images/shots/l/13686-starcraft-windows-screenshot-title-screen-while-game-loads.jpg)
  
 ### Menu
