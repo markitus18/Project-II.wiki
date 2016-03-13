@@ -12,7 +12,7 @@
 [[Zerg]]  
 
 **Game Modes**  
-[[Custom Classic]]  
+[[Last Cataclysm]]  
 [[Capture the Flag]]  
 
 ## [[UI Document]]  
