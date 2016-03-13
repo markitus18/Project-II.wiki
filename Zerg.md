@@ -28,7 +28,7 @@ _**Primary**_
 * **[[Infested Marine]]** - Complete.  
 
 _**Secundary**_  
-* **[[Drone]]** - Core work: collect resources fictitious.   
+* **[[Drone]]** - Core work: collect resources fictitiously.   
 * **[[Overlord]]** - Core work: patrol between two points.   
 * **[[Scourge]]** - Complete.  
   
