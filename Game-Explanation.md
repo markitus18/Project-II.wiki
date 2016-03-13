@@ -1,9 +1,11 @@
 StarCraft is a **real-time strategy game**. 
 
-The central objective in any StarCraft (multiplayer or single player) game is to defeat opponents (human or computer-controlled) by overpowering them, usually by destroying all of their buildings.
+The central objective in any StarCraft (multiplayer or single player) game is to defeat opponents (human or computer-controlled) by overpowering them, usually by destroying all of their buildings.  
+
+Here's a summary of a normal game.  
 
 ###EARLY-GAME PHASE
-Players start collecting resources immediately after the game has started. Players will wait a minute or two before sending one of their workers to scout, so as not to lose any resource collection capacity during the crucial beginning phase. Scouting to keep informed about incoming threats and weaknesses of the opponent's strategy is a vital part of the game. Throughout the game, players position cheap and/or cloaked units (ie. burrowed zerglings), or fast-moving units at strategically important positions in the map.
+Players start collecting resources immediately after the game has started. Players will wait a minute or two before sending one of their [workers](https://github.com/markitus18/Project-II/wiki/Probe) to scout, so as not to lose any resource collection capacity during the crucial beginning phase. Scouting to keep informed about incoming threats and weaknesses of the opponent's strategy is a vital part of the game. Throughout the game, players position cheap and/or cloaked units (ie. burrowed zerglings), or fast-moving units at strategically important positions in the map.
 
 As players start scouting, they also start building the structures needed to accomplish their first goals. A player can prepare for an early attack ("rush"), fortify his base against such attacks, focus on building his "tech-tree" to have advanced units earlier in the game, or expand his base in order to outmass the enemy in the long-term. Each strategy has its strengths and weaknesses. Temporary advantages can be gained at the cost of long-term disadvantages and the other way around. This creates a pressure to be informed about the enemy's movements and use the edge while it exists.
 
