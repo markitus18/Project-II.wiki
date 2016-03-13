@@ -23,7 +23,7 @@
 [[Cursor]]  
 
 **Main Menu**  
-[[Map Selection Screen]]  
+[[Starting Game]]  
 
 ## [[Art Bible]]
 
