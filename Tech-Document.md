@@ -30,8 +30,12 @@ Branching won’t be allowed during production and alpha phases. However, during
 
 Logic tile implementation  
 Orders Panel  
-Entity Manager system: resources, buildings and units  
-     
+Entity Manager system: resources, buildings and units
+Units: basic movement
+Building and resources: positioning and draw, no functionallity
+Map drawing
+Camera movement: arrows and mouse
+
 ######Release 0.2 ( 27 - 03 )
 
 ######Release 0.3 ( 03 - 03 )
