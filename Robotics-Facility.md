@@ -3,6 +3,8 @@ Hit Points: 500
 Plasma Shields: 500  
 Armor: 1** (Heavy)  
 Tile Size: 2x3
+
+**Build time: 80s**  
   	 
 The Robotics Facility is responsible for the manufacturing of the non-organic units of the Protoss army. They can be the factor that determines the outcome of a battle.  
   
