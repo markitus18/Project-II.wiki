@@ -37,7 +37,12 @@ Whenever the player clicks on an entity (unit or building), no matter if enemy o
 * Shield levels (White) (if it has them).  
 * Energy levels (Purple) (if it has them).  
 * Amount of kills (only in units).
-* **TODO: Link it!**Wireframe.
+* **TODO: Link it!**Wireframe. [[Entity Wireframe]]  
 * **TODO!! How is this thing called?** Entity Upgrades and it's levels.   
 **Reference:**  
 ![Entity informer](http://i.imgur.com/Y6Niknb.png)  
+
+### Entity Wireframe
+When you select an entity, a wireframe of it will be displayed on the central panel depending on it's health. This allows the player to know the state of it's units with a quick look. This feature will be implemented at the end of the development process, if we have time, because it's not a core feature.
+
+### Multiple selection
