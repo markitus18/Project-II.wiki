@@ -17,7 +17,7 @@ Sight: 7
   
 **Abilities:**  
 * **[[Psionic Storm]]**  
-* **[Archon Warp](https://github.com/markitus18/Project-II/wiki/Archon)
+* **[Archon Warp](https://github.com/markitus18/Project-II/wiki/Archon)**  
 
 **Upgrades:**  
 * **[[Khaydarin Amulet]]**  
