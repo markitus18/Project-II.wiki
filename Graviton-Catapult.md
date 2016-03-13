@@ -1,0 +1,13 @@
+
+![](http://classic.battle.net/images/battle/scc/protoss/pix/popup/upgrade-carriercap.gif)  
+
+The Launch Speed of the first 4 **[[Interceptors]]** is now increased.
+
+**Cost: 150 [[Mineral]] 150 [[Gas]]  
+Research Time: 80s**  
+
+**Interceptors' Launch Cooldown: 0.250s  
+Interceptors' Increased Launch Cooldown: 0.125**  
+
+Investigation Hotkey: X  
+**Can be researched at [[Fleet Beacon]].**  
