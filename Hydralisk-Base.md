@@ -21,8 +21,8 @@
 * Longer games.  
 * Air-Ground coverage.  
 
-Starting units: 3 on [[Hydralisk Base]].  
-[[Sleeping time]]: 10 minutes.  
+**Starting units: 3 on [[Hydralisk Base]].  
+[[Sleeping time]]: 10 minutes.**  
 
 **Spawn rate:**  
 * Easy: 1 every 120 seconds.  
