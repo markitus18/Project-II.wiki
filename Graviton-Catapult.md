@@ -1,7 +1,7 @@
 
 ![](http://classic.battle.net/images/battle/scc/protoss/pix/popup/upgrade-carriercap.gif)  
 
-The Launch Speed of the first 4 **[[Interceptors]]** is now increased.
+The Launch Speed of the first 4 **[[Interceptor]]**s is now increased.
 
 **Cost: 150 [[Mineral]] 150 [[Gas]]  
 Research Time: 80s**  
