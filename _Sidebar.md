@@ -20,8 +20,8 @@
 [[Main HUD]]  
 [[In Game Menu]]   
 [[Resources Display]]   
-[[Cursor]]  
-
+[[Cursor]]   
+[[Icons]]  
 **Main Menu**  
 [[Starting Game]]  
 
