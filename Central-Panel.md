@@ -37,7 +37,7 @@ Whenever the player clicks on an entity (unit or building), no matter if enemy o
 * Shield levels (White) (if it has them).  
 * Energy levels (Purple) (if it has them).  
 * Amount of kills (only in units).
-* [[Entity Wireframe]].
-* **TODO!! How is this thing called?** Entity ____improvements____ and it's levels.   
+* **TODO: Link it!**Wireframe.
+* **TODO!! How is this thing called?** Entity Upgrades and it's levels.   
 **Reference:**  
 ![Entity informer](http://i.imgur.com/Y6Niknb.png)  
