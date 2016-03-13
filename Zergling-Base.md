@@ -6,7 +6,7 @@
 * **1x[[Lair]]**  
 * **2x[[Spawning Pool]]**  
 * **1x[[Evolution Chamber]]**  
-* **>2x[[Creep Colony]]**  
+* **>1x[[Creep Colony]]**  
 * **>3x[[Sunken Colony]]**  
 * **>4x[[Spore Colony]]**  
 
