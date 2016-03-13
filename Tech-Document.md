@@ -28,10 +28,10 @@ Branching won’t be allowed during production and alpha phases. However, during
 ### Version list
 ######Release 0.1 ( 20 - 03 )
 
-Logic tile implementation
-Orders Panel
-Entity Manager system: resources, buildings and units
-
+Logic tile implementation  
+Orders Panel  
+Entity Manager system: resources, buildings and units  
+     
 ######Release 0.2 ( 27 - 03 )
 
 ######Release 0.3 ( 03 - 03 )
