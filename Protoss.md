@@ -23,8 +23,8 @@ _**Primary**_
 * **[[Stargate]]** - Not being able to create **[[Arbiter]]** (at the very end only).   
 
 _**Secondary**_  
-* **[[Robotics Facility]]** - Not being able to create Reaver or Observer(at the end only).  
-* **[[Fleet Beacon]]** - Complete, Disruption Web at the very end only.   
+* **[[Robotics Facility]]** - Not being able to create **[[Reaver]]** or **[[Observer]]**(at the end only).  
+* **[[Fleet Beacon]]** - Complete, unable to investigate Disruption Web.   
 * **[[Citadel of Adun]]** - Complete.   
 
 **[[Templar Archives]]**, **[[Robotics Support Bay]]** and **[[Observatory]]** will remain for the end due to the complexity of the units, **[[Reaver]]** (with bombs) and **[[High Templar]]** (skills).   
