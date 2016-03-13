@@ -2,8 +2,7 @@
 
 Type: **Biological**  
 
-**Hit Points: 200     
-Supply: N/A**     
+**Hit Points: 200**     
 Logic Size: Large   
 
 **Damage: N/A  
