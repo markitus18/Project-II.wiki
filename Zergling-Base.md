@@ -16,16 +16,16 @@
 * Sending them to attack in groups of 4 / 6 / 8 / 10.
 
 **Provides:**  
-* **Ground Control.**  
-* **Early harrass.**  
-* **Constant Attacks.**  
+* Ground Control.  
+* Early harrass.  
+* Constant Attacks.  
 
 **Starting units: 10.  
 [[Sleeping time]]: 5 minutes.**  
 
 **Spawn rate:**  
-* **Easy: 1 every 50 seconds.**  
-* **Normal: 1 every 45 seconds.**  
-* **Hard: 1 every 35 seconds.**  
+* Easy: 1 every 50 seconds.  
+* Normal: 1 every 45 seconds.  
+* Hard: 1 every 35 seconds.  
 
 **Produced at [[Lair]].**  
