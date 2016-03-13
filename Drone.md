@@ -22,6 +22,8 @@ Sight: 7
 * **[[Melee Attacks]]**  
 * **[[Carapace]] (+1 for each level)**  
   
-**Starting units: 5 on every Variable Bases.  
+**Starting units:**  
+* **5 on every Variable Bases.**  
+* **None on [[Main Zerg Base]]**  
 
 **Spawn rate: N/A**  
