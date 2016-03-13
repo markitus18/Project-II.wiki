@@ -28,13 +28,13 @@ Branching won’t be allowed during production and alpha phases. However, during
 ### Version list
 ######Release 0.1 ( 20 - 03 )
 
-Logic tile implementation  
-Orders Panel  
-Entity Manager system: resources, buildings and units
-Units: basic movement
-Building and resources: positioning and draw, no functionallity
-Map drawing
-Camera movement: arrows and mouse
+* Logic tile implementation  
+* Orders Panel  
+* Entity Manager system: resources, buildings and units
+* Units: basic movement
+* Building and resources: positioning and draw, no functionallity
+* Map drawing
+* Camera movement: arrows and mouse
 
 ######Release 0.2 ( 27 - 03 )
 
