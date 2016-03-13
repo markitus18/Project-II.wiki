@@ -1,6 +1,6 @@
 We are also planning to make a Capture the Flag mode, in which each faction must steal the **[[Flag]]** of the enemy and bring it to the ally **[[Beacon]]** in order to achieve victory.  
 
-At this moment, Capture the Flag is on standby. First, we're going to create and polish the **[[Last Cataclysm]]** mode before starting this one.  
+At this moment, Capture the Flag is **on Standby**. Meaning that first, we're going to create and polish the **[[Last Cataclysm]]** mode before starting this one.  
 
 ###DESCRIPTION
 
