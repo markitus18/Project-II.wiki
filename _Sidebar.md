@@ -1,7 +1,5 @@
 ##[[Home]]
 
-## [[General analysis of Starcraft]]
-
 ## [[Game Design Document]]  
 **Gameplay**  
 [[Core Features]]  
