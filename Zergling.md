@@ -21,12 +21,4 @@ Sight: 5
 * **[[Melee Attacks]] (+1 for each level)**  
 * **[[Carapace]] (+1 for each level)**  
   
-**Starting units: 10 on [[Zergling Base]].  
-[[Sleeping time]]: 5 minutes.**  
-
-**Spawn rate:**  
-* **Easy: 1 every 50 seconds.**  
-* **Hard: 1 every 35 seconds.**  
-
-**Produced at [[Lair]] by the [[Zergling Base]]**  
 **Requires [[Spawning Pool]] to be built.**
