@@ -1,3 +1,5 @@
+![](http://vignette2.wikia.nocookie.net/starcraft/images/b/b4/Interceptor_SC1_HeadAnim1.gif/revision/latest?cb=20160104212028)
+
 Type: **Robotic Air Vessel**  
 
 **See also: [[Carrier]]**  
