@@ -14,6 +14,7 @@
 * **Offensive.**
 * Keeping always 10 **[[Zergling]]**s to defend.
 * Sending them to attack in groups of 4 / 6 / 8 / 10.
+* Whenever there are 10 + X zerglings, the base will send X Zerglings to attack the [[Stasis Cell]]   
 
 **Provides:**  
 * Ground Control.  
