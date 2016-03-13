@@ -10,6 +10,7 @@
 **Races**     
 [[Protoss]]    
 [[Zerg]]  
+[Terran](https://github.com/markitus18/Project-II/wiki/Terran-%26-Miscellanea)  
 
 **Game Modes**  
 [[Last Cataclysm]]  
