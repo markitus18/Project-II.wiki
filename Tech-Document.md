@@ -59,7 +59,7 @@ Branching won’t be allowed during production and alpha phases. However, during
 * UI: display selected units icon, and selection functionallity from UI
 * Basic IA: One type of base and unit spawning
 
-#####Release 0.5 ( 24 - 04 )   
+#####Release 0.6 ( 24 - 04 )   
 * Fog of war   
 * IA: 3 types of base   
 * IA: Boss implementation
