@@ -14,6 +14,6 @@ Range: 9
 Tile Size: 3x3 aprox.   
 
 Cast Hotkey: P  
-Investigation Hotkey: T
+Investigation Hotkey: T  
 **Can be researched at [[Templar Archives]].**  
 
