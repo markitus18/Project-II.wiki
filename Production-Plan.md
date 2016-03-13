@@ -1,15 +1,6 @@
 ## General Calendar of Work   
 
-[Link to the calendar of work](https://docs.google.com/spreadsheets/d/1EMMYNjVkxQGbIaZwE76_aWayQRb9FQvoLVRAauVMXZA/edit?usp=sharing)
-April 15th: Prototype   
-May 16th: Alpha   
-May 31st to June 8th:Beta   
-March 20th: Release 0.1.0   
-_________ :Release 0.2.0   
-_________ : Release 0.3.0   
-_________ : Release 0.4.0   
-_________  Release 0.6.0   
-_________ : Release 0.7.0   
+[Link to the calendar of work](https://docs.google.com/spreadsheets/d/1EMMYNjVkxQGbIaZwE76_aWayQRb9FQvoLVRAauVMXZA/edit?usp=sharing)  
 
 ## Risk and Contingency List
 Risk Analysis
