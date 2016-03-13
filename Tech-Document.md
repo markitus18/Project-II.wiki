@@ -26,7 +26,15 @@ Used to analize function timing.
 Branching won’t be allowed during production and alpha phases. However, during QA phase each group of testers will be allowed to use a branch if necessary.   
 
 ### Version list
-######Release 0.1 ( 20 - 03 )
+######Release 0.1 ( ** - ** )
+
+######Release 0.2 ( ** - ** )
+
+######Release 0.3 ( ** - ** )
+
+######Release 0.4 ( ** - ** )
+
+######Release 0.5 ( ** - ** )
 
 
 ### Changelist    
