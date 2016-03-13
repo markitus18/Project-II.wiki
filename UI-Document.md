@@ -9,6 +9,4 @@ This is the part of the wiki where the User Interface that we'll use on the game
 * [[In Game Menu]]  
 * [[Resources Display]]   
 * [[Cursor]]   
-
-###General
 * [[Icons]]
