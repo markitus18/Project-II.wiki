@@ -25,4 +25,5 @@ Range: 2
 * **[[Carapace]]** (+0 for each level)  
 * **Organic Shield** (equals 0)   
 
+Quote: "I'll kill you myself!"  
 Note: She may have the double Model Size from the original one.  
