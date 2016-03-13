@@ -66,14 +66,14 @@ At the very begining of the mode, the player will be almost abused by the zerg r
 
 
 **Being as Protoss, the player may feel:**  
-* **Savior of the race**  
-* **Isolated - last force**  
+* **Savior of the race** (Important)   
+* **Isolated - last forces**  
 * **Desperate Situation**  
 
 **He is not:**  
 * **Early game**  
 
-**You may:**  
+**He may:**  
 * **Receive help from other protoss forces**  (Only if posible)  
 * **Sacrifice forces in order to keep [[Zerg]] away**   
-* **See the end of Protoss race in that planet**
+* **See the end of Protoss race in that planet**  
