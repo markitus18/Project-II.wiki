@@ -1,7 +1,3 @@
-## Escala
-
-## [Estilo](https://github.com/markitus18/Project-II/wiki/Estilo)
-
 ### Protoss
 Son una raza ancestral tecnológicamente avanzada que se caracteriza por sus grandes poderes psíquicos caracterizados por representar la “pureza de forma”.
 
