@@ -1,0 +1,9 @@
+##MOUSE  
+###RIGHT CLICK  
+
+###LEFT CLICK  
+
+##KEYBOARD   
+###MAIN KEYS  
+
+###GENERAL SHORTCUTS   
