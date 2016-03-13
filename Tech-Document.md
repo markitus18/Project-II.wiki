@@ -12,12 +12,12 @@
 
 Dr.Memory     
 
-Used to clean up memory leaks.     
+  Used to clean up memory leaks.     
 
 
 Brofiler     
 
-Used to analize function timing.     
+  Used to analize function timing.     
 
 
 
