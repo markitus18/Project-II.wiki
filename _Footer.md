@@ -5,7 +5,7 @@
 \- Races: [[Protoss]] - [[Zerg]] - [[Terran & Miscellanea]]    
 \- Game Modes: [[Last Cataclysm]] - [[Capture the Flag]]   
 **[UI](https://github.com/markitus18/Project-II/wiki/UI-Document)**   
-\- Menu: [[Starting Game]] - [[Map Selection Screen]]   
+\- Menu: [[Starting Game]]     
 \- In-Game: [[Main HUD]] - [[In Game Menu]] - [[Resources Display]] - [[Cursor]] - [[Icons]]        
 **[Art](https://github.com/markitus18/Project-II/wiki/Art-Bible)**   
 **[Audio](https://github.com/markitus18/Project-II/wiki/Audio-Bible)**   
