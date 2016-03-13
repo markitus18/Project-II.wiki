@@ -8,7 +8,7 @@ The main mode we are developing is the **Last Cataclysm**. Briefly, his mode is 
 
 ###DESCRIPTION    
 
-In this mode, you'll control the last remaining **[[Protoss]]** forces at an the outer planet of the Protoss system. You must protect the **[[Stasis Cell]]** from the Zerg infestation that is gaining control over the planet. The Ecstasy Cell contains the information necessary to create a new Psionic weapon that will erradicate all living Zergs in radius of a few solar systems. But the investigation hasn't arrived yet, the high orbit is highly defended by zerg forces. Several pieces of evidence shows that the plague has the knowledge of the Ecstasy Cell and may want it to get destroyed. Defend it at all cost.     
+In this mode, you'll control the last remaining **[[Protoss]]** forces on the outer planet of the Protoss system. You must protect the **[[Stasis Cell]]** from the Zerg infestation that is gaining control over the planet. The Stasis Cell contains the information necessary to create a new Psionic weapon that will erradicate all living Zergs in radius of a few solar systems. But the investigation hasn't arrived yet, the high orbit is highly defended by zerg forces. Several pieces of evidence shows that the plague has the knowledge of the Ecstasy Cell and may want it to get destroyed. Defend it at all cost.     
 
 ###ENEMIES  
 In this game mode, the enemies will be the **[[Zerg]]** faction, that will be organized in 4 bases each game. That may be:  
