@@ -26,9 +26,16 @@ All those Controls are focused on Gameplay.
 * **Ctrl+S:** Toggle Sound.  
 
 ###GENERAL SHORTCUTS   
-* **Esc:** Pause Game, then Show Menu.  
+* **Esc or F10:** Pause Game, then Show Menu.  
 * **F1:** Show Help.  
 * **Space:** Go to alert location.  
 * **Shift+Number:** Add currently selected units to the hotkey.  
 * **Double Tap Number:** Center screen to hotkeyed units.  
 
+* **A:** Attacks any unit in range and follows.  
+* **H:** Holds the Position and only attacks when opponent is in reach. Does not follow units.  
+* **M:** Moves from A to B and does nothing else.  
+* **P:** Patrols between two or more spots. Attacks and follows incoming units.  
+* **S:** Stops any action.  
+* **G:** Gather [[Mineral]]s (Workers only).  
+* **R:** Sets up meeting point.  
