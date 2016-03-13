@@ -15,6 +15,7 @@ In this game mode, the enemies will be the **[[Zerg]]** faction, that will be or
 
 _**Always on the top-right of the map:**_  
 * **[[Main Zerg Base]]**  
+
 *This base is the most important Zerg location in the whole planet. Due to its importance, it'll spawn [[Ultralisk]]s which will the protect the [Queen of Blades](https://github.com/markitus18/Project-II/wiki/Infested-Kerrigan) from any enemy force that tries to destroy the Swarm.  
 The player will have to destroy the three [[Hive]]s in order to expose Kerrigan from being hiden.*  
 
@@ -23,6 +24,7 @@ _**Variable location:**_
 * **[[Hydralisk Base]]**  
 * **[[Mutalisk Base]]**  
 * **[[Plague Terran Base]]**  
+
 *Those smaller bases are recent Zerg expansions. Some of them have rich mineral clusters which hasn't been harvested yet. Other bases are strategic points to defend the Main Base from enemy direct raids.  
 The player will have to destroy those bases in order to expand himself or to open his path to the final objective.*  
 
