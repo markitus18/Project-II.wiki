@@ -21,8 +21,7 @@ A simple UI and well done, with a background of the narrative's style, but with 
 The Buildings are detailed, but without overloading as a stain in the middle of the screen due to the resolution we are working with, they are detailed to identify what type of building is and distinguish from the other types.
 
 ## Details of the Character
-The troops are detailed, 
-Las tropas están detalladas, but without overloading as a stain in the middle of the screen due to the resolution we are working with, they are detailed to identify what type of troop is and distinguish from the other types.
+The troops are detailed, but without overloading as a stain in the middle of the screen due to the resolution we are working with, they are detailed to identify what type of troop is and distinguish from the other types.
 
 
 ## Image of reference of details
