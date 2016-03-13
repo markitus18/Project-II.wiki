@@ -1,6 +1,6 @@
 We are also planning to make a Capture the Flag mode, in which each faction must steal the **[[Flag]]** of the enemy and bring it to the ally **[[Beacon]]** in order to achieve victory.  
 
-At this moment, Capture the Flag is on standby. First, we're going to create and polish the **[[Classic Custom]]** mode before starting this one.  
+At this moment, Capture the Flag is on standby. First, we're going to create and polish the **[[Last Cataclysm]]** mode before starting this one.  
 
 ###DESCRIPTION
 
@@ -14,3 +14,5 @@ On one side, we have the player controlling the **[[Protoss]]**, with a **[[Nexu
 At the other side, we have a well developed **[[Zerg]]** base controlled by the AI that will constantly harrass the player.  
 
 The map is a valley, so no faction will have superiority advantage cause of the terrain: Both bases will be exposed to the enemy, without a way to escaping from an enemy attack.  
+
+*No image of the Map available*  
