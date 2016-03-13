@@ -3,6 +3,6 @@
 Splash damage is most effective versus large groups of weak units. Some attacks with splash damage may damage friendly units as well.  
 
 **Units dealing splash damage deal:**  
-* **100% of its base Damage to Target Unit and Inner Radius Units**  
+* **100% of its base Damage to Target Unit & Inner Radius Units**  
 * **50% of its base Damage to Medium Radius Units**  
 * **25% of its base Damage to Outer Radius Units**  
