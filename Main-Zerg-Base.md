@@ -4,7 +4,7 @@
 
 **Composition:**  
 * **1x[[Lair]]**  
-* **2x[[Spawning Pool]]**  
+* **2x[[Ultralisk Cavern]]**  
 * **1x[[Evolution Chamber]]**  
 * **>1x[[Creep Colony]]**  
 * **>3x[[Sunken Colony]]**  
