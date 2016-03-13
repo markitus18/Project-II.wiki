@@ -1,25 +1,23 @@
-## Muestras
-Los colores utilizados en el juego son muy variados, según el escenario, la facción, no hay una paleta de color concreta.
+## Samples
+The colours used in the game are varied, depending on the stage, the faction, there's not a specific color palette.
 
-## Colores vivos y apagados
-En el menú se utilizan colores vivos para destacar las cosas importantes, todo lo demás se caracteriza por colores apagados.
+## Vivid and muted colors
+On the menu vivid colors are used to highlight the important things, everything else is characterized by muted colors.
 
 ![](http://www.mobygames.com/images/shots/l/1680-starcraft-windows-screenshot-identification.gif)
 
-En el escenario según la temática los colores varían, pero normalmente son colores vivos, la zona zerg siempre es más apagada debido a la biomasa del suelo y el color de los edificios.
+In the stage depeding on the thematic the colours vary, but normally they are vivid colors, the Zerg zone is allways more muted because the biomass of the ground and the colour of the buildings.
 
 ![](http://www.mobygames.com/images/shots/l/765295-starcraft-windows-screenshot-zerg-units-can-dig-in-to-stay.gif)
 
-## Tonos
-En el menú los tonos son grises, con una temática espacial, con estrellas y el universo negro de fondo.
+## Tones
+In the menu the tones are grey, with a special thematic, with stars and the black universe at the background.
 
 ![](http://www.mobygames.com/images/shots/l/1679-starcraft-windows-screenshot-main-menu.gif)
 
-En el juego los tonos son mas coloridos según el escenario.
+In the game the tones are more colourfull dpending on the stage.
 
 ![](http://www.mobygames.com/images/shots/l/1685-starcraft-windows-screenshot-ingame-shot-level-1.gif)
 
-## Saturación
-Los colores utilizados son saturados debido a la temática del videojuego y la necesidad de contraste debido a la poca resolución.
-
-
+## Saturation
+The colours used are satured due to the thematic of the game and the need of contrast due to the low resolution.
