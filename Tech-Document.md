@@ -24,5 +24,3 @@ Used to analize function timing.
 ### Branching policy     
 
 Branching won’t be allowed during production and alpha phases. However, during QA phase each group of testers will be allowed to use a branch if necessary.     
-
-###[[Beta Version]]  
