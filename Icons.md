@@ -37,7 +37,8 @@
 ![Templar Archives](http://i.imgur.com/J2IaqG1.png)  
 * [[Robotics Facility]]  
 ![Robotics Facility](http://i.imgur.com/lcOH4Cu.png)  
-* [[Fleet Beacon]]  Honestly I don't think it exists in SC1, not sure tho
+* [[Fleet Beacon]]  
+![Fleet Beacon](http://i.imgur.com/ODnT7Av.png)  
 * [[Arbiter tribunal]]  
 ![Arbiter tribunal](http://i.imgur.com/4u1gjj7.png)  
 * [[Shield Battery]]  
