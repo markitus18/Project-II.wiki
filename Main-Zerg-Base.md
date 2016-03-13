@@ -1,14 +1,14 @@
 **Main Zerg Base** is the main objective on a **[[Last Cataclysm]]** Mode for the **[[Zerg]]** faction.  
 
-## Picture goes here
+![](https://41.media.tumblr.com/5a242f43b2d09c0a78e7a4a9ae76f2fa/tumblr_o4025tJJPq1vonij4o1_540.png)
 
 **Composition:**  
-* **1x[[Lair]]**  
-* **2x[[Ultralisk Cavern]]**  
+* **3x[[Lair]]**  
+* **4x[[Ultralisk Cavern]]**  
 * **1x[[Evolution Chamber]]**  
-* **>1x[[Creep Colony]]**  
-* **>3x[[Sunken Colony]]**  
-* **>4x[[Spore Colony]]**  
+* **5x[[Creep Colony]]**  
+* **6x[[Sunken Colony]]**  
+* **6x[[Spore Colony]]**  
 
 **Behaviour:**
 * **Offensive.**
