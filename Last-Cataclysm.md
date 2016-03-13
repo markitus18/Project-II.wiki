@@ -47,7 +47,7 @@ At the other hand, we have the Green Base, that doesn't produce any economic int
 _Preliminar Design of the Map, there's marked the possible enemy attack routes as well as the starting points._  
 ![](https://36.media.tumblr.com/1b02a285162822590a984d551f4ea029/tumblr_o4008nkpyB1vonij4o1_400.jpg)
 
-We plan to add the following features as optional:   
+We plan to add the following aesthetics features as optional:   
 * **Leaves waving** caused by wind effect, it will be a very tiny animation.   
 * **Magma floor** caused by a volcanic eruption. The ground may have magma spots.  
 
@@ -60,7 +60,7 @@ This is starting setup for the player:
 
 ![](https://40.media.tumblr.com/e641d2c5b99ce19f5afe2f91a211d9dc/tumblr_o400bs28PW1vonij4o1_540.png)  
 
-As appreciated in the picture, the start remains pretty similar with any normal match, he will even have the standard 50 [[Mineral]] given by game. With the difference of an aditional [[Pylon]] to "pay" the [[Psi]] costs of the [[Dragoon]] and [[Zealot]]s. And, of course, the Stasis Cell.    
+As appreciated in the picture, the start remains pretty similar with any normal match, he will even have the standard 50 [[Mineral]] given by the game. With the difference of an aditional [[Pylon]] to "pay" the [[Psi]] costs of the [[Dragoon]] and [[Zealot]]s. And, of course, the Stasis Cell.    
 
 At the very begining of the mode, the player will be almost abused by the zerg rushes, so he will be in constant pressure.  
 
