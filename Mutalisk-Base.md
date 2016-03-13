@@ -1,6 +1,6 @@
 **Mutalisk Base** is one of the 4 optional bases that may appear on a **[[Last Cataclysm]]** Mode for the **[[Zerg]]** faction.  
 
-## Picture goes here
+![](https://gyazo.com/c61152fad3a08ae2059d909a2f159d1c)
 
 
 **Composition:**  
