@@ -1,3 +1,5 @@
+![](http://vignette2.wikia.nocookie.net/starcraft/images/8/8a/SC1_Robotics_Facility.gif/revision/latest?cb=20071031215857)
+
 **Cost: 200 [[Mineral]]  200 [[Gas]]  
 Hit Points: 500  
 Plasma Shields: 500  
