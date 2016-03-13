@@ -6,8 +6,8 @@
 Build time: 7s**    
 Logic Size: Small   
   
-**Ground Damage: 100  
-Damage Type: **[[Splash]]**    
+**Ground Damage: 100 (125 with [[Scarab Damage]])  
+Damage Type: [[Splash]]**    
 [[Cooldown]]: 60  
 Sight: ???  
 [[Speed]]: ???
