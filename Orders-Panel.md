@@ -56,6 +56,7 @@ All Unit producing Buildings contain the command Set Rally Point and Cancel curr
     - [[Observer]]  
 
 **Upgrade Research Buildings**
+Upgrade icons can be checked [here](https://github.com/markitus18/Project-II/wiki/Icons#upgrades)  
 * [[Observatory]]
     - U. Sensor Array
     - U. Gravitic Booster
