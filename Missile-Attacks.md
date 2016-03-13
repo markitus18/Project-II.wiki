@@ -1,4 +1,4 @@
-![](http://vignette2.wikia.nocookie.net/starcraft/images/d/dd/Carapace_SC1_Upgrd1.png/revision/latest/scale-to-width-down/30?cb=20080710210224&format=webp)  
+![](http://vignette2.wikia.nocookie.net/starcraft/images/2/28/MissileAttack_Zerg_SC1_Icon.PNG/revision/latest?cb=20100605180748)  
 
 Increase the damage of **[[Zerg]]** ranged ground units.  
 
