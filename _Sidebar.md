@@ -17,8 +17,8 @@
 
 ## [[UI Document]]  
 **In game UI**  
-[[Main HUD]]
-[[In Game Menu]]  
+[[Main HUD]]  
+[[In Game Menu]]   
 [[Resources Display]]   
 [[Cursor]]  
 
