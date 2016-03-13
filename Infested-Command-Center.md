@@ -2,9 +2,9 @@
 
 **Hit Points: 1500  
 Armor: 1** (Heavy)  
-Tile Size: 2x2
+Tile Size: 3x4
   
-The Spire produces the genetic code that allows the Larva to morph into the **[[Mutalisk]]** or split into pairs of **[[Scourge]]**. The Spire also serves as the upgrade facility for the **[[Zerg]]** aerial units, upgrading the Flyer Attack and the Flyer Carapce.
+Infested Command Centers are **[Terran](https://github.com/markitus18/Project-II/wiki/Terran-%26-Miscellanea)** Command Centers that have been infested by the **[[Zerg]]**.  
 
 **Produces:**
 * **[[Infested Marine]]**  
