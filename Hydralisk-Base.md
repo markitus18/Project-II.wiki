@@ -29,4 +29,4 @@
 * Normal: 1 every 100 seconds.
 * Hard: 1 every 75 seconds.  
 
-**Produced at [[Lair]]**  
+**Units spawned at at [[Lair]]**  
