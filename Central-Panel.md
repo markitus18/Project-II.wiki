@@ -46,3 +46,5 @@ Whenever the player clicks on an entity (unit or building), no matter if enemy o
 When you select an entity, a wireframe of it will be displayed on the central panel depending on it's health. This allows the player to know the state of it's units with a quick look. This feature will be implemented at the end of the development process, if we have time, because it's not a core feature.
 
 ### Multiple selection
+When the player selects multiple units, the central panel will display the wireframe of each one of them.  
+![Multiple Selection Reference](http://i.imgur.com/PidpEHJ.png)
