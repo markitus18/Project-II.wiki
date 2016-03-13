@@ -9,5 +9,8 @@ Research Time: 133s**
 **Observer's Sight Range: 9  
 Observer's Increased Sight Range: 11**  
 
+**Observer's Detection Range: 9  
+Observer's Increased Detection Range: 11**  
+
 Investigation Hotkey: S  
 **Can be researched at [[Observatory]].**  
