@@ -94,7 +94,7 @@
 ![Argus Jewel](http://wiki.teamliquid.net/commons/images/3/34/ArgusJewelIcon.png)  
 * Psionic Storm  
 ![Psionic Storm](http://wiki.teamliquid.net/commons/images/6/68/Psistormicon.gif)  
-* Khaydarin Amulet 
+* Khaydarin Amulet  
 ![Khaydarin Amulet](http://wiki.teamliquid.net/commons/images/1/13/Khaydarin_Amulet.gif)  
 * Scarab Damage  
 ![Scarab Damage](http://wiki.teamliquid.net/commons/images/8/8c/UpgradeScarabDamage.gif)  
@@ -106,7 +106,7 @@
 ![Air Armor](http://wiki.teamliquid.net/commons/images/6/64/Upgrade-airarmor.gif)  
 * Air Weapons  
 ![](http://wiki.teamliquid.net/commons/images/9/98/Upgrade-airweapons.gif)  
-* Singularity Charge
+* Singularity Charge  
 ![](http://wiki.teamliquid.net/commons/images/6/69/SingularityChargeIcon.PNG)  
 * Leg Enhancements  
 ![](http://wiki.teamliquid.net/commons/images/f/f8/LegEnhancementIcon.PNG)  
@@ -116,7 +116,3 @@
 ![](http://wiki.teamliquid.net/commons/images/3/38/Recallicon.gif)  
 * Khaydarin Core  
 ![](http://wiki.teamliquid.net/commons/images/1/1d/Khaydarincore.gif)  
-# Recursos i minimapa
-Tenir en compte:  
-* El Hover sobre recursos es de color groc  
-![](http://playwares.com/files/attach/images/25506992/560/910/038/4952b3a7373811d883089095576c3ae6.JPG)
