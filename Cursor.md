@@ -15,3 +15,8 @@ Here's a list of the diferent cursor states depending on the events.
 ![Resources](http://i.imgur.com/OVjaMtn.png)  
 * Selecting a position on the map/world.    
 ![Map Position](http://i.imgur.com/K2E4u7M.png)  
+
+### Selecting Units
+When an allied unit is selected, a circle will appear below its, depending on the size of the unit.  
+![](http://i.imgur.com/U5OTffZ.png)    
+ ![](http://i.imgur.com/GkWcux9.png)
