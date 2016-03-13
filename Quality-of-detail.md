@@ -8,7 +8,7 @@ In the narrative, the images seem from a movie, they have nothing in common with
 ### Gameplay
 The design of the gameplay have 2 types of L.O.D.:
 * On the battlefield the level of detail is really good, but it is given more importance to the ambient brightness, troop recognision, life, position, enemies and the buildings, which all with the same colour palette have the same light.
-*In the area of controls, the detail to look like 3D is splendid, apart from a clarity of the buttons that are usable and unusable, with a mini-map really clear taking into account the low resolution of the game and the little screen simulating the controllers of the building or the unit you have selected with a .gif of a camera like a portrait of it.
+* In the area of controls, the detail to look like 3D is splendid, apart from a clarity of the buttons that are usable and unusable, with a mini-map really clear taking into account the low resolution of the game and the little screen simulating the controllers of the building or the unit you have selected with a .gif of a camera like a portrait of it.
  
 ![](http://www.mobygames.com/images/shots/l/1686-starcraft-windows-screenshot-ingame-shot-note-the-scenery.gif)
  
