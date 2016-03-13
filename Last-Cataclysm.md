@@ -44,8 +44,8 @@ At the other hand, we have the Green Base, that doesn't produce any economic int
 
 ![](https://40.media.tumblr.com/165759c88ea31a3c689cd7ab43fc308a/tumblr_o3zzwmDLmI1vonij4o1_540.png)    
 
-_Preliminar Design of the Map, there's marked the possible enemy attack routes as well as the starting points._
-![](https://36.media.tumblr.com/16387a7d807d3154cfac1b236cd5a7dc/tumblr_o3zzmjmVmP1vonij4o1_540.jpg)
+_Preliminar Design of the Map, there's marked the possible enemy attack routes as well as the starting points._  
+![](https://36.media.tumblr.com/1b02a285162822590a984d551f4ea029/tumblr_o4008nkpyB1vonij4o1_400.jpg)
 
 We plan to add the following features as optional:   
 * **Leaves waving** caused by wind effect, it will be a very tiny animation.   
