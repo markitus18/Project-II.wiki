@@ -28,4 +28,4 @@
 * Normal: 1 every 140 seconds.
 * Hard: 1 every 120 seconds.  
 
-**Units spawned at at [[Plague Terran Base]]**  
+**Units spawned at [[Infested Command Center]]**  
