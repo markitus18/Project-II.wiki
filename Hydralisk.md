@@ -21,12 +21,4 @@ Sight: 6
 * **[[Missile Attacks]] (+1 for each level)**  
 * **[[Carapace]] (+1 for each level)**  
   
-**Starting units: 3 on [[Hydralisk Base]].  
-[[Sleeping time]]: 10 minutes.**  
-
-**Spawn rate:**  
-* **Easy: 1 every 120 seconds.**  
-* **Hard: 1 every 75 seconds.**  
-
-**Produced at [[Lair]] by the [[Hydralisk Base]]**  
 **Requires [[Hydralisk Den]] to be built.**
