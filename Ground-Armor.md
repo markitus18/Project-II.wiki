@@ -4,14 +4,14 @@
 Increase the armor of **[[Protoss]]** ground units.  
 
 **Level 1 - Cost: 100 [[Mineral]] 100 [[Gas]]  
-Level 1 - Research Time: 266s**  
+Level 1 - Research Time: 160s**  
 
 **Level 2 - Cost: 175 [[Mineral]] 175 [[Gas]]  
-Level 2 - Research Time: 298s  
+Level 2 - Research Time: 190s  
 Level 2 - Requires [[Templar Archives]].**  
 
 **Level 3 - Cost: 250 [[Mineral]] 250 [[Gas]]  
-Level 3 - Research Time: 330s  
+Level 3 - Research Time: 220s  
 Level 3 - Requires [[Templar Archives]].**  
   
 Investigation Hotkey: A  
