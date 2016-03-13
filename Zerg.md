@@ -1,6 +1,6 @@
 # ZERG
 
-[Link to Zerg Unit Stats](http://classic.battle.net/scc/zerg/zstats.shtml)  
+We plan to make a partial but representative Zerg faction. It won't be playable. A complete AI will control the actions of the units.  
 
 ###Structures   
 _**Primary**_  
