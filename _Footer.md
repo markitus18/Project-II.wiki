@@ -1,7 +1,7 @@
 **[[Home]]**    
 **[GDD](https://github.com/markitus18/Project-II/wiki/Game-Design-Document)**    
 \- Features: [[FAQ Center]]    
-\- Gameplay: [[Core Features]] - [[Controls]]    
+\- Gameplay: [[Game Explanation]] - [[Controls]]    
 \- Races: [[Protoss]] - [[Zerg]] - [[Terran & Miscellanea]]    
 \- Game Modes: [[Last Cataclysm]] - [[Capture the Flag]]   
 **[UI](https://github.com/markitus18/Project-II/wiki/UI-Document)**   
