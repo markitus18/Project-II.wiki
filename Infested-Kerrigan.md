@@ -1,6 +1,6 @@
 ![](http://vignette1.wikia.nocookie.net/starcraft/images/e/e1/Diablo_SC2_Decal1.JPEG/revision/20110326202540)
 
-_Infested Kerrigan may spawn in the middle of the three [[Hive]]s on the top-right base when they are destroyed. When she spawns, the camera should focus her. The player will listen a quote with its portrait"_
+_Infested Kerrigan may spawn in the middle of the three [[Hive]]s on the [[Main Zerg Base]] when they are destroyed. When she spawns, the camera should focus her. The player will listen a quote with its portrait"_
 
 Type: **Biological**  
 
