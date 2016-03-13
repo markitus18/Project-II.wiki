@@ -9,8 +9,7 @@ In the narrative and story sequences the camera goes free, like in a movie, it h
 The only output format is 640x480px
 
 ## Field of view
-In game the field of view it's allways the same, 640x480px, 
-In game el campo de visión siempre es el mismo 640x480px, you can't zoom or change the resolution.
+In game the field of view it's allways the same, 640x480px, you can't zoom or change the resolution.
 ![](http://www.mobygames.com/images/shots/l/765295-starcraft-windows-screenshot-zerg-units-can-dig-in-to-stay.gif)
 
 ## Camera position
