@@ -16,3 +16,4 @@ Any game related question may appear here.
 * **How long will an average match last?**  
 -About 30 to 1 hour aproximately, it depends on the skill and the knowledge of the Mode the player has.  
 
+More questions will be posted here as the project develops.  
