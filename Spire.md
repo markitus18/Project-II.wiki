@@ -1,3 +1,5 @@
+![](http://classic.battle.net/images/battle/scc/zerg/pix/buildings/adv/spire.gif)
+
 **Hit Points: 600  
 Armor: 1** (Heavy)  
 Tile Size: 2x2
