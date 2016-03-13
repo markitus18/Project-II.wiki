@@ -4,4 +4,4 @@
 Armor: 1** (Heavy)  
 Tile Size: 2x3  
   
-The Spawning Pool gives Larvae the ability to morph into **[[Zerglings]]**.  
+The Spawning Pool gives Larvae the ability to morph into **[[Zergling]]**s.  
