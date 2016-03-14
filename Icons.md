@@ -77,8 +77,8 @@
 ![Ground Armor](http://i.imgur.com/XCtAw8a.png)  
 * [[Plasma Shields]]  
 ![Plasma Shields](http://classic.battle.net/images/battle/scc/protoss/pix/upgrades/fs3.gif)  
-* [[Melee Weapon]]  
-![Melee Weapon](http://i.imgur.com/LXleFPS.jpg)  
+* [[Ground Weapons]]  
+![Ground Weapons](http://i.imgur.com/LXleFPS.jpg)  
 * [[Sensor Array]]  
 ![Sensor Array](http://wiki.teamliquid.net/commons/images/2/22/Sensor_Array.gif)
 * [[Gravitic Booster]]  
