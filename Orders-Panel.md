@@ -48,7 +48,7 @@ All Unit producing Buildings contain the command Set Rally Point and Cancel curr
 * [[Stargate]]
     - [[Scout]]  
     - [[Carrier]]  
-    - [[Arbitrer]]  
+    - [[Arbiter]]  
     - [[Corsair]]   
 * [[Robotics Facility]]
     - [[Shuttle]]  
