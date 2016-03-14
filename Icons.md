@@ -19,7 +19,7 @@
 ### Basic Buildings  
 * [[Nexus]]  
 ![Nexus](http://i.imgur.com/I6zhtNV.png)  
-* [[Pylons]]  
+* [[Pylon]]  
 ![Pylons](http://i.imgur.com/qKs71WZ.png) 
 * [[Forge]]  
 ![Forge](http://i.imgur.com/H8N7aEb.jpg)  
