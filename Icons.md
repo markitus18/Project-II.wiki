@@ -72,7 +72,7 @@
 * [[Build Advanced Building]]  
 ![Build Advanced Building](http://i.imgur.com/OM6R8Dq.png)  
 
-### Upgrades  
+### Upgrades & Abilities
 * [[Ground Armor]]  
 ![Ground Armor](http://i.imgur.com/XCtAw8a.png)  
 * [[Plasma Shields]]  
@@ -110,10 +110,6 @@
 * [[Singularity Charge]]  
 ![](http://wiki.teamliquid.net/commons/images/6/69/SingularityChargeIcon.PNG)  
 * [[Leg Enhancements]]  
-![](http://wiki.teamliquid.net/commons/images/f/f8/LegEnhancementIcon.PNG)  
-* [[Stasis Field]]  
-![](http://wiki.teamliquid.net/commons/images/9/90/Stasisicon.gif)  
-* [[Recall]]  
-![](http://wiki.teamliquid.net/commons/images/3/38/Recallicon.gif)  
+![](http://wiki.teamliquid.net/commons/images/f/f8/LegEnhancementIcon.PNG)   
 * [[Khaydarin Core]]  
 ![](http://wiki.teamliquid.net/commons/images/1/1d/Khaydarincore.gif)  
