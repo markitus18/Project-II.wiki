@@ -8,7 +8,7 @@ Logic Size: Small
 **Ground Attack: 500  
 Air Attack: N/A  
 Damage Type: [[Explosive]] [[Splash]]    
-[[Cooldown]]: N/A (Suicide)   
+[[Cooldown]]: Instant (Suicide)   
 Armor: 0** (Light)  
 Range: 1  
 Sight: 5  
