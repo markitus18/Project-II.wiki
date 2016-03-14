@@ -31,7 +31,7 @@ All Units include the Basic Unit OP3 or some variation of it.
 * [[Shuttle]]
    - + Unload All
    - + Load  
-* [[Arbitrer]]
+* [[Arbiter]]
    - + Recall
    - + Stasis Field
 * [[Zealot]], [[Dragoon]], [[Archon]], [[Scout]]  
