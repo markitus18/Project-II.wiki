@@ -38,7 +38,7 @@ Whenever the player clicks on an entity (unit or building), no matter if enemy o
 * Energy levels (Purple) (if it has them).  
 * Amount of kills (only in units).
 * [Entity Wireframe](https://github.com/markitus18/Project-II/wiki/Central-Panel#entity-wireframe)   
-* **TODO!! How is this thing called?** Entity Upgrades and it's levels.   
+* Entity Upgrades and it's levels.   
 **Reference:**  
 ![Entity informer](http://i.imgur.com/Y6Niknb.png)  
 
