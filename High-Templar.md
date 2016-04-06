@@ -6,14 +6,14 @@ Type: **Biological**
 Hit Points: 40   
 Plasma Shields: 40      
 Energy: 200  
-Supply: 4  
+Supply: 2  
 Build time: 50s**    
 Logic Size: Small   
 
 **Damage: N/A     
 Armor: 0** (Light)  
 Sight: 7  
-[[Speed]]: 5  
+[[Speed]]: 3.33  
   
 **Abilities:**  
 * **[[Psionic Storm]]**  
