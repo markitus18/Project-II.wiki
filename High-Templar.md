@@ -3,8 +3,8 @@
 Type: **Biological**  
 
 **Cost: 50 [[Mineral]]  150 [[Gas]]  
-Hit Points: 10   
-Plasma Shields: 350      
+Hit Points: 40   
+Plasma Shields: 40      
 Energy: 200  
 Supply: 4  
 Build time: 50s**    
