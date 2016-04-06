@@ -7,7 +7,7 @@ Hit Points: 100
 Plasma Shields: 80      
 Supply: 4  
 Build time: 70s**    
-Logic Size: Large   
+Logic Size: Medium   
 
 **Ground Damage: 100  
 Air Damage: N/A  
