@@ -9,6 +9,7 @@ Tile Size: 2x2
 **Damage: 20  
 Damage Type: Normal  
 [[Cooldown]]: 22**  
+Sight: 9
 Detection Range: 7    
   
 **Build time: 50s**  
