@@ -2,6 +2,7 @@
 
 _Infested Kerrigan may spawn in the middle of the three [[Hive]]s on the [[Main Zerg Base]] when they are destroyed. When she spawns, the camera should focus her. The player will listen a quote with its portrait"_
 
+**[Kerrigan's Behaviour Graph](https://www.lucidchart.com/documents/view/bd8333e5-fc05-44ca-b901-13ca7c2646c6)**
 Type: **Biological**  
 
 **Hit Points: 400  
