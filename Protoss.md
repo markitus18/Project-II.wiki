@@ -17,6 +17,7 @@ _**Secondary**_
 
 _**Special**_  
 * **[[Stasis Cell]]** - Complete.  
+[[Zerg sample]]
 
 ### Advanced structures   
 _**Primary**_  
