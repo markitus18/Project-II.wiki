@@ -2,7 +2,7 @@
 
 **Hit Points: 300  
 Armor: 2** (Heavy)  
-Tile Size: 3x3  
+Tile Size: 2x2  
 
 **Damage: 40  
 Damage Type: Explosive  
