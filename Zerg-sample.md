@@ -1,6 +1,7 @@
 ![](http://vignette2.wikia.nocookie.net/starcraft/images/3/3e/StasisCell_SC1_Game1.jpg/revision/latest?cb=20081229170448)
 
-**Hit Points: 1000  
+**Hit Points: 900  
+Plasma Shields: 100    
 Armor: 0**   
 Tile Size: 3x4   
 
