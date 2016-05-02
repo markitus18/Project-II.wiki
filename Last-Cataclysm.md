@@ -13,7 +13,7 @@ In other words, we want to take the **essence of StarCraft with the epicness of 
 
 ###DESCRIPTION    
 
-In this mode, you'll control the last remaining **[[Protoss]]** forces on the outer planet of the Protoss system. You must protect the **[[Stasis Cell]]** from the Zerg infestation that is gaining control over the planet. The Stasis Cell contains the information necessary to create a new Psionic weapon that will erradicate all living Zergs in radius of a few solar systems. But the investigation hasn't arrived yet, the high orbit is highly defended by zerg forces. Several pieces of evidence shows that the plague has the knowledge of the Ecstasy Cell and may want it to get destroyed. Defend it at all cost.     
+In this mode, you'll control the last remaining **[[Protoss]]** forces on the outer planet of the Protoss system. You must protect the **[[Zerg Sample]]** from the Zerg infestation that is gaining control over the planet. The Stasis Cell contains the information necessary to create a new Psionic weapon that will erradicate all living Zergs in radius of a few solar systems. But the investigation hasn't arrived yet, the high orbit is highly defended by zerg forces. Several pieces of evidence shows that the plague has the knowledge of the Ecstasy Cell and may want it to get destroyed. Defend it at all cost.     
 
 ###ENEMIES  
 In this game mode, the enemies will be the **[[Zerg]]** faction, that will be organized in 4 bases each game. That may be:  
@@ -45,7 +45,7 @@ The map offers different strategies in order to reach the [[Main Zerg Base]], wh
 
 Despite it isn't shown in the schemes, the Blue Base has rich ammounts of [[Mineral]]s and [[Gas]], while the Green one has few or none Mineral. A player who wants to make huge armies may be interested on destroying fast the Blue Base in order to extract the Minerals fast.  
 
-At the other hand, we have the Green Base, that doesn't produce any economic interest, but it does military strategically speaking. That's because it's in the route of [[Infested Kerrigan]] for attacking the [[Stasis Cell]]. So, in order to avoid problems, the player, once known the route, may probably try to destroy it as well.
+At the other hand, we have the Green Base, that doesn't produce any economic interest, but it does military strategically speaking. That's because it's in the route of [[Infested Kerrigan]] for attacking the [[Zerg Sample]]. So, in order to avoid problems, the player, once known the route, may probably try to destroy it as well.
 
 ![](https://40.media.tumblr.com/165759c88ea31a3c689cd7ab43fc308a/tumblr_o3zzwmDLmI1vonij4o1_540.png)    
 
@@ -58,7 +58,7 @@ We plan to add the following aesthetics features as optional:
 
 ###FINAL BOSS  
 
-**[[Infested Kerrigan]]** may appear when the player destroys all 3 [[Hive]]s of the [[Main Zerg Base]], and will go directly to the [[Stasis Cell]] to destroy it.  
+**[[Infested Kerrigan]]** may appear when the player destroys all 3 [[Hive]]s of the [[Main Zerg Base]], and will go directly to the [[Zerg Sample]] to destroy it.  
 
 When she spawns, the dynamics of the game will change. The player will have to stop her, in a competition of the all or the nothing. Once the player kills her before she can totally destroy the Stasis Cell, the player will **achieve Victory**.  
 
