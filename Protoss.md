@@ -40,7 +40,7 @@ _**Primary**_
 * **[[Scout]]** - Complete.   
 
 _**Secondary**_  
-* **[[Carrier]]** - Needs a re-check after the [Release 0.4](https://github.com/markitus18/Project-II/wiki/Tech-Document).     
+* **[[Carrier]]** - Discarded.     
 * **[[Shuttle]]** - Complete.   
 * **[[High Templar]]** - (Only if possible) Without Hallucination skill.   
 * **[[Archon]]** - (Only if possible) Complete.  
