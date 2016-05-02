@@ -21,7 +21,7 @@ _**Special**_
 
 ### Advanced structures   
 _**Primary**_  
-* **[[Stargate]]** - Not being able to create **[[Arbiter]]** (at the very end only).   
+* **[[Stargate]]** - Not being able to create **[[Carrier]]** or **[[Corsair]]**.   
 
 _**Secondary**_  
 * **[[Robotics Facility]]** - Not being able to create **[[Reaver]]** or **[[Observer]]**(at the end only).  
@@ -40,12 +40,12 @@ _**Primary**_
 * **[[Scout]]** - Complete.   
 
 _**Secondary**_  
-* **[[Carrier]]** - Discarded.     
-* **[[Shuttle]]** - Complete.   
+* **[[Carrier]]** - Appears only in cinematic.     
+* **[[Shuttle]]** - Appears only in cinematic.   
 * **[[High Templar]]** - (Only if possible) Without Hallucination skill.   
-* **[[Archon]]** - (Only if possible) Complete.  
-* **[[Reaver]]** - (Only if possible) Complete.  
-* **[[Observer]]** - (Only if possible) Complete.  
+* **[[Archon]]** - Complete.  
+* **[[Reaver]]** - Complete.  
+* **[[Observer]]** - Not invisible.   
+* **[[Arbiter]]** - (Only if possible) Not being able to make units invisible.
   
-The last unit should be the **[[Arbiter]]**, due to the complexity in relation to the importance of the unit.  
 We may consider to add the **[[Corsair]]** (BroodWar unit), but only after the **[[Arbiter]]**.
