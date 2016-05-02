@@ -6,4 +6,4 @@ In the **[[Capture the Flag]]** Mode each faction has a Beacon.
 
 In the **[[Last Cataclysm]]** Mode, **[[Infested Kerrigan]]** will spawn from here after all the three **[[Hive]]s** gets destroyed.  
 
-Note: It has a glow animation.
+_Note: It has a glow animation._
