@@ -23,14 +23,14 @@ _**Secundary**_
 _**Primary**_  
 * **[[Zergling]]** - Complete.  
 * **[[Hydralisk]]** - Complete.   
-* **[[Mutalisk]]** - unable to become Guardian.   
+* **[[Mutalisk]]** - Unable to become Guardian.   
 * **[[Ultralisk]]** - Complete.   
 * **[[Infested Marine]]** - Complete.  
 
 _**Secundary**_  
 * **[[Drone]]** - Core work: collect resources fictitiously.   
-* **[[Overlord]]** - Core work: patrol between two points.   
-* **[[Scourge]]** - Complete.  
+* **[[Overlord]]** - Core work: patrol between two points. May have detector   
+* **[[Scourge]]** - (Only if possible) Complete.  
   
 _**Hero**_  
 * **[[Infested Kerrigan]]** - Scripted Unit **(New Feature!)**  
