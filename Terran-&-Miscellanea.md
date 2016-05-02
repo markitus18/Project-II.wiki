@@ -17,7 +17,7 @@ _**Primary**_
 * **[[Vespene Geyser]]**  
 
 _**Secundary**_  
-* **[[Critters]]** - Complete.  
+* **[[Critters]]** - Discarded.  
   
 ###Capture the Flag Only
 _**Primary**_  
