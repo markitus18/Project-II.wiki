@@ -4,33 +4,33 @@ We plan to make a partial but representative Zerg faction. It won't be playable.
 
 ###Structures   
 _**Primary**_  
-* **[[Lair]]** - Scripted building.  
-* **[[Hive]]** - Scripted building.  
-* **[[Sunken Colony]]** - Complete.   
-* **[[Spore Colony]]** - Complete.   
-* **[[Hydralisk Den]]** - Scripted building.  
-* **[[Spawning Pool]]** - Scripted building.    
-* **[[Spire]]** - Scripted building.  
-* **[[Infested Command Center]]** - Complete.  
-* **[[Ultralisk Cavern]]** - Scripted building.  
+* **[[Lair]]**  
+* **[[Hive]]**  
+* **[[Sunken Colony]]**   
+* **[[Spore Colony]]**   
+* **[[Hydralisk Den]]**  
+* **[[Spawning Pool]]**    
+* **[[Spire]]**  
+* **[[Infested Command Center]]**  
+* **[[Ultralisk Cavern]]**  
 
 _**Secundary**_  
-* **[[Creep Colony]]** - Scripted building.  
-* **[[Evolution Chamber]]** - Scripted building.  
-* **[[Extractor]]** - Complete.  
+* **[[Creep Colony]]** - Maybe in the future.  
+* **[[Evolution Chamber]]** - Maybe in the future.  
+* **[[Extractor]]** - Maybe in the future.  
 
 ###Zerg units  
 _**Primary**_  
-* **[[Zergling]]** - Complete.  
-* **[[Hydralisk]]** - Complete.   
-* **[[Mutalisk]]** - Unable to become Guardian.   
-* **[[Ultralisk]]** - Complete.   
-* **[[Infested Marine]]** - Complete.  
+* **[[Zergling]]**  
+* **[[Hydralisk]]**   
+* **[[Mutalisk]]**    
+* **[[Ultralisk]]**   
+* **[[Infested Marine]]**  
 
 _**Secundary**_  
-* **[[Drone]]** - Core work: collect resources fictitiously.   
-* **[[Overlord]]** - Core work: patrol between two points. May have detector   
-* **[[Scourge]]** - (Only if possible) Complete.  
+* **[[Drone]]** - Maybe in the future.   
+* **[[Overlord]]** - Maybe in the future.   
+* **[[Scourge]]** - Maybe in the future.  
   
 _**Hero**_  
-* **[[Infested Kerrigan]]** - Scripted Unit **(New Feature!)**  
+* **[[Infested Kerrigan]]** - **(New Feature!)**  
