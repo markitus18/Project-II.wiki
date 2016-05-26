@@ -30,8 +30,8 @@ _**Basic Units**_
 _**Advanced Units**_  
 * **[[Scout]]** - Requires [[Robotics Facility]].   
 * **Dark Templar** - Requires [[Robotics Facility]].  
-* **[[High Templar]]** - Requires [[Templar Achives]].   
-* **[[Reaver]]** - Requires [[Templar Achives]].     
+* **[[High Templar]]** - Requires [[Templar Archives]].   
+* **[[Reaver]]** - Requires [[Templar Archives]].     
 
 _**Cinematic Units**_  
 * **[[Carrier]]**     
