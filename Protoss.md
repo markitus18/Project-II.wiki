@@ -15,8 +15,7 @@ _**Special**_
 * **[[Zerg sample]]**  
 
 
-### Advanced structures   
-* **[[Stargate]]**     
+### Advanced structures      
 * **[[Robotics Facility]]**  
 * **[[Templar Archives]]**   
 
