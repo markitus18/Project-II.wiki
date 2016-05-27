@@ -17,8 +17,6 @@ We plan to enhance our tribute with those features:
 
 
 ## The Pylon Rush team:   
-* José María Contreras: [github.com/Jconrega](https://github.com/Jconrega)
-    
 * Marc Garrigó: [github.com/markitus18](https://github.com/markitus18)  
  
 * David Hernàndez: [github.com/Vulpem](https://github.com/Vulpem)   
