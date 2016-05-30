@@ -11,6 +11,5 @@ Here's explained the whole Pylon Rush' Project.
 ### [[Zerg]]
 ### [[Terran & Miscellanea]]   
 
-#Game Modes   
+#Game Mode   
 ### [[Last Cataclysm]]  
-### [[Capture the Flag]]  
