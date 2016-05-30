@@ -1,7 +1,7 @@
 ###Welcome to **Pylon Rush** project wiki
 ![](https://upload.wikimedia.org/wikipedia/commons/0/0a/StarCraft_Logo.png)
 ###[Project Teaser Video](https://www.youtube.com/watch?v=0BIQ71p8Ux0)
-###[Official Trailer](https://www.youtube.com/watch?v=QRaVimc_ENs)  
+###[Official Trailer (Out Now!)](https://www.youtube.com/watch?v=QRaVimc_ENs)  
 [Pylon Rush](https://www.facebook.com/pylonrush) is a university videogame company that is planning to make a tribute of the mythic [StarCraft Original](https://en.wikipedia.org/wiki/StarCraft) by Blizzard.
 
 We plan to make a **consistent**, accurate game like the original.  
